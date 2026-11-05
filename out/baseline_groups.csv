@@ -1,0 +1,4 @@
+corpus,n_docs,n_repos,near_duplicate_pairs,n_groups,largest_group
+skills,9004,3437,166,3348,605
+readmes,5910,5910,27,5887,5
+references,12887,1571,2020,1415,2489

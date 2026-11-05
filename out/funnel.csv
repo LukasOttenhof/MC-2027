@@ -1,0 +1,9 @@
+step,remaining,dropped_by_step,pct_of_all
+0. all artifacts,3797117,0,100.0
+1. representative rows only,1877981,1919136,49.45807569269001
+2. basename exactly 'SKILL.md',1842600,35381,48.526289814087896
+3. valid front matter,1610957,231643,42.42579304245827
+4. standard location class,1142784,468173,30.096096591176938
+5. repo stars >= 10,262767,880017,6.920171277313814
+6. repo is not a fork,262767,0,6.920171277313814
+7. has commit history,61083,201684,1.6086678393107192

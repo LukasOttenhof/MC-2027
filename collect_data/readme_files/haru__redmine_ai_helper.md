@@ -1,0 +1,629 @@
+# Redmine AI Helper Plugin
+
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
+[![build](https://github.com/haru/redmine_ai_helper/actions/workflows/build.yml/badge.svg)](https://github.com/haru/redmine_ai_helper/actions/workflows/build.yml)
+[![Maintainability](https://qlty.sh/badges/a0cabed6-3c2d-4eb2-a7b0-2cd58e6fdf72/maintainability.svg)](https://qlty.sh/gh/haru/projects/redmine_ai_helper)
+[![codecov](https://codecov.io/gh/haru/redmine_ai_helper/graph/badge.svg?token=1HOSGRHVM9)](https://codecov.io/gh/haru/redmine_ai_helper)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/haru/redmine_ai_helper)
+![Redmine](https://img.shields.io/badge/redmine->=6.0-blue?logo=redmine&logoColor=%23B32024&labelColor=f0f0f0&link=https%3A%2F%2Fwww.redmine.org)
+
+
+- [Redmine AI Helper Plugin](#redmine-ai-helper-plugin)
+- [✨ Features](#-features)
+  - [Chat Interface](#chat-interface)
+  - [Issue Summarization](#issue-summarization)
+  - [Create a comment draft with AI Helper](#create-a-comment-draft-with-ai-helper)
+  - [Generate subtasks from issues](#generate-subtasks-from-issues)
+  - [Similar Issues Search](#similar-issues-search)
+  - [Duplicate Issue Check](#duplicate-issue-check)
+  - [Inline Issue Description and Wiki Completion](#inline-issue-description-and-wiki-completion)
+  - [Typo Checking and Correction Suggestions](#typo-checking-and-correction-suggestions)
+  - [Assignee Suggestion](#assignee-suggestion)
+  - [To-Do Suggestions](#to-do-suggestions)
+  - [Custom Commands](#custom-commands)
+  - [Project Health Report](#project-health-report)
+    - [Health Report History](#health-report-history)
+    - [Health Report REST API](#health-report-rest-api)
+  - [Chat Channel Gateway](#chat-channel-gateway)
+  - [Multi-modal File Support](#multi-modal-file-support)
+- [📦 Installation](#-installation)
+- [⚙️ Basic Configuration](#️-basic-configuration)
+  - [Plugin Settings](#plugin-settings)
+  - [Think Model Settings](#think-model-settings)
+  - [Role and Permission Settings](#role-and-permission-settings)
+  - [Project-specific Settings](#project-specific-settings)
+- [⚙️ Advanced Configuration](#️-advanced-configuration)
+  - [Nginx Reverse Proxy Settings](#nginx-reverse-proxy-settings)
+  - [MCP Server Settings](#mcp-server-settings)
+    - [Using External MCP Servers](#using-external-mcp-servers)
+    - [Transport Types](#transport-types)
+    - [Exposing Redmine as an MCP Server](#exposing-redmine-as-an-mcp-server)
+  - [Vector Search Settings](#vector-search-settings)
+    - [Qdrant Setup](#qdrant-setup)
+    - [Creating the Index](#creating-the-index)
+    - [Recreating the Index](#recreating-the-index)
+- [🛠️ Build your own Agent](#️-build-your-own-agent)
+- [🪄 Langfuse integration](#-langfuse-integration)
+- [⚠️ Important Notice](#️-important-notice)
+- [🤝 Contributing](#-contributing)
+  - [How to Run Tests](#how-to-run-tests)
+    - [Preparation](#preparation)
+    - [Running the Tests](#running-the-tests)
+- [🐞 Support](#-support)
+- [🌟 Credits](#-credits)
+
+The Redmine AI Helper Plugin adds AI chat functionality to Redmine, enhancing project management efficiency through AI-powered support.
+
+# ✨ Features
+
+- Adds an AI chat sidebar to the right side of your Redmine interface
+- Enables various AI-assisted features including:
+  - Issue search
+  - Issue and Wiki content summarization
+  - Repository source code explanation
+  - Generate subtasks from issues
+  - Inline issue description and wiki completion
+  - Other project and Redmine-related inquiries
+  - Typo checking and correction suggestions
+  - To-do suggestions based on assigned issues
+  - Custom commands for reusable prompt shortcuts
+- Provides a project health report
+- Supports multi-modal file analysis (images, PDFs, text, code, audio attachments)
+- Supports multiple AI models and services
+- MCP server integration
+- Vector search using Qdrant
+
+## Chat Interface
+
+The AI Helper Plugin provides a chat interface that allows you to interact with AI models directly within Redmine. You can ask questions, get explanations, and receive assistance with project-related tasks.
+
+![Image](https://github.com/user-attachments/assets/150259a0-4154-43e5-8e2b-bc75c1365cd8)
+
+## Issue Summarization
+
+Issue summarization allows you to generate concise summaries of issues pages.
+
+![Image](https://github.com/user-attachments/assets/2c62a792-b746-46ce-9268-3e29bdb4e53d)
+
+## Create a comment draft with AI Helper
+
+You can create a comment draft for an issue using the AI Helper Plugin. This feature allows you to generate a comment based on the issue's content, which you can then edit and post.
+
+![Image](https://github.com/user-attachments/assets/89f58bb4-bbc9-4407-9c55-309fac6893c2)
+
+## Generate subtasks from issues
+
+You can generate subtasks from issues using the AI Helper Plugin. This feature allows you to create detailed subtasks based on the content of an issue, helping you break down complex tasks into manageable parts.
+
+![Image](https://github.com/user-attachments/assets/c91a8d96-b608-43f2-9461-a0bdf8b35936)
+
+## Similar Issues Search
+
+You can search for similar issues using the AI Helper Plugin. This feature is only available if vector search is set up. The AI Helper Plugin allows you to find issues similar to the current one based on its content, making it easier to discover related past issues and solutions.
+
+![Image](https://github.com/user-attachments/assets/3217149b-4874-49b9-aa98-b35a7324bca3)
+
+## Duplicate Issue Check
+
+When creating a new issue, you can check for duplicate issues before submitting. This feature uses vector search to find similar existing issues based on the subject and description you enter. This helps prevent creating duplicate issues and encourages reusing or referencing existing issues.
+
+This feature is only available if vector search is set up.
+
+## Inline Issue Description and Wiki Completion
+
+You can use the AI Helper Plugin to complete issue descriptions and wiki pages inline. This feature provides suggestions and completions as you type, helping you write more detailed and accurate issue descriptions and wiki pages.
+You can accept completion suggestions by pressing the TAB key.
+
+![Image](https://github.com/user-attachments/assets/d8e5da82-a5bb-46bf-836b-b548a32e2ab0)
+
+## Typo Checking and Correction Suggestions
+
+You can use the AI Helper Plugin to check for typos and receive correction suggestions. This feature helps you maintain content in your issues and wiki pages by identifying and correcting spelling errors.
+
+![Image](https://github.com/user-attachments/assets/6a1e1963-f6ef-45fc-82a2-52dc377a35b1)
+
+## Assignee Suggestion
+
+The AI Helper Plugin can suggest optimal assignees when creating or editing issues. This feature analyzes the issue content, past assignment history, current workload, and project context to recommend suitable team members. Click the "Suggest assignee with AI Helper" link next to the "Assign to me" link in the issue form to receive assignee recommendations.
+
+![Image](https://github.com/user-attachments/assets/922985fb-4ec9-4784-b757-56b5c87e5e5c)
+
+## To-Do Suggestions
+
+The AI Helper Plugin can suggest what you should work on today based on your assigned issues. This feature analyzes your issues considering due dates, priorities, and how long they've been untouched, then provides prioritized recommendations for both the current project and other projects you have access to. Access this feature from the "To Do" menu in the top menu bar (available only within project contexts where you have AI Helper permissions).
+
+![Image](https://github.com/user-attachments/assets/db12d4ac-58ee-4fd8-893c-d2feda0128cf)
+
+## Custom Commands
+
+Custom Commands allow you to create reusable prompt shortcuts for the AI Helper chat interface. Define a command once and invoke it by typing `/commandname` in the chat input. An autocomplete dropdown appears as you type, showing available commands with their descriptions.
+
+Three scope levels are available: **Global** (available across all projects), **Project** (available within a specific project), and **User** (personal commands visible only to you). When multiple commands share the same name, User commands take the highest priority, followed by Project commands, then Global commands.
+
+Commands support template variables `{input}`, `{user_name}`, `{project_name}`, and `{datetime}` for dynamic prompt generation. You can manage custom commands from the "Custom Commands" tab on the AI Helper dashboard.
+
+## Project Health Report
+
+You can generate a project health report using the AI Helper Plugin. This feature provides a comprehensive overview of the project's status, including metrics such as open issues, closed issues, and overall project health.
+
+![Image](https://github.com/user-attachments/assets/8f01c6ef-6cee-4e79-b693-c17081566c78)
+
+Health reports can be exported to Markdown and PDF formats.
+
+### Health Report History
+
+Health reports are automatically saved and can be reviewed later. You can:
+- View past health reports to track project progress over time
+- Compare multiple health reports to analyze trends and changes in project health
+- Export comparison results to Markdown and PDF formats
+
+This historical tracking helps you understand how your project's health evolves and identify patterns or issues early.
+
+### Health Report REST API
+
+You can generate health reports programmatically using the REST API. This allows you to schedule automatic health report generation using cron or other task schedulers.
+
+**Endpoint:**
+```
+POST /projects/:project_id/ai_helper/health_report.json
+```
+
+**Authentication:**
+Use Redmine's standard API key authentication by including the `X-Redmine-API-Key` header.
+
+**Example Request:**
+```bash
+curl -X POST \
+  -H "X-Redmine-API-Key: your_api_key_here" \
+  -H "Content-Type: application/json" \
+  https://your-redmine-instance.com/projects/your-project/ai_helper/health_report.json
+```
+
+**Response:**
+```json
+{
+  "id": 123,
+  "project_id": 1,
+  "project_identifier": "your-project",
+  "health_report": "# Project Health Report\n\n...",
+  "created_at": "2025-01-15T10:30:00Z"
+}
+```
+
+**Requirements:**
+- The user associated with the API key must have the `view_ai_helper` permission for the project
+- The AI Helper module must be enabled for the project
+- REST API must be enabled in Redmine administration settings
+
+**Scheduling with cron:**
+To generate health reports automatically every Monday at 9:00 AM, add the following to your crontab:
+```bash
+0 9 * * 1 curl -X POST -H "X-Redmine-API-Key: your_api_key_here" -H "Content-Type: application/json" https://your-redmine-instance.com/projects/your-project/ai_helper/health_report.json
+```
+
+## Chat Channel Gateway
+
+The Chat Channel Gateway allows users to interact with the AI Helper from external chat tools such as Slack. All questions are processed under a dedicated Redmine service account (the **execution account**) selected by the administrator — restricting that account's roles restricts what the gateway can read and do. All existing behavior — custom commands, agent orchestration, Langfuse tracing — works identically to the web chat.
+
+The gateway runs as a separate background process that connects outward to chat services, so **no public URL is required** for your Redmine server.
+
+### Slack Integration
+
+1. Create a Slack App with **Socket Mode** enabled. Generate an App-Level Token (`xapp-`) and note the Bot User OAuth Token (`xoxb-`).
+2. Configure the following Bot Token Scopes: `app_mentions:read`, `im:history`, `chat:write`, `reactions:write`.
+3. Subscribe to bot events: `app_mention`, `message.im`.
+4. In **Administration → AI Helper → Chat integrations** tab, enable Slack, paste the tokens, select the **Execution account** (a Redmine service account, e.g. `ai_helper`, added to the target projects with an appropriate role), and save.
+5. Optionally set a **Default project for direct messages**.
+6. Under **Channel bindings**, map Slack channels to Redmine projects (each channel maps to one project with the AI Helper module enabled).
+
+See [`docs/slack_gateway_setup.md`](docs/slack_gateway_setup.md) for the full setup guide.
+
+### Running the Gateway
+
+Start the gateway as a long-running process, separate from the Redmine web server:
+
+```bash
+cd /path/to/redmine
+bundle exec rake redmine:plugins:ai_helper:chat_channel:gateway RAILS_ENV=production
+```
+
+### Running under systemd (example)
+
+```ini
+[Unit]
+Description=Redmine AI Helper chat gateway
+After=network.target
+
+[Service]
+Type=simple
+User=redmine
+WorkingDirectory=/path/to/redmine
+Environment=RAILS_ENV=production
+ExecStart=/usr/bin/bundle exec rake redmine:plugins:ai_helper:chat_channel:gateway
+Restart=on-failure
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Install]
+WantedBy=multi-user.target
+```
+
+`Restart=on-failure` restarts on crashes (non-zero exit). Configuration errors (invalid tokens, no adapter enabled) exit with status **0** and are not restarted automatically — fix the configuration and start again.
+
+## Multi-modal File Support
+
+The AI Helper Plugin can analyze files attached to Issues, Wiki pages, and Board messages. When enabled, attached files are sent to the LLM alongside the content, allowing the AI to understand and reference file contents when generating summaries or responding in chat.
+
+**Supported file types:**
+
+| Category | Extensions |
+|----------|------------|
+| Images | .jpg, .jpeg, .png, .gif, .webp, .bmp |
+| Documents | .pdf, .txt, .md, .csv, .json, .xml |
+| Code | .rb, .py, .js, .html, .css, and more |
+| Audio | .mp3, .wav, .m4a, .ogg, .flac |
+
+To enable this feature, go to the AI Helper settings page in the Administration menu. Check **"Send attachments to LLM"** and optionally set the maximum file size limit (default: 3 MB). Files exceeding the limit are not sent to the LLM.
+
+You can also ask the AI to analyze specific attached files directly in the chat interface using the file analysis tools.
+
+When vector search is enabled, attachment contents are also incorporated into the vector index. The LLM analyzes attachments during index registration and similar-issue searches, resulting in more accurate similarity matching for issues that carry meaningful file attachments.
+
+# 📦 Installation
+
+1. Extract the plugin to your Redmine plugins folder:
+   ```bash
+   cd {REDMINE_ROOT}/plugins/
+   git clone https://github.com/haru/redmine_ai_helper.git
+   ```
+
+2. Install required dependencies:
+   ```bash
+   bundle install
+   ```
+
+3. Run database migrations:
+   ```bash
+   bundle exec rake redmine:plugins:migrate RAILS_ENV=production
+   ```
+
+4. Restart Redmine:
+
+
+# ⚙️ Basic Configuration
+
+## Plugin Settings
+
+1. Open the AI Helper settings page from the Administration menu.
+2. Create a model profile and fill in the following fields:
+   - Type: Choose the AI model type (e.g., OpenAI, Anthropic. Strongly recommend using OpenAI or Anthropic)
+   - Name: Enter a name for the model profile
+   - Access Key: Enter the API key for the AI service
+   - Model name: Specify the AI model name (e.g., gpt-4.1-mini)
+   - Temperature: Set the temperature for the AI model (e.g., 0.7)
+3. Select the model profile you created from the dropdown menu and save the settings.
+
+
+## Think Model Settings
+
+You can optionally configure a separate model profile for tasks that require deeper reasoning, such as project health report generation and issue reply drafting. When not configured, all tasks use the standard model profile.
+
+## Role and Permission Settings
+
+1. Go to "Roles and permissions" in the administration menu
+2. Configure the AI Helper permissions for each role as needed
+
+## Project-specific Settings
+
+1. Open the settings page for each project where you want to use the plugin
+2. Go to the "Modules" tab
+3. Enable "AI Helper" by checking the box
+4. Click "Save" to apply the changes
+
+# ⚙️ Advanced Configuration
+
+## Nginx Reverse Proxy Settings
+
+If you are running Redmine behind an Nginx reverse proxy, you must disable response buffering to allow the plugin's SSE (Server-Sent Events) streaming to work correctly. Without these settings, the plugin may fail to authenticate users properly and behave as if requests are coming from an anonymous user.
+
+Add the following five directives to your existing Nginx location block for Redmine:
+
+```nginx
+proxy_http_version 1.1;
+proxy_set_header Connection "";
+proxy_buffering off;
+proxy_cache off;
+proxy_set_header X-Accel-Buffering no;
+```
+
+`proxy_http_version 1.1` and `proxy_set_header Connection ""` are required to enable HTTP/1.1 persistent connections between Nginx and the upstream server. Without them, Nginx defaults to HTTP/1.0, which does not properly support SSE streaming.
+
+For example:
+
+```nginx
+location / {
+  proxy_pass http://127.0.0.1:3000;  # Change to your Redmine server address
+
+  # Required for SSE streaming — add these to your existing configuration
+  proxy_http_version 1.1;
+  proxy_set_header Connection "";
+  proxy_buffering off;
+  proxy_cache off;
+  proxy_set_header X-Accel-Buffering no;
+
+  proxy_set_header Host $host;
+  proxy_set_header X-Forwarded-Proto $scheme;
+  proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+  proxy_redirect off;
+  proxy_read_timeout 300;
+}
+```
+
+After applying these changes, reload Nginx:
+
+```bash
+nginx -s reload
+```
+
+## MCP Server Settings
+
+The "Model Context Protocol (MCP)" is an open standard protocol proposed by Anthropic that allows AI models to interact with external systems such as files, databases, tools, and APIs.
+Reference: https://github.com/modelcontextprotocol/servers
+
+The AI Helper Plugin has two independent MCP capabilities:
+
+- **Using External MCP Servers**: Connect to external MCP servers (Slack, GitHub, etc.) and use their tools inside the AI chat.
+- **Exposing Redmine as an MCP Server**: Expose Redmine's own data and tools as an MCP endpoint so external MCP clients (e.g., Claude Desktop, other AI agents) can query Redmine directly.
+
+### Using External MCP Servers
+
+Connect to external MCP servers to perform tasks such as sending issue summaries to Slack or searching GitHub repositories from the AI chat.
+
+1. Create `config/ai_helper/config.json` under the root directory of Redmine.
+2. Configure the MCP server as follows (example for Slack, GitHub, and Context7):
+   ```json
+   {
+      "mcpServers": {
+         "slack": {
+            "type": "stdio",
+            "command": "npx",
+            "args": [
+               "-y",
+               "@modelcontextprotocol/server-slack"
+            ],
+            "env": {
+               "SLACK_BOT_TOKEN": "xoxb-your-bot-token",
+               "SLACK_TEAM_ID": "T01234567"
+            }
+         },
+         "github": {
+            "type": "http",
+            "url": "https://api.githubcopilot.com/mcp/",
+            "headers": {
+               "Authorization": "Bearer github_pat_xxxxxxxxxxxxxxx"
+            }
+         },
+         "context7": {
+            "type": "sse",
+            "url": "https://mcp.context7.com/sse"
+         }
+      }
+   }
+   ```
+3. Restart Redmine.
+
+### Transport Types
+
+Three transport types are supported. The `type` field can be omitted — it is inferred automatically from the other keys:
+
+| Type | Auto-detected when | Description |
+|------|--------------------|-------------|
+| `stdio` | `command` or `args` is present | Spawns a local process and communicates via stdin/stdout |
+| `http` | `url` is present (no `type` key) | MCP Streamable HTTP transport |
+| `sse` | `type: "sse"` is specified explicitly | Server-Sent Events transport |
+
+**STDIO example** (local process):
+```json
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/tmp"]
+    }
+  }
+}
+```
+
+**HTTP example** (remote server with authentication):
+```json
+{
+  "mcpServers": {
+    "my_api": {
+      "url": "https://mcp.example.com",
+      "headers": {
+        "Authorization": "Bearer your-token"
+      }
+    }
+  }
+}
+```
+
+### Exposing Redmine as an MCP Server
+
+The AI Helper Plugin exposes Redmine's tools as an MCP endpoint. External MCP clients such as Claude Desktop or other AI agents can connect to Redmine and call Redmine tools directly.
+
+**Endpoint:**
+```
+POST   /ai_helper/mcp    — JSON-RPC requests and responses (JSON)
+GET    /ai_helper/mcp    — MCP spec required; not used in stateless mode
+DELETE /ai_helper/mcp    — MCP spec required; not used in stateless mode
+```
+
+The server uses the MCP Streamable HTTP transport in **stateless, JSON-response mode** (`stateless: true`, `enable_json_response: true`). All communication happens via POST with JSON-RPC — SSE streaming is not used.
+
+**Enabling the endpoint:**
+
+1. Open the AI Helper settings page from the Administration menu.
+2. Enable **"MCP Server"** in the settings.
+3. Restart Redmine if required.
+
+**Authentication:**
+
+All requests must include a Redmine API key in the `X-Redmine-API-Key` header. The API key is validated per-request against the Redmine user account. Requests without a valid key return HTTP 401. If the MCP server is disabled, requests return HTTP 403.
+
+**Example — `.mcp.json` client configuration:**
+```json
+{
+  "mcpServers": {
+    "redmine": {
+      "type": "http",
+      "url": "https://your-redmine-instance.com/ai_helper/mcp",
+      "headers": {
+        "X-Redmine-API-Key": "${REDMINE_API_KEY}"
+      }
+    }
+  }
+}
+```
+
+**Available tool groups:**
+
+| Tool Group | Example Tools | Description |
+|------------|---------------|-------------|
+| Issue | `read_issues`, `search_issues`, `create_new_issue`, `update_issue` | Read, search, create, and update issues |
+| Project | `list_projects`, `read_project`, `project_members`, `get_metrics` | Project information and metrics |
+| Wiki | `read_wiki_page`, `list_wiki_pages` | Wiki page access |
+| Repository | `repository_info`, `read_file`, `read_diff` | Source code and revision access |
+| Board | `list_boards`, `read_message` | Forum and message access |
+| User | `list_users`, `find_user` | User lookup |
+| Version | `list_versions`, `version_info` | Milestone information |
+| File | `analyze_content_files` | File content analysis via LLM |
+| Vector | `find_similar_issues`, `ask_with_filter` | Semantic search (requires vector search setup) |
+
+All tools respect Redmine's permission model. The tools available to an MCP client depend on the permissions of the API key's user account.
+
+## Vector Search Settings
+
+Configure settings to perform vector searches for issues using Qdrant.
+With this configuration, the AI Helper Plugin can use Qdrant to perform vector searches on Redmine issues and wiki data.
+
+**Note:** Vector search functionality is not available when using Anthropic AI models. Please use OpenAI or other supported AI providers for vector search features.
+
+### Qdrant Setup
+
+Here is an example configuration using Docker Compose.
+
+```yaml:docker-compose.yml
+services:
+   qdrant:
+      image: qdrant/qdrant
+      ports:
+         - 6333:6333
+      volumes:
+         - ./storage:/qdrant/storage
+```
+
+### Creating the Index
+
+Run the following command to create the index.
+
+```bash
+bundle exec rake redmine:plugins:ai_helper:vector:generate RAILS_ENV=production
+```
+
+Registers ticket data into the index. The initial run may take some time.
+
+```bash
+bundle exec rake redmine:plugins:ai_helper:vector:regist RAILS_ENV=production
+```
+
+Please execute the above commands periodically using cron or a similar tool to reflect ticket updates.
+
+This completes the configuration.
+
+### Recreating the Index
+
+If you change the embedding model, delete the index and recreate it using the following commands.
+
+```bash
+bundle exec rake redmine:plugins:ai_helper:vector:destroy RAILS_ENV=production
+```
+
+# 🛠️ Build your own Agent
+
+The AI Helper plugin adopts a multi-agent model. You can create your own agent and integrate it into the AI Helper plugin.
+
+To create your own agent, you need to create the following two files:
+
+- **Agent Implementation**
+   - A class that inherits from `RedmineAiHelper::BaseAgent`
+   - Override `available_tool_providers` to return an array of your `BaseTools` subclasses
+   - Override `backstory` to return the agent's system prompt context
+   - Defines the agent's behavior
+- **Tools**
+   - A class that inherits from `RedmineAiHelper::BaseTools`
+   - Implements the tools used by the agent
+
+Place these files in any location within Redmine and load them.
+
+As an example, there is a plugin called `redmine_fortune` under the `example` directory. Place this plugin in the `plugins` folder of Redmine. This will add a fortune-telling feature to the AI Helper plugin. When you ask, "Tell me my fortune for today," it will return a fortune-telling result.
+
+# 🪄 Langfuse integration
+By integrating with Langfuse, you can track the usage of the AI Helper Plugin. This allows you to monitor the cost of LLM queries and improve prompts effectively.
+
+
+![Image](https://github.com/user-attachments/assets/35904911-db39-4da7-baf6-a90fe05d9115)
+
+To configure the integration, add the following to `{REDMINE_ROOT}/config/ai_helper/config.yml`:
+
+```yaml
+langfuse:
+  public_key: "pk-lf-************"
+  secret_key: "sk-lf-************"
+  endpoint: https://us.cloud.langfuse.com # Change this to match your environment
+```
+
+# ⚠️ Important Notice
+
+Please note that AI responses may not always be 100% accurate. Users should verify and validate AI-provided information at their own discretion.
+
+
+# 🤝 Contributing
+
+I welcome bug reports and feature improvement suggestions through GitHub Issues. Pull requests are also appreciated.
+
+⚠️ When creating a pull request, always branch off from the `develop` branch.
+This project follows the [A successful Git branching model (git flow)](https://nvie.com/posts/a-successful-git-branching-model/) where the `develop` branch serves as the integration branch for new features and the `main` branch contains production-ready releases.
+
+Please make sure that all tests pass before pushing.
+
+## How to Run Tests
+
+### Preparation
+
+Create a test database.
+
+```bash
+bundle exec rake redmine:plugins:migrate RAILS_ENV=test
+```
+
+Create a test Git repository.
+
+```bash
+bundle exec rake redmine:plugins:ai_helper:setup_scm
+```
+
+### Running the Tests
+
+```bash
+bundle exec rake redmine:plugins:test NAME=redmine_ai_helper
+```
+
+# 🐞 Support
+
+If you encounter any issues or have questions, please open an issue on GitHub.
+
+
+# 🌟 Credits
+
+Developed and maintained by [Haru Iida](https://github.com/haru).

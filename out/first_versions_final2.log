@@ -1,0 +1,77 @@
+250/10,834 skills, 247 first versions
+500/10,834 skills, 496 first versions
+750/10,834 skills, 740 first versions
+1,000/10,834 skills, 987 first versions
+  network error (Remote end closed connection without response); retrying
+1,250/10,834 skills, 1,235 first versions
+1,500/10,834 skills, 1,482 first versions
+1,750/10,834 skills, 1,728 first versions
+--- restarted 10/28/2026 22:15:20 after stopping at 21:55 (C: full) ---
+250/10,834 skills, 247 first versions
+500/10,834 skills, 496 first versions
+750/10,834 skills, 740 first versions
+1,000/10,834 skills, 987 first versions
+1,250/10,834 skills, 1,235 first versions
+1,500/10,834 skills, 1,482 first versions
+1,750/10,834 skills, 1,728 first versions
+EXIT -1
+250/10,834 skills, 247 first versions
+500/10,834 skills, 496 first versions
+750/10,834 skills, 740 first versions
+1,000/10,834 skills, 987 first versions
+1,250/10,834 skills, 1,235 first versions
+1,500/10,834 skills, 1,482 first versions
+1,750/10,834 skills, 1,728 first versions
+2,000/10,834 skills, 1,972 first versions
+2,250/10,834 skills, 2,217 first versions
+  rate limited; sleeping 435s
+2,500/10,834 skills, 2,463 first versions
+2,750/10,834 skills, 2,708 first versions
+3,000/10,834 skills, 2,953 first versions
+3,250/10,834 skills, 3,196 first versions
+3,500/10,834 skills, 3,437 first versions
+3,750/10,834 skills, 3,676 first versions
+4,000/10,834 skills, 3,923 first versions
+4,250/10,834 skills, 4,168 first versions
+4,500/10,834 skills, 4,408 first versions
+4,750/10,834 skills, 4,652 first versions
+  rate limited; sleeping 1700s
+5,000/10,834 skills, 4,894 first versions
+5,250/10,834 skills, 5,137 first versions
+5,500/10,834 skills, 5,380 first versions
+5,750/10,834 skills, 5,627 first versions
+6,000/10,834 skills, 5,865 first versions
+6,250/10,834 skills, 6,104 first versions
+6,500/10,834 skills, 6,347 first versions
+6,750/10,834 skills, 6,590 first versions
+7,000/10,834 skills, 6,837 first versions
+7,250/10,834 skills, 7,084 first versions
+  rate limited; sleeping 1592s
+7,500/10,834 skills, 7,329 first versions
+7,750/10,834 skills, 7,578 first versions
+8,000/10,834 skills, 7,823 first versions
+8,250/10,834 skills, 8,066 first versions
+8,500/10,834 skills, 8,311 first versions
+8,750/10,834 skills, 8,560 first versions
+9,000/10,834 skills, 8,806 first versions
+9,250/10,834 skills, 9,050 first versions
+9,500/10,834 skills, 9,296 first versions
+9,750/10,834 skills, 9,542 first versions
+  rate limited; sleeping 1464s
+10,000/10,834 skills, 9,788 first versions
+10,250/10,834 skills, 10,034 first versions
+10,500/10,834 skills, 10,281 first versions
+10,750/10,834 skills, 10,527 first versions
+10,834/10,834 skills, 10,610 first versions
+### First-version mining
+
+Edited skills (v3 sample, age_days >= 60, commit_count > 1): 10,834. First version retrieved: **10,610**. Failures: 224 (out/first_versions_final2_failures.csv).
+
+| reason                                                     |   skills |
+|:-----------------------------------------------------------|---------:|
+| commits 404: repo not found                                |      160 |
+| no commits for this path (history rewritten or path moved) |       62 |
+| content not inline (directory, symlink or too large)       |        2 |
+
+rename_mismatch (oldest commit on the current path more than 1 day from first_commit_at): 8 of 10,610. Commits listed by the API for the path vs DB commit_count: equal for 6,394, fewer for 8, more for 4,208.
+

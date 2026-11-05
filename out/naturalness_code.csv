@@ -1,0 +1,5 @@
+sample,group,n_with_code,median_code_tokens,median_ce_code
+canonical,agent,8868,333.0,6.905121175152299
+canonical,human,16459,345.0,6.983638207755011
+skills-dir,agent,3504,169.5,7.856819154359474
+skills-dir,human,10053,204.0,7.365011610801046

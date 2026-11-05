@@ -1,0 +1,25 @@
+pattern,n_skills,pct_of_filtered
+trailer: Claude,16496,27.00587724898908
+trailer: Anthropic,0,0.0
+trailer: Copilot,400,0.6548466840201038
+trailer: Cursor,583,0.9544390419593013
+trailer: Codex,77,0.12605798667386997
+trailer: OpenAI,4,0.006548466840201038
+trailer: Devin,15,0.024556750650753894
+trailer: Gemini,22,0.03601656762110571
+trailer: Jules,1,0.0016371167100502596
+trailer: Aider,15,0.024556750650753894
+trailer: Windsurf,0,0.0
+trailer: Cline,0,0.0
+trailer: Amp,0,0.0
+(a) any trailer pattern,17518,28.679010526660445
+bot login: Copilot,81,0.13260645351407102
+bot login: devin-ai-integration[bot],10,0.016371167100502595
+bot login: google-labs-jules[bot],6,0.009822700260301557
+bot login: Claude,3,0.004911350130150778
+bot login: factory-droid[bot],1,0.0016371167100502596
+(b) any agent bot login,101,0.16534878771507622
+(a) AND (b),38,0.06221043498190986
+TOTAL agent-authored (first commit),17581,28.782148879393613
+TOTAL agent-authored (last commit),17415,28.51038750552527
+agent on first OR last commit,20421,33.43156033593635

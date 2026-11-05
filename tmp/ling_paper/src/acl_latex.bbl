@@ -1,0 +1,108 @@
+\begin{thebibliography}{21}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{{Anthropic}(2025)}]{anthropic2025agentskills}
+{Anthropic}. 2025.
+\newblock \href {https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview} {Agent skills overview}.
+
+\bibitem[{Cemri et~al.(2025)Cemri, Pan, Yang, Agrawal, Chopra, Tiwari, Keutzer, Parameswaran, Klein, Ramchandran et~al.}]{cemri2025multi}
+Mert Cemri, Melissa~Z Pan, Shuyi Yang, Lakshya~A Agrawal, Bhavya Chopra, Rishabh Tiwari, Kurt Keutzer, Aditya Parameswaran, Dan Klein, Kannan Ramchandran, and 1 others. 2025.
+\newblock Why do multi-agent llm systems fail?
+\newblock \emph{arXiv preprint arXiv:2503.13657}.
+
+\bibitem[{Chen et~al.(2024)Chen, Xiao, Zhang, Luo, Lian, and Liu}]{chen2024bge}
+Jianlv Chen, Shitao Xiao, Peitian Zhang, Kun Luo, Defu Lian, and Zheng Liu. 2024.
+\newblock Bge m3-embedding: Multi-lingual, multi-functionality, multi-granularity text embeddings through self-knowledge distillation.
+\newblock \emph{arXiv preprint arXiv:2402.03216}, 4(5).
+
+\bibitem[{Jin et~al.(2026)Jin, Peng, Yu, Yuan, and Wang}]{jin2026agentprimitives}
+Haibo Jin, Kuang Peng, Ye~Yu, Xiaopeng Yuan, and Haohan Wang. 2026.
+\newblock Agent primitives: Reusable latent building blocks for multi-agent systems.
+\newblock \emph{arXiv preprint arXiv:2602.03695}.
+
+\bibitem[{Lee(2025)}]{dive}
+Han Lee. 2025.
+\newblock Claude agent skills: A first principles deep dive.
+\newblock \url{leehanchung.github.io/blogs/2025/10/26/claude-skills-deep-dive/}.
+
+\bibitem[{Liu et~al.(2026{\natexlab{a}})Liu, Upadhyay, Chhetri, Siddique, and Farooq}]{liu2026large}
+Daniel Liu, Krishna Upadhyay, Vinaik Chhetri, AB~Siddique, and Umar Farooq. 2026{\natexlab{a}}.
+\newblock A large-scale study on the development and issues of multi-agent ai systems.
+\newblock \emph{arXiv preprint arXiv:2601.07136}.
+
+\bibitem[{Liu et~al.(2026{\natexlab{b}})Liu, Wang, Feng, Zhang, Xu, Deng, Li, and Zhang}]{liu2026agent}
+Yi~Liu, Weizhe Wang, Ruitao Feng, Yao Zhang, Guangquan Xu, Gelei Deng, Yuekang Li, and Leo Zhang. 2026{\natexlab{b}}.
+\newblock Agent skills in the wild: An empirical study of security vulnerabilities at scale.
+\newblock \emph{arXiv preprint arXiv:2601.10338}.
+
+\bibitem[{Liu et~al.(2025)Liu, Sra, Inala, and Wang}]{liu2025reuseit}
+Yimeng Liu, Misha Sra, Jeevana~Priya Inala, and Chenglong Wang. 2025.
+\newblock Reuseit: Synthesizing reusable ai agent workflows for web automation.
+\newblock \emph{arXiv preprint arXiv:2510.14308}.
+
+\bibitem[{OpenAI(2026)}]{tiktoken}
+OpenAI. 2026.
+\newblock tiktoken.
+\newblock \url{https://github.com/openai/tiktoken}.
+
+\bibitem[{openclaw Community(2026)}]{openclaw}
+openclaw Community. 2026.
+\newblock openclaw.
+\newblock \url{https://github.com/openclaw/openclaw}.
+
+\bibitem[{Qwen et~al.(2025)Qwen, :, Yang, Yang, Zhang, Hui, Zheng, Yu, Li, Liu, Huang, Wei, Lin, Yang, Tu, Zhang, Yang, Yang, Zhou, Lin, Dang, Lu, Bao, Yang, Yu, Li, Xue, Zhang, Zhu, Men, Lin, Li, Tang, Xia, Ren, Ren, Fan, Su, Zhang, Wan, Liu, Cui, Zhang, and Qiu}]{qwen2025qwen25technicalreport}
+Qwen, :, An~Yang, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo~Zheng, Bowen Yu, Chengyuan Li, Dayiheng Liu, Fei Huang, Haoran Wei, Huan Lin, Jian Yang, Jianhong Tu, Jianwei Zhang, Jianxin Yang, Jiaxi Yang, Jingren Zhou, and 25 others. 2025.
+\newblock \href {https://arxiv.org/abs/2412.15115} {Qwen2.5 technical report}.
+\newblock \emph{Preprint}, arXiv:2412.15115.
+
+\bibitem[{Raheem and Hossain(2025)}]{raheem2025agentic}
+Tayiba Raheem and Gahangir Hossain. 2025.
+\newblock Agentic ai systems: Opportunities, challenges, and trustworthiness.
+\newblock In \emph{2025 IEEE International Conference on Electro Information Technology (eIT)}, pages 618--624. IEEE.
+
+\bibitem[{Sapkota et~al.(2025)Sapkota, Roumeliotis, and Karkee}]{sapkota2025ai}
+Ranjan Sapkota, Konstantinos~I Roumeliotis, and Manoj Karkee. 2025.
+\newblock Ai agents vs. agentic ai: A conceptual taxonomy, applications and challenges.
+\newblock \emph{arXiv preprint arXiv:2505.10468}.
+
+\bibitem[{Schmotz et~al.(2025)Schmotz, Abdelnabi, and Andriushchenko}]{schmotz2025agent}
+David Schmotz, Sahar Abdelnabi, and Maksym Andriushchenko. 2025.
+\newblock Agent skills enable a new class of realistic and trivially simple prompt injections.
+\newblock \emph{arXiv preprint arXiv:2510.26328}.
+
+\bibitem[{Shinn et~al.(2023)Shinn, Cassano, Gopinath, Narasimhan, and Yao}]{shinn2023reflexion}
+Noah Shinn, Federico Cassano, Ashwin Gopinath, Karthik Narasimhan, and Shunyu Yao. 2023.
+\newblock Reflexion: Language agents with verbal reinforcement learning.
+\newblock \emph{Advances in Neural Information Processing Systems}, 36:8634--8652.
+
+\bibitem[{Wang et~al.(2023)Wang, Xie, Jiang, Mandlekar, Xiao, Zhu, Fan, and Anandkumar}]{wang2023voyager}
+Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi Fan, and Anima Anandkumar. 2023.
+\newblock Voyager: An open-ended embodied agent with large language models.
+\newblock \emph{arXiv preprint arXiv:2305.16291}.
+
+\bibitem[{Wang et~al.(2024)Wang, Ma, Feng, Zhang, Yang, Zhang, Chen, Tang, Chen, Lin et~al.}]{wang2024survey}
+Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu~Chen, Yankai Lin, and 1 others. 2024.
+\newblock A survey on large language model based autonomous agents.
+\newblock \emph{Frontiers of Computer Science}, 18(6):186345.
+
+\bibitem[{Wu and Zhang(2026)}]{wu2026agent}
+Yaxiong Wu and Yongyue Zhang. 2026.
+\newblock Agent skills from the perspective of procedural memory: A survey.
+\newblock \emph{Authorea Preprints}.
+
+\bibitem[{Wu et~al.(2025)Wu, Zhong, Kim, and Xiong}]{wu2025generativesearchengineslike}
+Yujiang Wu, Shanshan Zhong, Yubin Kim, and Chenyan Xiong. 2025.
+\newblock \href {https://arxiv.org/abs/2510.11438} {What generative search engines like and how to optimize web content cooperatively}.
+\newblock \emph{Preprint}, arXiv:2510.11438.
+
+\bibitem[{Yao et~al.(2022)Yao, Zhao, Yu, Du, Shafran, Narasimhan, and Cao}]{yao2022react}
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik~R Narasimhan, and Yuan Cao. 2022.
+\newblock React: Synergizing reasoning and acting in language models.
+\newblock In \emph{The eleventh international conference on learning representations}.
+
+\bibitem[{Zheng et~al.(2025)Zheng, Fatemi, Jin, Wang, Gandhi, Song, Gu, Srinivasa, Liu, Neubig et~al.}]{zheng2025skillweaver}
+Boyuan Zheng, Michael~Y Fatemi, Xiaolong Jin, Zora~Zhiruo Wang, Apurva Gandhi, Yueqi Song, Yu~Gu, Jayanth Srinivasa, Gaowen Liu, Graham Neubig, and 1 others. 2025.
+\newblock Skillweaver: Web agents can self-improve by discovering and honing skills.
+\newblock \emph{arXiv preprint arXiv:2504.07079}.
+
+\end{thebibliography}

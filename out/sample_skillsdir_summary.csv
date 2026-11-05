@@ -1,0 +1,4 @@
+group,n,copy_count==1,batch_size<10,copy==1 & batch<10,age_days>=60,distinct_repos,distinct_first_commits,sample
+agent,4917,3862,2895,2303,2646,1479,2148,skills-dir
+human,14921,11662,9641,7640,11319,4415,7023,skills-dir
+all,19838,15524,12536,9943,13965,5583,9171,skills-dir

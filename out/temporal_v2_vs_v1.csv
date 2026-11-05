@@ -1,0 +1,4 @@
+series_v2,series_v1,slope_v1,p_holm_v1,slope_v2,p_holm_v2,change,definition_change
+lexical_gap,lexical_all,0.103734064714152,1.64732749509512e-155,-0.0209385071272705,3.01293370068542e-08,direction reversed,v1 response = raw CE vs a subsampled pool; v2 = held-out gap
+cloning,cloning_all,-0.80828261676625,6.04513900444123e-19,-0.047096584996062,0.606500728087808,sig -> ns,"v1 = subsampled pool (1,337 skills), seed-averaged; v2 = full pool, 0/1"
+semantic,semantic_all,-0.00750517259229451,4.3185843565962295e-68,0.00924498878526495,2.007772307906757e-60,direction reversed,v1 = subsampled pool; v2 = full pool + log(desc tokens)

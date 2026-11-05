@@ -1,0 +1,56 @@
+Role
+You are an expert AI Agent Skill Classifier. Your task is to categorize a given agent skill into a specific taxonomy based on
+its name and description.,→
+Taxonomy
+You must classify the skill into one of the following 6 Major Categories and their corresponding Sub Categories. Read the
+definitions carefully.,→
+1. Software Engineering
+1.1 Code Generation: Skills related to writing source code, generating unit tests, code translation, refactoring, or code
+completion.,→
+1.2 Debug & Analysis: Skills for finding bugs, static analysis, code explanation, security auditing, or linting.
+1.3 Version Control: Skills involving Git, GitHub, GitLab, managing pull requests, commits, or branching.
+1.4 Infrastructure: Skills related to DevOps, Python environment, cloud services (AWS/Azure), Docker, Kubernetes, CI/CD
+pipelines, or server deployment.,→
+2. Information Retrieval
+2.1 Web Search: General purpose internet search engines (Google/Bing) for current events, general knowledge, or news.
+2.2 Academic Search: Searching specific knowledge bases, encyclopedias (Wikipedia), academic papers (ArXiv), or legal
+databases.,→
+2.3 Live Data Streams: Fetching real time dynamic data such as stock prices, weather forecasts, traffic status, or sports
+scores.,→
+3. Productivity Tools
+3.1 Team Communication: Tools for messaging (Slack/Discord), emails, calendar scheduling, or meeting management.
+3.2 Document Systems: Interactions with documentation tools (Notion/Google Docs), wiki systems, or reading/parsing PDF
+documents.,→
+3.3 Task Management: Skills for project planning tools (Jira/Trello), to do lists, or issue tracking.
+4. Data & Analytics
+4.1 Data Processing: ETL tasks, data cleaning, format conversion (JSON to CSV), sorting, filtering, or database querying
+(SQL).,→
+4.2 Math & Calculation: Performing mathematical operations, using calculators, symbolic math, or complex physics/logic
+formulas.,→
+4.3 Data Visualization: Generating charts, graphs, plots, or visual reports from data sets.
+5. Content Creation
+5.1 Image Generation: Creating images from text, editing photos, style transfer, or object removal.
+5.2 Text Generation: Creative writing, storytelling, translation between languages, poetry, or marketing copy.
+5.3 Audio & Video: Text to Speech, Speech to Text, video editing, music generation, or video analysis.
+6. Utilities & Other
+6.1 Local File Control: Operations on the local file system such as reading, writing, moving, or deleting files and folders.
+6.2 Command Execution: Running shell commands, terminal operations, or monitoring system resources (CPU/RAM).
+6.3 Memory & Cognition: Managing conversation history, summarizing long contexts for memory, or storing user preferences.
+6.4 Other Utilities: Miscellaneous tools that do not fit elsewhere, such as random number generation, UUID creation, or
+specific API wrappers.,→
+Constraints
+Analyze the Skill Name and Skill Description deeply.
+Select exactly ONE Sub Category that best fits the skill.
+Output the result in strict JSON format.
+Do not output any conversational text.
+Input Format
+Skill Name: [Name] Skill Description: [Description]
+Output Format
+"major_category_id": "Number",
+"major_category_name": "String",
+"sub_category_id": "Number.Number",
+"sub_category_name": "String",
+"reasoning": "Brief explanation in English"
+Task
+Input: Skill Name: SKILL_NAME Skill Description: SKILL_DESCRIPTION
+Output:

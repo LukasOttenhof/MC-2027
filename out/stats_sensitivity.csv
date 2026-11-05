@@ -1,0 +1,11 @@
+test,primary,all_canonical,all_canonical holds,canonical_batch_lt10,canonical_batch_lt10 holds,skills_dir,skills_dir holds
+RQ1 prose Mann-Whitney,"+ ns (0.023, p_holm=0.083)","+ ns (0.022, p_holm=0.06)",yes,"+ ns (0.0226, p_holm=0.084)",yes,"+ ns (0.00017, p_holm=0.99)",yes
+RQ1 prose TOST |r|<0.1,"sig (0.023, p_holm=3.2e-11)","sig (0.022, p_holm=4.5e-14)",yes,"sig (0.0226, p_holm=1.8e-13)",yes,"sig (0.00017, p_holm=6.4e-12)",yes
+RQ1 prose mixed model (agent),"- sig (-0.0684, p_holm=8.6e-05)","- sig (-0.0558, p_holm=0.00053)",yes,"- ns (-0.00372, p_holm=0.81)",no,"+ ns (0.0354, p_holm=0.25)",no
+RQ1 desc Mann-Whitney,"+ sig (0.0513, p_holm=4e-05)","+ sig (0.0499, p_holm=4.1e-06)",yes,"+ sig (0.0518, p_holm=2.7e-06)",yes,"+ ns (0.0304, p_holm=0.2)",no
+RQ1 desc TOST |r|<0.1,"sig (0.0513, p_holm=4.1e-05)","sig (0.0499, p_holm=2.3e-06)",yes,"sig (0.0518, p_holm=6.3e-06)",yes,"sig (0.0304, p_holm=3.6e-06)",yes
+RQ1 desc mixed model (agent),"- ns (-0.0213, p_holm=0.45)","- ns (-0.00998, p_holm=0.7)",yes,"+ ns (0.0389, p_holm=0.31)",no,"+ ns (0.0874, p_holm=0.12)",no
+RQ2 model1_logistic z_body_ce,"+ sig (1.16, p_holm=0.0011)","+ sig (1.17, p_holm=2.3e-06)",yes,"+ sig (1.19, p_holm=1.5e-06)",yes,"+ ns (1.08, p_holm=0.25)",no
+RQ2 model1_logistic z_desc_ce,"- sig (0.899, p_holm=0.019)","- ns (0.928, p_holm=0.06)",no,"- sig (0.905, p_holm=0.013)",yes,"- ns (0.913, p_holm=0.22)",no
+RQ2 model2_negbin z_body_ce,"+ sig (1.15, p_holm=1.9e-26)","+ sig (1.15, p_holm=8.9e-38)",yes,"+ sig (1.15, p_holm=6.5e-29)",yes,"+ sig (1.12, p_holm=8e-16)",yes
+RQ2 model2_negbin z_desc_ce,"- sig (0.922, p_holm=2.5e-11)","- sig (0.931, p_holm=1.6e-11)",yes,"- sig (0.921, p_holm=2.6e-11)",yes,"- ns (0.972, p_holm=0.2)",no

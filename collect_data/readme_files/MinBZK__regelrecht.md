@@ -1,0 +1,130 @@
+# regelrecht
+
+[![CI](https://github.com/MinBZK/regelrecht/actions/workflows/ci.yml/badge.svg)](https://github.com/MinBZK/regelrecht/actions/workflows/ci.yml)
+[![License: EUPL-1.2](https://img.shields.io/badge/License-EUPL--1.2-blue.svg)](https://opensource.org/licenses/EUPL-1.2)
+[![Rust 2021](https://img.shields.io/badge/Rust-2021_edition-orange.svg)](https://doc.rust-lang.org/edition-guide/rust-2021/)
+[![Mutation Testing](https://github.com/MinBZK/regelrecht/actions/workflows/mutation-testing.yml/badge.svg)](https://github.com/MinBZK/regelrecht/actions/workflows/mutation-testing.yml)
+[![Docs](https://img.shields.io/badge/docs-regelrecht-green.svg)](https://docs.regelrecht.rijks.app)
+
+Machine-readable Dutch law execution. regelrecht takes legal texts, encodes them as structured YAML, and runs them as deterministic decision logic.
+
+## What does it do
+
+- The engine takes a regulation and a set of inputs, evaluates the decision logic, and returns a result with a full explanation trail
+- Laws are tested against real-world scenarios using BDD (Gherkin) tests, many derived from legislative explanatory memoranda
+- A harvester downloads and tracks Dutch legislation from the official BWB repository
+- Regulations can be edited through a web UI with live execution preview
+
+## Components
+
+### Rust packages
+
+| Package | Description |
+|---------|-------------|
+| [packages/engine/](packages/engine/) | Law execution engine (also compiles to WASM) |
+| [packages/harvester/](packages/harvester/) | Downloads Dutch legislation from BWB |
+| [packages/pipeline/](packages/pipeline/) | PostgreSQL job queue for law processing |
+| [packages/admin/](packages/admin/) | Admin dashboard API (Axum) |
+| [packages/editor-api/](packages/editor-api/) | Backend API for the law editor |
+| [packages/corpus/](packages/corpus/) | Git integration for the regulation corpus |
+| [packages/shared/](packages/shared/) | Shared domain types across crates |
+| [packages/tui/](packages/tui/) | Terminal dashboard (Ratatui) |
+
+### Frontends and sites
+
+| Directory | Description |
+|-----------|-------------|
+| [frontend/](frontend/) | Law editor UI (Vue 3 + Vite) |
+| [frontend-lawmaking/](frontend-lawmaking/) | Law-making process visualization (Vue 3 + Vite) |
+| [docs/](docs/) | Astro site: landing page + documentation |
+
+### Data and testing
+
+| Directory | Description |
+|-----------|-------------|
+| [corpus/regulation/](corpus/regulation/) | Dutch regulations in machine-readable YAML |
+| [schema/](schema/) | Versioned JSON schema for the law format (current: v0.5.2) |
+| [features/](features/) | Gherkin BDD scenarios for law execution |
+| [packages/grafana/](packages/grafana/) | Grafana monitoring dashboards |
+
+## Deployed services
+
+| Service | URL |
+|---------|-----|
+| Editor | https://editor.regelrecht.rijks.app |
+| Landing page | https://regelrecht.rijks.app |
+| Documentation | https://docs.regelrecht.rijks.app |
+| Law-making | https://lawmaking.regelrecht.rijks.app |
+| Harvester admin | https://harvester-admin.regelrecht.rijks.app |
+| Grafana | https://grafana.regelrecht.rijks.app |
+
+PR preview environments are deployed automatically and cleaned up when the PR is closed.
+
+## Getting started
+
+Prerequisites: [Rust](https://rustup.rs/) (stable) and [just](https://github.com/casey/just).
+
+```bash
+just check    # run all quality checks (format, lint, build, validate, tests)
+just test     # unit tests only
+just bdd      # BDD tests only
+```
+
+### Faster builds (recommended)
+
+Run `just dev-setup` once. It does three things:
+
+1. **Points every worktree at one shared target dir** — a new worktree reuses
+   the already-built dependency graph instead of cold-building ~600 crates.
+2. **Puts that target on fast local storage when the repo lives on a slow mount.**
+   A Rust build writes tens of thousands of small files; on a 9p/NFS/SMB mount
+   (e.g. a WSL2 or Docker-Desktop dev container where the repo is a Windows
+   drive) that I/O dominates build time — often more than everything else
+   combined. `dev-setup` detects this and relocates the target to
+   `~/.cache/regelrecht/` (local disk). This is usually the single biggest win.
+3. **Installs [mold](https://github.com/rui314/mold) + `sccache`.** mold (wired
+   into `packages/.cargo/config.toml`) speeds up linking and is a hard
+   requirement for the dev recipes; `sccache` is installed but left off locally.
+
+`sccache` is disabled locally because it requires `CARGO_INCREMENTAL=0` and so
+disables incremental compilation — which hurts the `just dev` edit-rebuild loop.
+Enable it only for cold or flag-varying builds:
+
+```bash
+export RUSTC_WRAPPER=sccache CARGO_INCREMENTAL=0
+```
+
+CI uses both mold and sccache (see `.github/workflows/ci.yml`).
+
+### Running a dev stack
+
+```bash
+just dev               # full native dev stack (admin + both frontends + grafana/prometheus)
+just dev-frontend            # all frontends (editor 7300, admin 7400, lawmaking 7500), no observability
+just dev-frontend editor     # just the editor (editor-api + editor UI + DB)
+just dev-frontend admin      # just the admin API + admin UI + DB
+just dev-frontend lawmaking  # just the lawmaking UI (no backend)
+just dev-down          # stop whichever of the above is running
+```
+
+`dev-frontend` with no argument starts every frontend; pass `editor`, `admin`,
+or `lawmaking` to start just one. Either way it starts only the components those
+frontends need — no grafana, prometheus, or workers. The editor runs with real
+SSO against the central
+Keycloak, so it needs `.env.sso-local` (copy `.env.sso-local.example`). It and
+`just dev` are mutually exclusive (they share `.dev-pids` and ports) — run one at
+a time.
+
+Vite ports default to `7300/7500` (overridable via `EDITOR_PORT` /
+`LAWMAKING_PORT`). When a native backend can't reach Postgres
+on `localhost` (e.g. a WSL2/Docker-Desktop dev container, where Postgres is
+published on the Docker host), point it at `host.docker.internal`: for the
+admin / `just dev` paths set `DB_HOST=host.docker.internal` in `.env`; for the
+editor that host comes from `DATABASE_URL` in `.env.sso-local` (the
+`.env.sso-local.example` already uses `host.docker.internal`).
+
+See the [docs site](https://docs.regelrecht.rijks.app) for full development instructions.
+
+## License
+
+[EUPL-1.2](LICENSE)

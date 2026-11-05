@@ -1,0 +1,162 @@
+# AB Method
+
+A workflow system for Claude Code and Codex. It grills a problem into a domain-grounded plan, then either drives it through test-driven missions you review one at a time, or hands it to an autonomous `/goal` loop that runs to a verifiable stop condition.
+
+## Installation
+
+```bash
+npx ab-method
+```
+
+The installer detects your environment and installs accordingly:
+
+| Detected        | Result                                                  |
+|-----------------|---------------------------------------------------------|
+| `.claude/` only | Slash commands + skills under `.claude/`                |
+| `.agents/` only | Skills under `.agents/skills/` (Codex layout)           |
+| Both            | Both targets receive the right files                    |
+| Neither         | Asks which to install (default: both)                   |
+
+It also installs in every case:
+
+- `.ab-method/` — workflow definitions and the structure index
+- `docs/architecture/` and `docs/tasks/` — output scaffolding
+- Helper skills: `grill-with-docs`, `grill-me`, `tdd`, `domain-model`, `ubiquitous-language`, `critique-plan`, `reconcile-roadmap`, `review-implementation`, `sync-architecture`, `improve-codebase-architecture`, `request-refactor-plan`, `to-issues`, `to-prd`, `write-a-skill`
+- Workflow skills: `ab-create-task`, `ab-create-goal`, `ab-analyze-project`, and one per workflow
+- Slash commands (Claude only): `/ab-master` plus one per workflow
+- `AGENTS.md` (Codex only): orients Codex and lists the workflow skills
+- Optional built-in subagents (Claude only, prompted)
+
+Skills are copied as real files, not symlinks — portable across OS and CI.
+
+## Claude Code vs Codex
+
+The workflows are identical; only the trigger differs.
+
+- **Claude Code** — run a workflow with its slash command: `/create-task`, `/create-goal`, `/analyze-project`, etc.
+- **Codex** — Codex has no repo-shared slash commands, so each workflow ships as an `ab-*` skill. Invoke one explicitly with `/skills` or `$ab-create-task`, or just describe your intent and Codex matches the skill by its description. `AGENTS.md` tells Codex the rest.
+
+Both read the same `.ab-method/core/*.md` definitions and the same `.ab-method/structure/index.yaml`.
+
+### Subagent nesting — a real runtime difference
+
+The two runtimes differ in one way that matters for roadmap execution, and it was verified empirically (a subagent asked to spawn its own subagent):
+
+| Runtime | Subagent mechanism | Can a subagent spawn another? |
+|---------|--------------------|-------------------------------|
+| **Claude Code** | `Agent` / `Task` tool | ✅ **Yes** — nesting works (verified two levels deep) |
+| **Codex** | `multi_agent_v1.spawn_agent` | ❌ **No** — one level only (`NESTING_UNAVAILABLE`) |
+
+Because of this, `/start-roadmap` picks its execution shape by runtime:
+
+- **On Claude Code it nests by default:** each task runs in its own task-subagent that spawns the task's mission-subagents inside it (`roadmap → task-agent → mission-agents`). The point is per-task context isolation — the parent orchestrator's context stays lean no matter how big the roadmap, because each task's mission churn lives in its own window.
+- **On Codex it stays flat:** the parent run spawns each task's mission-subagents directly — one level, never a subagent-that-spawns-subagents. Task structure lives in `roadmap.md`, not in an extra agent layer.
+
+If the runtime can't be determined it falls back to flat, which runs correctly on both. Everything else about a roadmap run (dependency gate, topological order, commit-per-mission, worktree isolation) is identical either way.
+
+## Commands
+
+| Command               | Purpose                                                                 |
+|-----------------------|-------------------------------------------------------------------------|
+| `/mastermind`         | Intelligent entry point — routes your intent to the right workflow, helps decide goal vs task vs roadmap, explains the method |
+| `/create-roadmap`     | Turn a bigger idea into a dependency-ordered DAG of tasks; plan each via `/create-task` |
+| `/start-roadmap`      | Execute a planned roadmap in dependency order; independent tasks optionally parallel  |
+| `/create-task`        | Define a task; always grills, runs every mission through `tdd`. Roadmap-aware        |
+| `/create-task-from-handoff` | Resume a handoff spun off mid-grill into a task; continues the grill, then runs `create-task` |
+| `/create-goal`        | Produce a ready-to-run prompt for an autonomous `/goal` loop            |
+| `/extend-goal`        | Extend an existing goal, building on what the `/goal` run implemented   |
+| `/resume-task`        | Continue an existing task from its progress tracker                     |
+| `/start-task`         | Run a task autonomously: each mission in a subagent, commit per mission |
+| `/extend-task`        | Append new missions to an existing task                                 |
+| `/test-mission`       | Retroactive test coverage for code not written test-first               |
+| `/analyze-project`    | Full architecture sweep — domain + tech-stack + FE/BE patterns          |
+| `/analyze-frontend`   | Frontend patterns only                                                  |
+| `/analyze-backend`    | Backend patterns only                                                   |
+| `/update-architecture`| Refresh architecture and domain docs after impactful changes            |
+| `/ab-master [name]`   | Master controller — lists workflows, or runs the named one              |
+
+## Core principles
+
+1. Always grill — `/create-task` and `/create-goal` invoke `grill-with-docs` on every run, no skip.
+2. Always TDD — every mission runs red-green-refactor through the `tdd` skill; the test is the spec.
+3. No mission docs — missions are one-line entries in `progress-tracker.md`; tight summaries on completion.
+4. One task at a time — focus, conserve context.
+5. Backend-first for full-stack tasks — types feed the frontend.
+6. Never lose a tangent — when a grill surfaces a side-topic that deserves its own task, the `handoff` skill captures it under `docs/handoffs/` instead of derailing the current grill; `/create-task-from-handoff` resumes it later.
+7. Parallel only by consent — independent missions can be tagged `[pp-1]`, `[pp-2]`, ... and run concurrently in subagents; untagged missions are sequential barriers. The workflow always asks before tagging — sequential is the default.
+8. Critique before, review after — `critique-plan` stress-tests the drafted plan against the domain model before coding, and `review-implementation` runs three critics on the diff after. Both push back **only on real issues** — a sound plan or a clean diff produces nothing. No suggestion-for-its-own-sake.
+
+`grill-with-docs` reads `UBIQUITOUS_LANGUAGE.md` and `CONTEXT.md`, challenges terminology against them, and updates `CONTEXT.md` and `docs/adr/` inline as decisions crystallise.
+
+### Pre- and post-implementation analysis
+
+Critic layers bracket every implementation, all anchored in the domain model and all **opt-in-silent** — they speak only when there is a genuine problem:
+
+- **`critique-plan` (pre-implementation, advisory).** Before missions are validated (in `/create-task`) or the task graph is handed off (in `/create-roadmap`), a read-only domain critic challenges the plan against `UBIQUITOUS_LANGUAGE.md`, `CONTEXT.md`, and `docs/adr/`. It pushes back on genuine conflicts — terminology drift, wrong bounded context, an ADR contradiction, a reinvented concept, a bad seam in the DAG — and stays silent otherwise. You resolve each pushback (amend the plan, or dismiss with a load-bearing reason that may become an ADR).
+- **`reconcile-roadmap` (pre-execution, roadmap-level, advisory).** Once a roadmap's tasks are all planned, this read-only critic reads *every* planned task's `progress-tracker.md` **together** and checks the finished plans cohere as a system — catching discrepancies only visible *between* plans that `critique-plan` structurally can't see (it judges one plan at a time). It fires on a consumer with no producer, a coverage gap, duplicated work, a reversed/missing edge, cross-task terminology drift, or conflicting assumptions. Standalone (`/reconcile-roadmap <name>`), run before `/start-roadmap`; silent when the plans line up.
+- **`review-implementation` (post-implementation).** After a task's missions are done, three read-only critics run in parallel on the task's diff: **cleaner-architecture** (shallow modules the change introduced, via the deletion test), **slop-defender** (AI code-slop — speculative generality, pass-through wrappers, dead code, comments that restate code), and **reusability-inspector** (logic that duplicates an existing util/service/type). Each returns nothing when the diff is clean. In autonomous runs (`/start-task`, `/start-roadmap`) the orchestrator auto-applies only **safe** fixes (mechanical, test-covered, no behavior change — each gated on green tests) and writes **everything** to `docs/tasks/<task>/review.md` next to the tracker: safe fixes marked applied, riskier findings left open for you to read afk. Interactive runs present the findings for you to pick instead.
+- **`sync-architecture` (post-implementation, docs).** Right after the review, a single read-only detector runs on the same diff — asking not "is this good code?" but "does this diff introduce anything the docs don't yet know about?" It finds new endpoints, patterns, dependencies, domain terms, and ADR-worthy decisions the change added, and routes each to the exact doc it belongs in (reusing `/update-architecture`'s routing). Autonomous runs apply only **append-only** safe additions (a new Entry Points line, a new dependency, a new pattern section — committed as `docs(<task>): sync architecture docs`) and defer anything that rewrites prose, reshapes the domain, or is ADR-worthy to `/update-architecture` / `/domain-model`. This is the automated detection half of `/update-architecture`, so the architecture docs stay live instead of drifting until someone refreshes them by hand. Silent when the task introduced nothing doc-worthy.
+
+## Task vs Goal vs Roadmap
+
+- `/create-task` breaks work into missions you review and run through `tdd` yourself, one at a time. Use when you want to stay in the loop.
+- `/create-goal` does the same grilling and doc-grounding, but emits a single `goal.md` prompt for an autonomous `/goal` loop (Claude Code or Codex) plus a `progress-tracker.md` the loop maintains. Use for one continuous objective with a verifiable stop condition.
+- `/create-roadmap` is the layer **above** tasks: it turns a bigger idea into a dependency-ordered DAG of tasks (a schema before the API before the UI), then hands you a `/create-task` prompt per task in dependency order. Use when the work is several distinct, ordered tasks.
+- `/start-task` runs one existing task with the `/goal` philosophy — every remaining mission in a subagent (tdd, tracker updated per mission), tests verified and a commit made after each. It starts immediately on invocation (no "Proceed?" prompt) and runs with no prompts until done. You review commits instead of missions.
+- `/start-roadmap` is the same idea one level up: it verifies every task's plan exists, then runs the whole graph in dependency order — each task by `/start-task` rules, independent tasks optionally parallelized in git worktrees. Its **execution shape is runtime-adaptive** (see below): nested subagents on Claude Code, flat one-level orchestration on Codex.
+
+The method is **fractal**: `roadmap → tasks` mirrors `task → missions`. `depends-on` edges between tasks are the task-level counterpart of `[pp-x]` groups between missions — independent units run concurrently, dependent ones wait.
+
+`/start-roadmap` is **re-runnable and incremental**. After a long roadmap run (e.g. a PRD-sized build), use `/extend-task` to add missions to any task — it reopens that task in `roadmap.md`. Re-running `/start-roadmap` then executes only the tasks that have unfinished work, in dependency order, and skips everything already done. A task counts as "needs work" whenever its tracker has an unchecked mission, so tweaks flow through the same dependency discipline as the original build.
+
+## Workflow phases
+
+1. Baseline — `/analyze-project` produces `UBIQUITOUS_LANGUAGE.md`, `CONTEXT.md`, and three lean architecture docs.
+2. Sharpen — the `domain-model` skill grills the domain language and captures ADRs.
+3. Build — `/create-task` or `/create-goal` grills, `critique-plan` stress-tests the plan against the domain model, then either TDD-loops missions or hands off a goal prompt, and `review-implementation` critiques the resulting diff. For multi-task efforts, `/create-roadmap` draws the task graph and `/start-roadmap` runs it in dependency order.
+4. Maintain — `/update-architecture` keeps the baseline fresh.
+
+## File layout
+
+```
+.claude/commands/        Slash commands (one per workflow)
+.ab-method/
+  core/                  Workflow definitions
+  structure/index.yaml   Configurable paths and outputs
+
+UBIQUITOUS_LANGUAGE.md   Domain glossary
+CONTEXT.md               Bounded-context overview
+                         (or CONTEXT-MAP.md + per-context files)
+
+docs/
+  architecture/          tech-stack.md, frontend-patterns.md, backend-patterns.md
+  adr/                   Decision records, created lazily by /domain-model
+  tasks/<task-name>/     progress-tracker.md (single source of truth)
+                         review.md (post-implementation review; autonomous runs)
+  goals/<goal-name>/     goal.md + progress-tracker.md
+  handoffs/<slug>.md     Tangents spun off mid-grill, awaiting their own task
+```
+
+## Configuration
+
+All paths are configurable in `.ab-method/structure/index.yaml`. Every workflow checks this file first to know where to read from and write to. `workflow_outputs` maps each workflow to its output destinations.
+
+## Examples
+
+```bash
+/create-task
+# Grills (problem, scope, behavior, constraints, anchors), reads the
+# domain + architecture docs, writes a slim progress-tracker.md with
+# all missions, then runs each mission through the tdd skill.
+
+/create-goal
+# Grills the same way, then writes docs/goals/<name>/goal.md — paste
+# its contents into /goal to run the objective autonomously.
+
+/resume-task
+# Reads progress-tracker.md, loads context, continues the next mission.
+
+/start-task <task-name>
+# Runs the remaining missions autonomously — each in a subagent that
+# updates the tracker, with a commit after every green mission.
+```

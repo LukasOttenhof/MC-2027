@@ -1,0 +1,23 @@
+"model","term","estimate","se","z","p","method","converged","note","n","n_repos"
+"A_any_spread","(Intercept)",-7.67982099380999,0.203862847882761,-37.6715084360371,1.45456381788921e-310,"lme4::glmer binomial (1|repo), ML Laplace",TRUE,"",31630,6366
+"A_any_spread","z_body_ce",-0.286695548646786,0.0368732023870867,-7.77517357014776,7.5344026057332e-15,"lme4::glmer binomial (1|repo), ML Laplace",TRUE,"",31630,6366
+"A_any_spread","z_desc_ce",-0.000360536547570523,0.0348305664506009,-0.0103511537224599,0.991741121743438,"lme4::glmer binomial (1|repo), ML Laplace",TRUE,"",31630,6366
+"A_any_spread","agent",-0.561815174392489,0.0948789177316259,-5.92139105108299,3.1922976065625e-09,"lme4::glmer binomial (1|repo), ML Laplace",TRUE,"",31630,6366
+"A_any_spread","c_log_tokens",0.441621630004208,0.0315031631257145,14.0183266118993,1.20420690753155e-44,"lme4::glmer binomial (1|repo), ML Laplace",TRUE,"",31630,6366
+"A_any_spread","c_log_stars",0.120359304492262,0.101435688303217,1.18655777375393,0.23540210017337,"lme4::glmer binomial (1|repo), ML Laplace",TRUE,"",31630,6366
+"A_any_spread","has_scripts",0.537355439676541,0.0999184156940753,5.37794195338111,7.53420972204079e-08,"lme4::glmer binomial (1|repo), ML Laplace",TRUE,"",31630,6366
+"A_any_spread","c_log_age",1.04650281241608,0.0698955137301058,14.9723888783054,1.11252144017413e-50,"lme4::glmer binomial (1|repo), ML Laplace",TRUE,"",31630,6366
+"B_spread_count","(Intercept)",-5.22540104006946,0.113267708407548,-46.13319288908,0,"glmmTMB truncated_nbinom2 (1|repo), ML",TRUE,"",7580,1380
+"B_spread_count","z_body_ce",-0.402145890256531,0.0259399514299916,-15.502954635126,3.31299794939792e-54,"glmmTMB truncated_nbinom2 (1|repo), ML",TRUE,"",7580,1380
+"B_spread_count","z_desc_ce",-0.24198389610793,0.0245457772967799,-9.85847354443631,6.2999839771066e-23,"glmmTMB truncated_nbinom2 (1|repo), ML",TRUE,"",7580,1380
+"B_spread_count","agent",0.143832402858145,0.0861859884799303,1.66886062798524,0.095145003983586,"glmmTMB truncated_nbinom2 (1|repo), ML",TRUE,"",7580,1380
+"B_spread_count","c_log_tokens",0.184824884356337,0.0252806490182929,7.31092323708143,2.65313077190762e-13,"glmmTMB truncated_nbinom2 (1|repo), ML",TRUE,"",7580,1380
+"B_spread_count","c_log_stars",-0.297752094301439,0.0486274426743569,-6.12312879160424,9.1755467949862e-10,"glmmTMB truncated_nbinom2 (1|repo), ML",TRUE,"",7580,1380
+"B_spread_count","has_scripts",0.795599337599342,0.0707398862677569,11.2468280566345,2.4007095118312e-29,"glmmTMB truncated_nbinom2 (1|repo), ML",TRUE,"",7580,1380
+"B_check_glmnb","(Intercept)",-1.86072281777816,0.100050321154226,-18.5978695151802,3.34333214992932e-77,"MASS::glm.nb, cluster-robust SE by repo",TRUE,"",7580,1380
+"B_check_glmnb","z_body_ce",-0.331961795414704,0.0958720657232562,-3.46254973135703,0.000535083019377225,"MASS::glm.nb, cluster-robust SE by repo",TRUE,"",7580,1380
+"B_check_glmnb","z_desc_ce",-0.181891183911754,0.121015258460557,-1.50304338664069,0.132827856201949,"MASS::glm.nb, cluster-robust SE by repo",TRUE,"",7580,1380
+"B_check_glmnb","agent",-0.507940364092282,0.193550445487614,-2.62433063800304,0.00868194586588376,"MASS::glm.nb, cluster-robust SE by repo",TRUE,"",7580,1380
+"B_check_glmnb","c_log_tokens",0.25822791686249,0.0778283377646204,3.31791638212113,0.000906916300041789,"MASS::glm.nb, cluster-robust SE by repo",TRUE,"",7580,1380
+"B_check_glmnb","c_log_stars",-0.252698858254904,0.0517330407903114,-4.88467050060257,1.03601959282596e-06,"MASS::glm.nb, cluster-robust SE by repo",TRUE,"",7580,1380
+"B_check_glmnb","has_scripts",0.998065769196316,0.166059397662894,6.01029380596949,1.85187405850544e-09,"MASS::glm.nb, cluster-robust SE by repo",TRUE,"",7580,1380

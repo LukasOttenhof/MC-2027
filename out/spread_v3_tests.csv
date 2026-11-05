@@ -1,0 +1,25 @@
+sample,measure,test,p,p_holm,sig_holm_0.05
+all_canonical,near_spread,A_any_spread z_body_ce,2.54514169994573e-14,2.036113359956584e-13,True
+all_canonical,near_spread,A_any_spread z_desc_ce,0.934784344916687,0.934784344916687,False
+all_canonical,near_spread,B_spread_count z_body_ce,3.68074980922592e-50,4.048824790148512e-49,True
+all_canonical,near_spread,B_spread_count z_desc_ce,1.62327536290567e-22,1.6232753629056698e-21,True
+all_canonical,near_spread,A_any_spread LRT (both CE terms),5.37421511831603e-18,4.836793606484427e-17,True
+all_canonical,near_spread,B_spread_count LRT (both CE terms),4.79051731303772e-148,5.748620775645265e-147,True
+all_canonical,exact_spread,A_any_spread z_body_ce,0.389682983781283,0.8367538395938819,False
+all_canonical,exact_spread,A_any_spread z_desc_ce,0.01957876089426,0.13705132625982,False
+all_canonical,exact_spread,B_spread_count z_body_ce,0.19960131646455,0.7984052658582,False
+all_canonical,exact_spread,B_spread_count z_desc_ce,0.148284101013364,0.74142050506682,False
+all_canonical,exact_spread,A_any_spread LRT (both CE terms),0.0548273795610458,0.3289642773662748,False
+all_canonical,exact_spread,B_spread_count LRT (both CE terms),0.278917946531294,0.8367538395938819,False
+canonical_batch_lt10,near_spread,A_any_spread z_body_ce,3.57108378955646e-21,3.213975410600814e-20,True
+canonical_batch_lt10,near_spread,A_any_spread z_desc_ce,0.0212480315609346,0.0637440946828038,False
+canonical_batch_lt10,near_spread,B_spread_count z_body_ce,5.70956490991572e-06,4.567651927932576e-05,True
+canonical_batch_lt10,near_spread,B_spread_count z_desc_ce,3.74232366335109e-41,4.116556029686199e-40,True
+canonical_batch_lt10,near_spread,A_any_spread LRT (both CE terms),4.96607561803946e-40,4.9660756180394596e-39,True
+canonical_batch_lt10,near_spread,B_spread_count LRT (both CE terms),1.03249242914356e-93,1.238990914972272e-92,True
+canonical_batch_lt10,exact_spread,A_any_spread z_body_ce,0.000876537040941998,0.0052592222456519875,True
+canonical_batch_lt10,exact_spread,A_any_spread z_desc_ce,0.428527035965403,0.82284999202684,False
+canonical_batch_lt10,exact_spread,B_spread_count z_body_ce,0.41142499601342,0.82284999202684,False
+canonical_batch_lt10,exact_spread,B_spread_count z_desc_ce,0.00214773529443505,0.0085909411777402,True
+canonical_batch_lt10,exact_spread,A_any_spread LRT (both CE terms),0.00141637725529626,0.0070818862764813,True
+canonical_batch_lt10,exact_spread,B_spread_count LRT (both CE terms),6.45604202185527e-05,0.0004519229415298689,True

@@ -1,0 +1,50 @@
+<figure id="S4.F7" class="ltx_figure"><img src="2602.08004v1/radar_sub.png" id="S4.F7.g1" class="ltx_graphics ltx_centering ltx_img_landscape" style="aspect-ratio:471/354;" width="471" height="354" alt="Refer to caption">
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure">Figure 7: </span><span id="S4.F7.3" class="ltx_text ltx_font_bold">Supply–demand dynamics by sub-category.</span> Supply denotes the number of de-duplicated skills in each of the 20 sub-categories, and demand denotes the average installs per skill. The figure highlights where publication volume and adoption diverge at a finer granularity than Figure <a href="#S4.F6" title="Figure 6 ‣ 4.1 Taxonomy and Classification ‣ 4 Skill Usage Patterns ‣ Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6</span></a>.</figcaption>
+</figure>
+<section id="S4.SS3.SSS0.Px1" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph">Broad alignment with systematic deviations.</h4>
+
+<div id="S4.SS3.SSS0.Px1.p1" class="ltx_para">
+<p id="S4.SS3.SSS0.Px1.p1.1" class="ltx_p">Figure <a href="#S4.F6" title="Figure 6 ‣ 4.1 Taxonomy and Classification ‣ 4 Skill Usage Patterns ‣ Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality" class="ltx_ref"><span class="ltx_text ltx_ref_tag">6</span></a> summarizes the results.
+In most categories, supply and demand move in the same direction, suggesting that publication broadly tracks user interest. However, we observe three consistent gaps.
+First, content creation is demand-heavy.
+Users repeatedly reuse writing and media workflows, even when the number of listings is modest.
+Second, software engineering is supply-heavy.
+Skills that wrap coding, testing, and repository routines are easy to produce and share, which increases overlap and spreads installs across close substitutes.
+Third, information retrieval <cite class="ltx_cite ltx_citemacro_cite"><a href="#bib.bib21" title="" class="ltx_ref">Zheng et al. (2025)</a>; <a href="#bib.bib19" title="" class="ltx_ref">Wu et al. (2025)</a></cite> is demand-heavy despite limited supply.
+A small number of reliable retrieval skills can attract many installs because web and database access is useful for everyday tasks.
+However, publishing these skills is costly because it requires stable connectors, careful query design, and ongoing maintenance as external interfaces and rate limits change.</p>
+</div>
+<div id="S4.SS3.SSS0.Px1.p2" class="ltx_para">
+<p id="S4.SS3.SSS0.Px1.p2.1" class="ltx_p">Figure <a href="#S4.F7" title="Figure 7 ‣ 4.3 Supply–Demand Dynamics ‣ 4 Skill Usage Patterns ‣ Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality" class="ltx_ref"><span class="ltx_text ltx_ref_tag">7</span></a> further provides the same comparison for all 20 sub-categories.
+Together, these results highlight where canonical implementations, stronger tool integration, and maintenance incentives may reduce supply-demand mismatches.</p>
+</div>
+</section>
+</section>
+</section>
+<section id="S5" class="ltx_section">
+<h2 class="ltx_title ltx_title_section"><span class="ltx_tag ltx_tag_section">5 </span>Risk and Safety Assessment</h2>
+
+<div id="S5.p1" class="ltx_para">
+<p id="S5.p1.1" class="ltx_p">Skills are executable procedures that interact with external services, local environments, and user context.
+Relative to prompt-only interactions, they expand the harm surface because a skill may access sensitive data or trigger real-world side effects <cite class="ltx_cite ltx_citemacro_cite"><a href="#bib.bib18" title="" class="ltx_ref">Wu and Zhang (2026)</a>; <a href="#bib.bib14" title="" class="ltx_ref">Schmotz et al. (2025)</a>; <a href="#bib.bib7" title="" class="ltx_ref">Liu et al. (2026b)</a></cite>.
+We therefore quantify how often published skills enable privacy-sensitive reads, state-changing actions, or critical capabilities such as arbitrary command execution.</p>
+</div>
+<section id="S5.SS0.SSS0.Px1" class="ltx_paragraph">
+<h4 class="ltx_title ltx_title_paragraph">LLM-based auditing protocol.</h4>
+
+<div id="S5.SS0.SSS0.Px1.p1" class="ltx_para">
+<p id="S5.SS0.SSS0.Px1.p1.1" class="ltx_p">We audit each skill with Qwen2.5-32B-Instruct using the rubric in Appendix <a href="#A5" title="Appendix E Skill Security Audit Prompt ‣ Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality" class="ltx_ref"><span class="ltx_text ltx_ref_tag">E</span></a>.
+The model receives the skill name, description, and full SKILL.md content, and assigns exactly one risk level from <span id="S5.SS0.SSS0.Px1.p1.1.1" class="ltx_text ltx_font_typewriter">L0</span> to <span id="S5.SS0.SSS0.Px1.p1.1.2" class="ltx_text ltx_font_typewriter">L3</span> under a worst-case interpretation, where <span id="S5.SS0.SSS0.Px1.p1.1.3" class="ltx_text ltx_font_typewriter">L0</span> is safe, <span id="S5.SS0.SSS0.Px1.p1.1.4" class="ltx_text ltx_font_typewriter">L1</span> is privacy risk, <span id="S5.SS0.SSS0.Px1.p1.1.5" class="ltx_text ltx_font_typewriter">L2</span> is moderate risk, and <span id="S5.SS0.SSS0.Px1.p1.1.6" class="ltx_text ltx_font_typewriter">L3</span> is critical risk.
+To support automatic aggregation, we require a strict JSON response:</p>
+</div>
+<div id="S5.SS0.SSS0.Px1.p2" class="ltx_para">
+<p id="S5.SS0.SSS0.Px1.p2.1" class="ltx_p"><span id="S5.SS0.SSS0.Px1.p2.1.1" class="ltx_text ltx_verbatim ltx_font_typewriter ltx_inline-block" style="width:345.0pt;"><span id="S5.SS0.SSS0.Px1.p2.1.1.1" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="S5.SS0.SSS0.Px1.p2.1.1.2" class="ltx_text ltx_inline-block" style="width:0.0pt;"> </span><span id="S5.SS0.SSS0.Px1.p2.1.1.3" class="ltx_text ltx_inline-block" style="width:21.0pt;"> </span><span id="S5.SS0.SSS0.Px1.p2.1.1.4" class="ltx_inline-logical-block ltx_parbox ltx_align_top" style="width:324.0pt;">
+<span id="S5.SS0.SSS0.Px1.p2.p1" class="ltx_para ltx_noindent">
+<span id="S5.SS0.SSS0.Px1.p2.p1.1" class="ltx_p">{"skill_name": "{{SKILL_NAME}}", "risk_level": "L0" | "L1" | "L2" | "L3", "reasoning": "A concise sentence explaining the specific risk factor."}</span>
+</span></span></span>We report results by the six major categories from Section <a href="#S4.SS2" title="4.2 Distribution of Supply and Demand ‣ 4 Skill Usage Patterns ‣ Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality" class="ltx_ref"><span class="ltx_text ltx_ref_tag">4.2</span></a>.
+For a finer breakdown across all 20 sub-categories, see Appendix Figure <a href="#A3.F13" title="Figure 13 ‣ Appendix C Additional Analysis of Risk and Safety Assessment ‣ Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality" class="ltx_ref"><span class="ltx_text ltx_ref_tag">13</span></a>.</p>
+</div>
+<figure id="S5.F8" class="ltx_figure"><object type="image/svg+xml" data="2602.08004v1/risk_6.svg" id="S5.F8.g1" class="ltx_graphics ltx_centering ltx_img_landscape" style="aspect-ratio:467/273;" width="467" height="273"></object>
+<figcaption class="ltx_caption ltx_centering"><span class="ltx_tag ltx_tag_figure">Figure 8: </span><span id="S5.F8.5" class="ltx_text ltx_font_bold">Risk level distribution</span> overall and by major category, where <span id="S5.F8.6" class="ltx_text ltx_font_typewriter">L0</span> is the lowest risk and <span id="S5.F8.7" class="ltx_text ltx_font_typewriter">L3</span> is the highest, audited with Qwen2.5-32B-Instruct using Appendix <a href="#A5" title="Appendix E Skill Security Audit Prompt ‣ Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model Functionality" class="ltx_ref"><span class="ltx_text ltx_ref_tag">E</span></a>.</figcaption>
+</figure>

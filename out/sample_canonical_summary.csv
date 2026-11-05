@@ -1,0 +1,4 @@
+group,n,copy_count==1,batch_size<10,copy==1 & batch<10,age_days>=60,distinct_repos,distinct_first_commits,sample
+agent,10839,7817,7797,6007,7708,2503,5110,canonical
+human,20792,13442,13840,10379,13975,4624,8972,canonical
+all,31631,21259,21637,16386,21683,6367,14082,canonical

@@ -1,0 +1,5 @@
+sample,skills,agent,human,first_commits,repos,age_days>=60,with body_ce,with desc_ce
+"canonical, copy_count == 1 (primary)",21259,7817,13442,11237,5348,14637,21259,21259
+"canonical, all",31631,10839,20792,14082,6367,21683,31631,31631
+"canonical, batch_size < 10",21637,7797,13840,13622,6202,15637,21637,21637
+"skills-dir, all",19838,4917,14921,9171,5583,13965,19838,19838

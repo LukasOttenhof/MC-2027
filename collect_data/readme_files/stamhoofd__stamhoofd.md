@@ -1,0 +1,195 @@
+<p align="center">
+<img src="https://files.stamhoofd.be/website/github/logo.svg" alt="Stamhoofd" height="27"><br><br>
+Supporting clubs and non-profits with great software
+</p>
+
+# Folder structure
+
+We use monorepo to make it easier for new contributors to make changes without having to work in different repositories and creating multiple pull requests.
+
+## Frontend
+
+For everything frontend related, you can take a look at the readme in the frontend folder. We have two SPA, written with Vue + TypeScript. The frontend is build on a custom (open-source) framework 'vue-app-navigation' that makes handing responsive and app-like views/navigation/animations easy. You'll see that it is easy to learn and understand.
+
+## Backend
+
+Documentation and code is located in the backend folder.
+
+## Shared
+
+We have some packages that are shared between the frontend and backend. The most important one is `structures`. This package contains all the data structures (communication in the API, stored in the backend, in an encrytped blob or in localstorage) and how they should be encoded and decoded. The data structures are versioned: when an old client communicates with an updated backend, everything will work as usual. If you need to add some new data, you'll probably need to make some changes in this package. Read the documantation about encoding, decoding, structures, patching, and versioning [here](https://stamhoofd.notion.site/).
+
+# Contributing
+
+Do you want to contribute? GREAT! :D You can build features that you need for your own club or you can help the project.
+
+1. Drop us an email (support@stamhoofd.be) if you are interested, have an idea you want to build yourself... We can't allow all changes to the code, so it is better we can discuss this upfront. Tip: you can look at our feedback system (https://stamhoofd.nolt.io to find inspiration).
+2. Read our developer documentation and try to install Stamhoofd locally on your computer
+3. For larger features you'll need to document how you want to build something, and specifically where in the codebase. This will help save your some time and allows for feedback earlier.
+4. Create a pull request, make a draft if you feel some discussion is needed or if you want to show your WIP
+
+## Development
+
+### Developer documentation
+
+You can read the documentation of the most important building blocks of Stamhoofd [here](https://stamhoofd.notion.site/). We have some internal libraries, and those are all covered in the docs. Find something missing? Feel free to let us know.
+
+### Installation
+
+#### Git (optional, recommended)
+
+- We recommend to use rebases locally by default: `git config --global pull.rebase true` (changes it globally, you can also configure it only for this repo)
+- Git autostash on rebase: `git config --global rebase.autoStash true` (this allows you to pull in changes or rebase when you have local changes pending)
+- Git prune on fetch by default: `git config --global fetch.prune true`
+
+#### Yarn and Node
+
+- Install a local Node version manager: [fnm](https://github.com/Schniz/fnm) or [nvm](https://github.com/nvm-sh/nvm).
+- Clone the repository and cd to the repository location. Run `source .development/install-node.sh` to install and use the Node version pinned in `.nvmrc`. The script uses fnm when available, otherwise it uses nvm. With fnm, it also installs Yarn globally. With nvm, it carries over global packages such as Yarn.
+- Afterwards install yarn 2: `npm install --global yarn` (we are planning to move to pnpm soon) - this will globally install yarn. Every time node is updated you'll need to reinstall yarn (which isn't a huge issue as it will keep the installation directory clean).
+- Set the yarn version used to the one used by the project by running `yarn policies set-version 1.22.19`. We currently use version version 1.22.19 of yarn because of a bug in workspaces after that version (https://github.com/yarnpkg/yarn/issues/7807).
+- Run `yarn install`
+
+#### Local development CLI
+
+Use the Stamhoofd CLI for local setup and development:
+
+```bash
+yarn install
+yarn stam setup
+yarn stam dev all
+```
+
+Run `yarn stam setup shell` to install the CLI alias `stam` in your .zshrc or .bashrc (that removes the need to type `yarn` and the need to always run commands in the project root).
+
+`yarn stam setup` checks required tools, DNS, and local HTTPS certificate trust. `yarn stam dev all` starts the shared Docker services and app processes. Run `yarn stam status` to see local URLs, credentials, services, and active instances.
+
+For all local development commands, environments, services, SSO, tests, and troubleshooting, see [`shared/cli/README.md`](shared/cli/README.md).
+
+Using MacOS or Linux is recommended. Setup using WSL can be difficult because Stamhoofd relies on local DNS and trusted local HTTPS certificates.
+
+#### Optional dependencies
+
+These dependencies are optional, and mostly used for internal development.
+
+- [Stripe CLI](https://docs.stripe.com/stripe-cli): for local webhooks
+- [1Password CLI](https://developer.1password.com/docs/cli/get-started/): for using secrets in your dev environment
+
+#### Environments
+
+Use `--env <name>` with CLI commands to run another local environment:
+
+```bash
+yarn stam dev all --env keeo
+yarn stam config explain --env ravot
+```
+
+Run `yarn stam config explain` or `yarn stam config print` to inspect the resolved domains, ports, and backend environment values.
+
+#### VSCode (optional)
+
+- Install all needed vscode extensions: [Vue - Official](https://marketplace.visualstudio.com/items?itemName=Vue.volar), [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) and [i18n Ally](https://marketplace.visualstudio.com/items?itemName=Lokalise.i18n-ally). Please use VSCode because that makes sure all the developer tools are the same (e.g. eslint).
+
+### Building locally
+
+To run everything locally, use:
+
+```bash
+yarn stam dev all
+```
+
+The CLI prints the dashboard and API URLs after startup. You should not get a certificate error after `yarn stam setup` has completed successfully. Never manually trust an individual certificate; use `yarn stam setup cert` if certificate trust needs to be repaired.
+
+Feel free to contact us via hello@stamhoofd.be if you have questions about development and how to set it up.
+
+#### Firefox
+
+Firefox does not always use the root SSL certificates of your system. First run `yarn stam setup cert`. If Firefox still shows certificate errors, open the Keychain app on MacOS and search for 'Caddy' in your login keychain.
+
+![Caddy root certificate](.development/images/caddy-root.png)
+
+Select it. Click File > Export Items and export it as .cer.
+
+In Firefox, go to Settings > Privacy and security. Scroll down to certificates. Open Certificates. In the Organization tab, click 'Import' and import the exported root certificate. Choose to trust it for websites. All Caddy certificates are now trusted in Firefox.
+
+### E-mails
+
+Stamhoofd uses MailDev to test emails in development. It is started by `yarn stam dev all` and `yarn stam services up`. Run `yarn stam status` to see the MailDev URL and credentials.
+
+### Testing (unit tests)
+
+`yarn stam test` is the go-to way to run the Vitest unit suites. It runs `build:shared` first and only starts an isolated MySQL when a selected package needs one — you never have to provision databases yourself.
+
+```bash
+yarn stam test unit                 # every unit package (excludes Playwright)
+yarn stam test api                  # one package (api, models, sql, structures, renderer, redirecter, queues, utility, sgv, object-differ, eslint)
+yarn stam test unit SomeFile        # filter by filename across all packages
+yarn stam test structures bundle-discounts        # package + filename filter
+yarn stam test structures -t 'partial test name'  # package + test-name filter (passed to vitest -t)
+yarn stam test api --skip-build     # skip the automatic build:shared step
+```
+
+For browser tests, use `yarn stam test e2e` (Playwright) or `yarn stam test all` for both.
+
+### Backend
+
+Use these commands in `/backend`
+
+<dl>
+  <dt><code>yarn build</code></dt>
+  <dd>Build the backend into the /dist folder, using TypeScript cache if possible.</dd>
+  <dt><code>yarn build:full</code></dt>
+  <dd>Build the backend into the /dist folder, clearing cache before building</dd>
+  <dt><code>yarn start</code></dt>
+  <dd>Run the backend server locally. This will use the <code>/backend/.env</code> file for configuration. You can use .env.template to create your own .env file.</dd>
+  <dt><code>STAMHOOFD_ENV=stamhoofd/keeo/ravot/... yarn migrations</code></dt>
+  <dd>Run all the migrations. If you don't have the tables in your database, this will also create all the tables. You'll need to create the database yourself (choose your connection details and name in .env)</dd>
+
+  <dt><code>yarn test</code></dt>
+  <dd>Run the tests on a separate test database. You'll need to setup .env.test (same as .env, but please modify it first and make sure <code>NODE_ENV=test</code> is in it)</dd>
+</dl>
+
+### Frontend
+
+You can use the following commands in both `/frontend/app/registration` and `/frontend/app/dashboard` (the current frontend apps)
+
+<dl>
+  <dt><code>yarn build</code></dt>
+  <dd>Build the whole app into /dist, without optimizations (for development)</dd>
+
+  <dt><code>yarn build:production</code></dt>
+  <dd>Build the whole app into /dist, with optimizations</dd>
+
+  <dt><code>yarn dev</code></dt>
+  <dd>Serve the frontend locally with HMR (use this for development in combination with <code>yarn start</code> in the backend)</dd>
+</dl>
+
+### Shared dependencies
+
+All shared dependencies are located in /shared. These packages are used by the backend and the frontend. If you make changes here, you must rebuild the package with `yarn build:shared`. You can rebuild them all at once by running the same command in the project root.
+
+# Support and information
+
+Feedback and ideas:
+<a title="Feedback" role="link" href="https://stamhoofd.nolt.io">Feedback</a> (use this for feature suggestions instead of issues)
+
+More info on our website:
+<a title="Stamhoofd" role="link" rel="author" href="https://www.stamhoofd.be/">Stamhoofd</a>
+
+# Localizations and translations
+
+_Translations are still WIP, not all strings are ported to the translations files yet. Feel free to contribute here!_
+
+Translations are stored inside the package shared/locales. They need to get build (`cd shared/locales && yarn build`), because we use one single .json file to store each locale (this makes it easier to use developer and translation tools). Before we use those in the frontend, we need to filter out unused translations to save some bandwidth, that is what happens in the build step. Translations are divided in 4 namespaces: shared, dashboard, registration and webshop. The shared namespace is always loaded. For the dashboard frontend, only the dashboard namespace is loaded etc. After the build step, we have 4 JSON files (one for each namespace) for each locale. The frontend and backend knows which file to load.
+
+The possible language / country combinations are not restricted. E.g. en-NL is still a valid locale, for users from the Netherlands who want to use the English version.
+
+Translations are resolved in the following order: en-NL > en. So translations from a specific language + country combination are used before the translation for a given language. Try to define most translations only in the language.json file, only country specific translations should be placed in the full locale files.
+
+The keys of the translations are uuids. A new translation can be added by writing $t('new translation value') in a .vue or .ts file. Running `yarn translate` from the root will add the translation to the shared/locales .json files (of the main locales) and will replace the key with a new uuid. The main locales are specified in the `.env` folder of the i18n-uuid package in the .development directory. The .env file in the i18n-uuid directory should contain all required variables (see `.env.template`):
+
+- `I18NUUID_DEFAULT_LOCALE`: default locale (e.g. nl)
+
+# License
+
+Stamhoofd may be used freely by non-profits, as outlined in the license in [LICENSE.md](LICENSE.md).

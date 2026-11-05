@@ -1,0 +1,5 @@
+rule,removed
+nonlatin_share >= 0.05,267
+prose tokens < 50,466
+both rules,4
+either rule (total removed),729

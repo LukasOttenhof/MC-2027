@@ -1,0 +1,112 @@
+# tscircuit command line interface (CLI)
+
+A CLI for developing, managing and publishing tscircuit code (the "npm for tscircuit") `npm install -g tscircuit`
+
+https://github.com/user-attachments/assets/0228e09d-48fc-4bf5-814b-762b60fc35c7
+
+## Usage
+
+```bash
+# Start a local dev server in your current directory
+tsci dev
+```
+
+## Installation
+
+```bash
+npm install -g tscircuit
+```
+
+## CLI USAGE
+
+<!-- START_HELP_OUTPUT -->
+```
+Usage: tsci [options] [command]
+
+CLI for developing tscircuit packages
+
+Options:
+  -h, --help                   display help for command
+
+Commands:
+  init [options] [directory]   Initialize a new TSCircuit project in the
+                               specified directory (or current directory if none
+                               is provided)
+  dev [options] [file]         Start development server for a package
+  clone [options] [package]    Clone a package from the registry
+  push [options] [file]        Save package code to Registry API
+  auth                         Login/logout
+  login                        Login to tscircuit registry
+  logout                       Logout from tscircuit registry
+  config                       Manage tscircuit CLI configuration
+  export [options] <file>      Export tscircuit code to various formats
+  build [options] [file]       Run tscircuit eval and output circuit json
+  transpile [file]             Transpile TypeScript/TSX to JavaScript (ESM,
+                               CommonJS, and type declarations)
+  add <packageSpecs...>        Add tscircuit component packages to your project
+  agent [args...]              Install/update and run tsci-agent
+  remove <component>           Remove a tscircuit component package from your
+                               project
+  snapshot [options] [path]    Generate schematic and PCB snapshots (add --3d
+                               for 3d preview)
+  setup                        Setup utilities like GitHub Actions
+  install [packageSpec]        Install project dependencies, or install a
+                               specific package (e.g., tsci install
+                               https://github.com/espressif/kicad-libraries)
+  update [packageSpec]         Update tscircuit component packages to their
+                               latest version
+  upgrade                      Upgrade CLI to the latest version
+  doctor                       Run diagnostic checks for your tscircuit setup
+  check                        Partially build and validate circuit artifacts
+  registry                     Manage tscircuit registry resources
+  search [options] <query...>  Search for footprints, CAD models or packages in
+                               the tscircuit ecosystem
+  import [options] <query...>  Search JLCPCB or the tscircuit registry and
+                               import a component
+  convert [options] <file>     Convert .kicad_mod to TSX, or discover a
+                               footprinter string with --footprinter
+  simulate                     Run a simulation
+  version [options]            Print CLI version
+  help [command]               display help for command
+```
+<!-- END_HELP_OUTPUT -->
+
+The `build` command also accepts the following options:
+
+- `--ignore-errors` - continue build even if circuit JSON contains errors
+- `--ignore-warnings` - suppress warning output
+- `--ignore-netlist-drc` - suppress netlist DRC diagnostics
+- `--ignore-pin-specification-drc` - suppress pin-specification DRC diagnostics
+- `--ignore-placement-drc` - suppress placement DRC diagnostics
+- `--ignore-routing-drc` - suppress routing DRC diagnostics
+
+## Development
+
+This command will open the `index.tsx` file for editing.
+
+```bash
+bun run dev
+```
+
+## How it Works
+
+When you run `tsci dev`, we start a local
+server that uses the [@tscircuit/file-server](https://github.com/tscircuit/file-server) and [@tscircuit/runframe](https://github.com/tscircuit/runframe) (on the browser)
+
+We use commanderjs to define the CLI commands inside
+of `cli/main.ts`
+
+Utility functions are defined in `lib/*`
+
+## Development
+
+### Dynamically Loading Runframe
+
+Use the `RUNFRAME_STANDALONE_FILE_PATH` environment variable to point to the runframe standalone file. You will still need to run `bun run build` inside
+runframe each time you'd like to load a new version of runframe.
+
+```bash
+export RUNFRAME_STANDALONE_FILE_PATH=../runframe/dist/standalone.min.js
+cd ../runframe && bun run build
+cd ../cli && bun run dev
+```

@@ -1,0 +1,6 @@
+category,found,english,scored_after_subsampling,median_ce,note
+README.md in skill folder,1082,1064,441,7.373745235043711,
+CHANGELOG,117,117,43,7.377133345506525,
+references/*,17123,16853,7191,7.675206492121871,
+other,15266,14828,6367,7.543537272159741,
+LICENSE,17,0,0,,excluded from baseline

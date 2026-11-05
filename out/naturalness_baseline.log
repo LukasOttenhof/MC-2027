@@ -1,0 +1,31 @@
+## Baseline: skill bodies vs bundled reference Markdown (canonical sample)
+
+Reference .md files found: 33,605; English with prose: see table. Prose tokens before equalizing: skills 45,842,174, references 33,172,239. Larger corpus subsampled (seed 2027) to ~33,172,239 tokens.
+
+  [baseline skills] fold 1/10 done
+  [baseline skills] fold 2/10 done
+  [baseline skills] fold 3/10 done
+  [baseline skills] fold 4/10 done
+  [baseline skills] fold 5/10 done
+  [baseline skills] fold 6/10 done
+  [baseline skills] fold 7/10 done
+  [baseline skills] fold 8/10 done
+  [baseline skills] fold 9/10 done
+  [baseline skills] fold 10/10 done
+  [baseline references] fold 1/10 done
+  [baseline references] fold 2/10 done
+  [baseline references] fold 3/10 done
+  [baseline references] fold 4/10 done
+  [baseline references] fold 5/10 done
+  [baseline references] fold 6/10 done
+  [baseline references] fold 7/10 done
+  [baseline references] fold 8/10 done
+  [baseline references] fold 9/10 done
+  [baseline references] fold 10/10 done
+| corpus     |   n_docs |   train_tokens_total |   median_ce_bits |
+|:-----------|---------:|---------------------:|-----------------:|
+| skills     |    22883 |             33174333 |            6.859 |
+| references |    32881 |             33172239 |            7.215 |
+
+Mann-Whitney U (skills vs references, order 3 prose): U = 304,475,489, p = 0, rank-biserial r = -0.191 (r > 0: skills have higher cross-entropy).
+

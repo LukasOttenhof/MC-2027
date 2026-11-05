@@ -1,0 +1,282 @@
+# WebJs
+
+**AI-first. Web components first.**
+
+Full-stack web framework built on top of Web Components. `cache()` for
+queries, HTTP Cache-Control for pages, Session class with SessionStorage,
+NextAuth-style auth with providers, WebSocket broadcast, rate limiting.
+Swap the in-memory cache store for Redis with a single `setStore()` call
+(no config files, no build step in between). Web components first,
+TypeScript with zero build step, real SSR with Declarative Shadow DOM.
+
+## Why WebJs
+
+- **AI-first.** Predictable file conventions, one function per file, an explicit `.server.ts` boundary, and an `AGENTS.md` contract. The whole design lets LLMs modify code without loading the entire codebase into context.
+- **No build step you run.** `.ts` files served directly. Node 24+ or Bun is the runtime (run a Bun app with `bun --bun run dev` / `start`), and the dev server strips types via Node's built-in `module.stripTypeScriptTypes` (or `amaro` on Bun, byte-identical), position-preserving, no sourcemap, near-zero overhead. TypeScript must be erasable. Non-erasable constructs (enums, value-carrying namespaces, constructor parameter properties, legacy decorators with `emitDecoratorMetadata`) fail at strip time with a 500 pointing at the `no-non-erasable-typescript` lint rule, since WebJs is buildless end-to-end with no bundler fallback. Edit, refresh, done.
+- **Web components, light DOM by default.** Pages and components render as light DOM so global CSS and Tailwind utilities apply directly: no `::part`, no `:host`, no CSS-var plumbing. Shadow DOM is opt-in (`static shadow = true`) when you need scoped styles or third-party-embed isolation. `<slot>` projection (named slots, fallback content, `assignedNodes` / `slotchange`) works identically in both modes. Both modes SSR fully, no hydration runtime.
+- **Progressive enhancement, built in.** Pages *and* components are SSR'd to real HTML. Every web component's `render()` runs on the server, so its initial markup is in the response before any script loads. Content reads, links navigate, forms submit (server actions are plain HTML POSTs), and display-only custom elements look right, all without JavaScript. JS is opt-in *per interactive behavior*, not per component: a counter renders as "0" without JS, and only the +/- click handling needs scripts. The HTML is the floor, and the client router and `@click` / signal interactivity are layered on top.
+- **Tailwind CSS by default.** The scaffold compiles a static Tailwind stylesheet (`css:build`, run automatically by dev / start) with shadcn-style `@theme` design tokens, so the app is fully styled with JavaScript disabled. Prefer hand-written CSS? Opt out entirely, and the framework works just as well with vanilla CSS when you follow the wrapper-scoping convention (`.page-<route>`, `.layout-<name>`, component-tag scoped). Full recipe in the [Styling docs](./docs/app/docs/styling/page.ts).
+- **Full-stack type safety.** Import a `.server.ts` function from a component, and TypeScript sees the real signature. webjs's built-in ESM serializer on the wire preserves `Date`, `Map`, `Set`, `BigInt`, `TypedArray`, `Blob`, `File`, `FormData`, and reference cycles.
+- **Server-file source is unreachable from the browser.** Framework invariant: any file ending `.server.{js,ts}` is source-protected. With `'use server'` it serves an RPC stub (server action); without, a throw-at-load stub (server-only utility). Either way the real source never reaches the browser. Enforced in the HTTP layer with regression tests.
+- **NextJs-style routing.** `page.ts`, `layout.ts`, `route.ts`, `error.ts`, `middleware.ts`, `[params]`, `(groups)`, `_private`. Layouts persist across navigations.
+- **Client router.** Turbo-Drive-style link interception. Shadow-DOM-aware via `composedPath()`. Layouts stay mounted, only page content swaps. No white flash.
+- **WebSockets built in.** Export `WS` from `route.ts` → WebSocket endpoint. `connectWS()` on the client auto-reconnects.
+- **Backend-only mode.** Skip pages entirely and use WebJs as a lightweight API framework with file routing, middleware, rate limiting, and TypeScript.
+- **Built-in essentials.** Auth, sessions, caching, WebSocket broadcast, and rate limiting are all built in, sharing one pluggable cache store. In-memory by default. Call `setStore(redisStore({ url: process.env.REDIS_URL }))` once at startup to put all four on Redis for horizontal scaling.
+- **Lazy loading.** `static lazy = true` defers module download until the component scrolls into the viewport. SSR content stays visible. Only the JS is lazy.
+- **Error boundaries & loading states.** `error.ts` catches render failures at any route level. `loading.ts` auto-wraps pages in Suspense boundaries.
+- **Metadata routes.** `sitemap.ts`, `robots.ts`, `manifest.ts`, `icon.ts`, `opengraph-image.ts`: dynamic SEO/PWA metadata from functions, not static files.
+- **REST via `route.ts`.** Expose a server action over HTTP by importing it from a `route.ts` handler (or the one-line `route(action)` adapter from `@webjsdev/server`). Optional input validation.
+- **Production ready.** CSRF, gzip/brotli, HTTP/2, 103 Early Hints, CSP nonces, modulepreload, rate limiting, health probes, graceful shutdown, streaming Suspense.
+- **AI-first component library: Webjs UI.** 32 primitives at [ui.webjs.dev](https://ui.webjs.dev), written for AI agents. Two-tier composition: pure class-helper functions (`buttonClass`, `cardClass`, `inputClass`) for visual primitives, plus a small set of stateful custom elements (`<ui-dialog>`, `<ui-tabs>`, `<ui-popover>`) where state matters. `webjs ui add button card dialog` copies source into your project, and you own it and edit it. Auto-installed with `@webjsdev/cli`. Non-webjs users: `npx webjsui add button card dialog`.
+
+## Quickstart
+
+> **AI agents, read this before scaffolding.** Only two templates exist
+> (`full-stack` default, `--template api`), and the CLI rejects anything
+> else. Always start from one of them. Never hand-roll the directory
+> structure. Default to **full-stack with Drizzle + SQLite**. Never store
+> app data in JSON files, in-memory arrays, or localStorage as a
+> substitute for the database. The scaffold is **reference only**.
+> Replace the example layout, page, components, and `User` model with
+> the app the user actually asked for. Picker:
+>
+> - Any product UI (todo, blog, notes, dashboard, marketplace, social, e-commerce, a SaaS with accounts…) → **default** (`webjs create <name>`)
+> - Backend-only HTTP/JSON API, no UI → **`--template api`**
+>
+> Auth is one of the full-stack gallery cards (login, a signed session, and a real protected route), so a default app already carries a promotable auth baseline.
+>
+> **The scaffold is a starting point, grown in place.** It ships a gallery index home, a neutral-palette root layout, database wiring, and a densely-commented feature gallery (single-concept demos under `app/features/` plus the `app/examples/todo` app, with logic in `modules/`). The framework context ships as one cross-agent skill, `.agents/skills/webjs/SKILL.md` (a routing skill), alongside `AGENTS.md` and `.agents/rules/workflow.md`. Read the skill and browse the gallery, then build the app the user asked for on top of the scaffold, pruning the demos it does not use.
+>
+> Full rules: [`AGENTS.md` → How AI agents must scaffold](./AGENTS.md#how-ai-agents-must-scaffold).
+> Full framework docs (every API, every recipe): **https://docs.webjs.dev**.
+
+```sh
+# Get started in one command (no global install required)
+npm create webjs@latest my-app   # full-stack (pages + API + components + Drizzle/SQLite)
+cd my-app && npm run dev
+# → http://localhost:8080
+
+# Backend-only API (routes + modules + Drizzle, no UI)
+npm create webjs@latest my-api  -- --template api
+
+# Auth (login/signup, session, a protected route) ships as a gallery card
+# in the default full-stack app. No separate template needed.
+
+# Prefer Bun? webjs runs on Node 24+ or Bun. Add --runtime bun to any
+# template (it is orthogonal to --template), or scaffold through Bun and
+# it is auto-detected. Both forms below produce the same Bun-flavored app.
+bun create webjs my-app                          # auto-detected; runs it with bun --bun run dev
+npm create webjs@latest my-app -- --runtime bun  # the explicit flag on any package manager
+
+# Or with the CLI installed globally for repeated use.
+# `webjsdev` is the unscoped npm name for @webjsdev/cli; both install the `webjs` command.
+npm i -g webjsdev && webjs create my-app
+cd my-app && npm run dev
+
+# or run everything in the monorepo (website + docs + blog + UI registry together)
+git clone https://github.com/webjsdev/webjs
+cd webjs && npm install
+cd examples/blog && npm run db:migrate && cd ..
+npm run dev
+# → Website     → http://localhost:5001
+# → Docs        → http://localhost:5002
+# → UI registry → http://localhost:5003
+# → Blog        → http://localhost:5004
+```
+
+See [Local development](#local-development) for running one app at a time and overriding ports.
+
+## Repo layout
+
+```
+packages/
+  # Framework (the things webjs ships at runtime)
+  core/             # @webjsdev/core: html, css, WebComponent, renderers, client router
+  server/           # @webjsdev/server: dev/prod server, router, SSR, actions, WS
+  cli/              # @webjsdev/cli: webjs dev/start/create/db/test/check/ui
+  intellisense/       # @webjsdev/intellisense: standalone editor intelligence (own template parser, no Lit dep)
+  ui/               # @webjsdev/ui: AI-first component library + CLI
+
+  # Scaffold entry points (peer wrappers around @webjsdev/cli)
+  create-webjs/ # `npx create-webjs@latest my-app` (mirrors create-next-app)
+  webjsdev/         # unscoped npm name for @webjsdev/cli (so `npm i -g webjsdev` works without a scope)
+examples/
+  blog/             # full-featured reference app (auth, posts, comments, chat)
+docs/               # documentation site (built on webjs itself)
+website/            # landing site (built on webjs itself)
+AGENTS.md           # AI-agent contract for the framework
+CLAUDE.md           # Claude Code quick-reference
+```
+
+## Local development
+
+Contributing to the framework itself? Run the monorepo's apps from their
+own dir with `npm run dev`; as of #550 a bare `webjs dev` is equivalent
+(each app's Tailwind compile and prep steps, `webjs db migrate`,
+the registry copy, moved into its `webjs.dev` / `webjs.start` tasks config,
+which `webjs dev`/`start` run, so the npm scripts are thin aliases). In dev
+the Tailwind stylesheet is recompiled on request when a source changes
+(`webjs.dev.regenerate`, #967), so it never goes stale without a live watcher.
+
+```sh
+npm install                          # once, from the repo root (installs every workspace)
+npm run dev                          # all four apps at once
+```
+
+Default ports (a contiguous 5001-5004 block; port 5000 is skipped
+because macOS reserves it for the AirPlay Receiver / Control Center):
+
+| App | Dir | Port | Env override |
+|---|---|---|---|
+| Landing site | `website/` | 5001 | `WEBSITE_PORT` |
+| Docs | `docs/` | 5002 | `DOCS_PORT` |
+| UI registry site | `packages/ui/packages/website/` | 5003 | `UI_PORT` |
+| Example blog | `examples/blog/` | 5004 | `BLOG_PORT` |
+
+**Run a single app** (from its directory). Each honors a `PORT` env var:
+
+```sh
+cd docs && npm run dev               # docs on 5002
+PORT=8080 npm run dev                # ...or on 8080
+```
+
+**Override ports when running all four** via the per-app env vars:
+
+```sh
+WEBSITE_PORT=8001 DOCS_PORT=8002 UI_PORT=8003 BLOG_PORT=8004 npm run dev
+```
+
+> Use the `PORT` / `*_PORT` env vars, **not** a `--port` flag. `npm run dev
+> --port 5678` does not work: npm parses `--port` as its own (deprecated)
+> config, and the `dev` script runs each app through `concurrently`, which
+> would intercept any passthrough args before they reached `webjs dev`. The
+> env var is the supported interface (and the conventional one: Railway,
+> Heroku, Fly, etc. all drive port via `PORT`).
+
+The apps cross-link by URL (the landing site links to docs/demo/UI,
+the UI site links back). Those default to the localhost ports above and
+are overridable via `DOCS_URL` / `EXAMPLE_BLOG_URL` / `UI_URL` / `WEBSITE_URL`
+(this is also how deploys point them at real domains).
+
+## Example
+
+```ts
+// app/page.ts: server-rendered, async data fetching
+import { html, repeat } from '@webjsdev/core';
+import '#components/counter.ts';
+import { listPosts } from '#modules/posts/queries/list-posts.server.ts';
+
+export const metadata = { title: 'home' };
+
+export default async function Home() {
+  const posts = await listPosts();
+  return html`
+    <h1>posts</h1>
+    <ul>
+      ${repeat(posts, p => p.id, p => html`<li>${p.title}</li>`)}
+    </ul>
+    <my-counter count="3"></my-counter>
+  `;
+}
+```
+
+```ts
+// components/counter.ts: interactive web component, light DOM + Tailwind
+import { WebComponent, html, signal } from '@webjsdev/core';
+
+export class Counter extends WebComponent {
+  // Light DOM is the default, so Tailwind utility classes apply directly.
+  // Instance signal carries component-local state; the built-in
+  // SignalWatcher re-renders when .get() reads change.
+  count = signal(0);
+
+  render() {
+    return html`
+      <div class="inline-flex items-center gap-2 font-mono">
+        <button class="px-3 py-1 rounded border border-border hover:bg-bg-elev" @click=${() => this.count.set(this.count.get() - 1)}>−</button>
+        <output class="min-w-[2ch] text-center">${this.count.get()}</output>
+        <button class="px-3 py-1 rounded border border-border hover:bg-bg-elev" @click=${() => this.count.set(this.count.get() + 1)}>+</button>
+      </div>
+    `;
+  }
+}
+Counter.register('my-counter');
+```
+
+Need scoped styles or embed-ready isolation? Opt in to shadow DOM with
+`static shadow = true` and author styles via `static styles = css\`…\``.
+`<slot>` projection works in both modes (light DOM uses framework
+projection, same API).
+
+```ts
+// modules/posts/queries/list-posts.server.ts: one function per file
+'use server';
+import { db } from '#db/connection.server.ts';
+
+export async function listPosts() {
+  return db.query.posts.findMany({ orderBy: { createdAt: 'desc' } });
+}
+```
+
+## Production
+
+No build step. The same source files that ran in `webjs dev` also run in
+production, served as native ES modules via importmap, with
+`<link rel="modulepreload">` hints emitted at SSR time so the browser
+fetches the page's modules in parallel over a single HTTP/2 connection.
+Same model as Rails 7+ with `importmap-rails`.
+
+```sh
+npm run start --port 8080                          # JSON logs, gzip/brotli, ETag, streaming
+```
+
+The production server speaks plain HTTP/1.1. The expected production topology
+is a reverse proxy in front that terminates TLS and speaks HTTP/2 to
+the browser. **PaaS edges already do this for free.** Railway, Fly,
+Render, Vercel, Cloudflare Pages, and Heroku all serve HTTP/2
+to clients while proxying HTTP/1.1 to your container. For bare-VM or
+self-hosted deploys, put nginx, Caddy, or Traefik in front. HTTP/2 at
+the edge matters because webjs's per-file ESM model benefits from
+HTTP/2 multiplex. HTTP/1.1-only deployments still work, just slower
+on cold cache.
+
+Health: `GET /__webjs/health`. Graceful shutdown on `SIGTERM`.
+
+Embed in Express/Fastify/Bun/Deno:
+
+```ts
+import { createRequestHandler } from '@webjsdev/server';
+const app = await createRequestHandler({ appDir: process.cwd() });
+const resp = await app.handle(new Request('http://x/api/hello'));
+```
+
+## Documentation
+
+The docs site is built on WebJs itself:
+
+```sh
+cd docs && npm run dev    # webjs dev; compiles Tailwind, then recompiles on request (see AGENTS.md)
+```
+
+37 pages covering: getting started, AI-first development, routing,
+components, SSR, styling, Suspense, loading states, error handling,
+client router, server actions, REST endpoints, API routes,
+WebSockets, database, authentication, TypeScript, middleware,
+rate limiting, lazy loading, metadata routes, caching, sessions,
+controllers, context protocol, task, deployment, backend-only mode,
+testing, conventions, configuration, editor setup.
+
+## Status
+
+Pre-1.0. Current packages: `@webjsdev/core` 0.7.1, `@webjsdev/server` 0.7.2, `@webjsdev/cli` 0.8.1, `@webjsdev/ui` 0.3.1. 1151 unit tests, 271 browser tests (web-test-runner), 61 puppeteer e2e tests (56 framework + 5 example-blog smoke). Key features:
+
+- **Core:** Signals (`signal`, `computed`, `effect`, `batch`, TC39 Stage 1 shape) as the default state primitive, with WebComponent's built-in SignalWatcher auto-tracking `.get()` reads inside `render()`. Reactive properties via the declare-free base-class factory `extends WebComponent({ count: Number })` (the `prop()` helper carries options like `reflect` / `state` / `attribute` / `default`), reserved for HTML attribute round-trip (a direct `static properties` block throws at runtime, flagged by the `no-static-properties` rule, and a class-field initializer on a factory prop is caught by `reactive-props-no-class-field`). Full lit-API parity: ReactiveController hooks (`hostConnected`, `hostDisconnected`, `hostUpdate`, `hostUpdated`) and lifecycle (`shouldUpdate`, `willUpdate`, `update`, `updated`, `firstUpdated`, `updateComplete`), 12 directives (`repeat`, `unsafeHTML`, `live`, `keyed`, `guard`, `templateContent`, `ref` + `createRef`, `cache`, `until`, `asyncAppend`, `asyncReplace`, `watch`). SSR with DSD (opt-in) + light-DOM hydration (default), light-DOM `<slot>` projection (framework-driven, same API as shadow DOM), fine-grained client renderer, `Suspense()`, client router with `composedPath()` for shadow DOM, mixed-attribute interpolation, MutationObserver upgrade safety net.
+- **Data:** Server actions with webjs's built-in serializer (`Date`, `Map`, `Set`, `BigInt`, `TypedArray`, `Blob`, `File`, `FormData`, reference cycles all survive the wire). Two-marker server-file convention: `.server.{js,ts}` for path-level source-protection (browser imports get a throw-at-load stub), `'use server'` for RPC registration (file is also browser-callable). REST over HTTP via a `route.ts` (or the `route()` adapter) with an optional `validate` config export. `json()` + `richFetch()` for content-negotiated APIs. `cache()` for server-side query caching with TTL + `invalidate()`. `WEBJS_PUBLIC_*` env vars injected into `window.process.env` at SSR (no build step, no transform).
+- **Server:** File router with `page.ts`, `layout.ts`, `route.ts`, `error.ts`, `loading.ts`, `not-found.ts`, `middleware.ts`, metadata routes (`sitemap`, `robots`, `manifest`, `icon`, `opengraph-image`), per-segment middleware, `rateLimit()`, WebSockets (`WS` export + `connectWS()` + `broadcast()`), CSRF, gzip / brotli compression, HTTP/2, 103 Early Hints, modulepreload hints, health probes, graceful shutdown on `SIGTERM`, `Session` class with `SessionStorage` (cookie or store-backed), NextAuth-style `createAuth()` (Credentials, Google, GitHub), single pluggable cache store (in-memory by default, swap to Redis with one `setStore()` call shared by auth, sessions, caching, and rate limiting).
+- **DX:** Node 24+ or Bun runtime (run a Bun app with `bun --bun run dev` / `start`, and the CLI hot-reloads via `node --watch` on Node and `bun --hot` on Bun), with the dev server stripping TypeScript via Node's built-in `module.stripTypeScriptTypes` (or `amaro` on Bun, byte-identical), zero build, position-preserving, no sourcemap. Non-erasable TS (enums, value-carrying namespaces, constructor parameter properties, legacy decorators) fails with a 500 pointing at the `no-non-erasable-typescript` lint rule. WebJs is buildless end-to-end and has no bundler fallback. Vendor (`node_modules`) packages resolve through importmap to jspm.io URLs at runtime; the WebJs server doesn't bundle them. `webjs vendor pin` writes resolved URLs to `.webjs/vendor/importmap.json` for deterministic deploys; `webjs vendor pin --download` additionally vendors bundle bytes for offline-capable production. `webjs check` lint covers `use-server-needs-extension`, `no-server-env-in-components`, `no-static-properties`, `reactive-props-no-class-field`, `erasable-typescript-only`, `no-non-erasable-typescript`, `shell-in-non-root-layout`, and more (run `webjs check --rules` to enumerate). Single cross-agent source: `AGENTS.md` (read natively by Cursor, opencode, Antigravity, and the Copilot coding agent) plus the shipped skill `.agents/skills/webjs/SKILL.md` and the workflow rules in `.agents/rules/workflow.md`. Tools that do not read `AGENTS.md` natively get a thin bridge pointing at it (`CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`), and Claude Code adds a `.claude/settings.json` PreToolUse hook guarding edits on `main`. Live reload in dev (`fs.watch` + SSE). `@webjsdev/intellisense` is the standalone editor-only piece (no Lit dependency): its own `` html`…` `` template parser drives go-to-definition on tags / attributes / CSS classes, binding-aware completions, value/binding diagnostics, and hover, all gated by the file's import graph. The `webjs` VS Code / Cursor / Windsurf extension bundles it. Not required for the framework to run.
+- **Release:** Per-package per-version changelog under `changelog/<pkg>/<version>.md`, auto-generated on the same commit that bumps a `package.json` `version` field (universal pre-commit hook). The `.github/workflows/release.yml` workflow watches for new changelog files on `main` and dual-publishes to npm (`npm publish --workspace=@webjsdev/<pkg>`) and GitHub Releases (`gh release create <pkg>@<version>`), both idempotent so re-runs pick up where they left off. Free for public repos via `NPM_TOKEN` + the auto-provisioned `GITHUB_TOKEN`.
+
+## License
+
+MIT

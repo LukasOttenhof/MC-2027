@@ -1,0 +1,9 @@
+sample,marker,n_with_marker,added_over_base_rule,added_by_this_marker_only
+canonical,Made-with: Cursor,131,130,130
+canonical,claude.ai/code/session link,453,180,179
+canonical,Generated with Claude Code,1005,74,73
+skills-dir,Made-with: Cursor,115,114,114
+skills-dir,claude.ai/code/session link,270,74,74
+skills-dir,Generated with Claude Code,318,13,13
+canonical,TOTAL: base rule -> extended rule,10456,383,
+skills-dir,TOTAL: base rule -> extended rule,4716,201,

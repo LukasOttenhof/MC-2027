@@ -1,0 +1,5 @@
+measure,n,pct_zero,median,p90,max,mean,sample
+exact_spread,31631,76.05513578451519,0.0,2.0,283,1.4611299042078973,"canonical, all (primary)"
+near_spread,31631,76.03616705131043,0.0,3.0,589,3.403781100818817,"canonical, all (primary)"
+exact_spread,21637,82.49757360077645,0.0,1.0,283,0.6066460230161298,"canonical, batch_size < 10"
+near_spread,21637,85.86218052410223,0.0,1.0,589,2.0656745389841475,"canonical, batch_size < 10"
