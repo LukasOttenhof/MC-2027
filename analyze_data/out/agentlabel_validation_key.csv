@@ -1,0 +1,201 @@
+row_id,repo_full_name,path,pipeline_label,rule
+1,AI-Riksarkivet/ra-mcp,.claude/skills/add-mcp-package/SKILL.md,human,
+2,kenn-io/kata,.claude/skills/verify/SKILL.md,agent,message marker
+3,bradtraversy/ai-blueprint,.claude/skills/brief/SKILL.md,human,
+4,oimiragieo/agent-studio,.claude/skills/adversarial-review/SKILL.md,agent,co-authored-by trailer
+5,NyaaCaster/NyaaChat,.claude/skills/rebuild/SKILL.md,human,
+6,pipecat-ai/gradient-bang,.claude/skills/character-create/SKILL.md,human,
+7,searlsco/prove_it,.claude/skills/test-local/SKILL.md,agent,co-authored-by trailer
+8,vitorpamplona/amethyst,.claude/skills/account-state/SKILL.md,human,
+9,laravel/maestro,.claude/skills/maestro/SKILL.md,human,
+10,thechangelog/changelog.com,.claude/skills/new-fly-app-instance/SKILL.md,human,
+11,justrach/turboAPI,.claude/skills/turbo-benchmark/SKILL.md,agent,co-authored-by trailer
+12,wingedsheep/argentum-engine,.claude/skills/review-ai-advisor/SKILL.md,agent,co-authored-by trailer
+13,rcore-os/tgoskits,.claude/skills/crates-io-owner/SKILL.md,human,
+14,hmislk/hmis,.claude/skills/api-development/SKILL.md,agent,co-authored-by trailer
+15,eric-cielo/moflo,.claude/skills/reasoningbank-intelligence/SKILL.md,agent,co-authored-by trailer; message marker
+16,ballred/obsidian-claude-pkm,vault-template/.claude/skills/goal-tracking/SKILL.md,agent,co-authored-by trailer; message marker
+17,hashintel/labs,pocs/sgai-black-triangles/.claude/skills/tanstack-start/SKILL.md,agent,co-authored-by trailer
+18,rust-dd/stochastic-rs,.claude/skills/docs-writing/SKILL.md,human,
+19,SeloraHomes/ha-selora-ai,.claude/skills/commit/SKILL.md,human,
+20,marconae/speq-skill,.claude/skills/speq-writing-guardrails/SKILL.md,human,
+21,WPDevelopers/essential-addons-for-elementor-lite,.claude/skills/pr-workflow/SKILL.md,human,
+22,itskhalil/talky,.claude/skills/eval-loop/SKILL.md,agent,co-authored-by trailer
+23,mozilla-services/syncstorage-rs,.claude/skills/syncserver-jira-description/SKILL.md,human,
+24,GGPrompts/TFE,.claude/skills/bubbletea/SKILL.md,agent,co-authored-by trailer; message marker
+25,wordpress-mobile/WordPress-Android,.claude/skills/codecheck/SKILL.md,agent,co-authored-by trailer
+26,line/centraldogma,.claude/skills/upgrade-deps/SKILL.md,human,
+27,monoes/monomind,.claude/skills/mastermind-env/SKILL.md,human,
+28,oscmcompany/fund,.claude/skills/run-autotrain/SKILL.md,agent,co-authored-by trailer
+29,ML4GLand/SeqPro,.claude/skills/zensical/SKILL.md,human,
+30,ila/openivm,.claude/skills/zsets/SKILL.md,agent,co-authored-by trailer
+31,About-JayX/dimweave,.claude/skills/debug-daemon/SKILL.md,agent,co-authored-by trailer
+32,Agusx1211/NewShoes,.claude/skills/issue-dump-analysis/SKILL.md,human,
+33,LiorCohen/sdd,.claude/skills/manifest-validation/SKILL.md,agent,co-authored-by trailer
+34,aclinia/torchlight-of-building,.claude/skills/add-configuration/SKILL.md,human,
+35,pravinmishraaws/Ultimate-Agentic-DevOps-with-Claude-Code,.claude/skills/deploy/SKILL.md,human,
+36,hoangsonww/Forge-Agentic-Coding-CLI,.claude/skills/plan-synthesize/SKILL.md,human,
+37,joshukraine/dotfiles,claude/.claude/skills/qa-triage-batch/SKILL.md,human,
+38,oxsecurity/megalinter,.claude/skills/design/SKILL.md,human,
+39,mizchi/luna.mbt,.claude/skills/luna/SKILL.md,agent,co-authored-by trailer
+40,actualbudget/actual,.claude/skills/writing-release-notes/SKILL.md,agent,co-authored-by trailer; message marker
+41,civitai/civitai,.claude/skills/mod-actions/SKILL.md,agent,co-authored-by trailer
+42,serpentine-parser/serpentine,.claude/skills/code-analysis/SKILL.md,human,
+43,tddworks/InAppKit,.claude/skills/inappkit-integration/SKILL.md,human,
+44,psd-tools/psd-tools,.claude/skills/investigate-issue/SKILL.md,agent,co-authored-by trailer
+45,nodnarbnitram/claude-code-extensions,.claude/skills/esphome-config-helper/SKILL.md,human,
+46,ai-native-camp/camp-2,.claude/skills/day1-test-skill/SKILL.md,agent,co-authored-by trailer
+47,timothywarner-org/claude-code,.claude/skills/review-changes/SKILL.md,human,
+48,ronnycoding/my-personal-assistant,.claude/skills/tech-news-curator/SKILL.md,agent,co-authored-by trailer; message marker
+49,amd/gaia,.claude/skills/gaia-build-agent/SKILL.md,human,
+50,EasyCorp/EasyAdminBundle,.claude/skills/twig-component/SKILL.md,human,
+51,hmislk/hmis,.claude/skills/hotfix-deploy/SKILL.md,agent,co-authored-by trailer
+52,goodpatch/sparkle-design,.claude/skills/setup-sparkle-design/SKILL.md,agent,co-authored-by trailer
+53,jdubray/puffin,.claude/skills/modularity-patterns/SKILL.md,agent,co-authored-by trailer; message marker
+54,anyproto/anytype-ts,.claude/skills/dark-mode-check/SKILL.md,agent,co-authored-by trailer
+55,CodeClash-ai/CodeClash,.claude/skills/create-ladder/SKILL.md,human,
+56,anousss007/ng-blatui,.claude/skills/ng-blatui/SKILL.md,human,
+57,VGonPa/xbrain,.claude/skills/enriching-x-knowledge/SKILL.md,human,
+58,Piebald-AI/splitrail,.claude/skills/pricing/SKILL.md,human,
+59,teabranch/open-bedrock-server,.claude/skills/pr-review/SKILL.md,agent,co-authored-by trailer
+60,ivo-toby/talon,.claude/skills/create-profile/SKILL.md,agent,co-authored-by trailer
+61,clerk/javascript,.claude/skills/mosaic/SKILL.md,human,
+62,DexForce/EmbodiChain,.claude/skills/pr/SKILL.md,agent,co-authored-by trailer
+63,SpookyPirate/spookys-automod-toolkit,.claude/skills/skyrim-audio/SKILL.md,human,
+64,phase-rs/phase,.claude/skills/card-test/SKILL.md,human,
+65,hadley/bananarama,.claude/skills/tidy-deprecate-function/SKILL.md,human,
+66,Llloooggg/LetsFLUTssh,.claude/skills/find-impact/SKILL.md,agent,co-authored-by trailer
+67,k2m30/a9s,.claude/skills/a9s-create-demo-fixture/SKILL.md,human,
+68,korolevpavel/xbsl-ai-skills,.claude/skills/xbsl-file-add/SKILL.md,agent,co-authored-by trailer
+69,supabase/postgres,.claude/skills/pg-security-release-analysis/SKILL.md,human,
+70,amitray007/etsy-python-sdk,.claude/skills/maintain-release-check/SKILL.md,agent,co-authored-by trailer
+71,korolevpavel/xbsl-ai-skills,.claude/skills/xbsl-subsystem-add/SKILL.md,agent,co-authored-by trailer
+72,sfc-gh-dflippo/snowflake-dbt-demo,.claude/skills/dbt-migration-ms-sql-server/SKILL.md,human,
+73,selhorys/dataspoke-baseline,.claude/skills/spec-harmonize/SKILL.md,agent,co-authored-by trailer
+74,Esposter/Esposter,.claude/skills/claude-permissions/SKILL.md,human,
+75,pelikan-io/pelikan,.claude/skills/pr/SKILL.md,agent,co-authored-by trailer
+76,mafik/automat,.claude/skills/fable-mode/SKILL.md,human,
+77,trendmicro-frontend/tonic-ui,.claude/skills/tonic-ui-patterns/SKILL.md,human,
+78,FAForever/fa,.claude/skills/add-chat-command/SKILL.md,human,
+79,vana-com/vana-connect-starter,.claude/skills/vana-data-app/SKILL.md,agent,co-authored-by trailer
+80,LovroPodobnik/refactoring-ui-skill,.claude/skills/ui-refactor/SKILL.md,agent,co-authored-by trailer
+81,pabloroman/virtua-fc,.claude/skills/issue-triage/SKILL.md,agent,co-authored-by trailer; message marker
+82,miminashi/pvese,.claude/skills/linstor-bench/SKILL.md,agent,co-authored-by trailer
+83,mongodb/mongodb-atlas-kubernetes,.claude/skills/investigate-e2e-failure/SKILL.md,human,
+84,kangraemin/ai-paper-digest,.claude/skills/collect/SKILL.md,human,
+85,aicodingstack/aicodingstack.io,.claude/skills/benchmark-fetcher/SKILL.md,human,
+86,FriendlyInternet/nuxt-crouton,.claude/skills/audit/SKILL.md,human,
+87,meirm/reverse-engineering-skill,.claude/skills/reverse-engineering-business-logic/SKILL.md,human,
+88,openshift/pagerduty-operator,.claude/skills/prow-ci/SKILL.md,agent,co-authored-by trailer
+89,bonny/WordPress-Simple-History,.claude/skills/sql/SKILL.md,human,
+90,HLND2T/CS2_VibeSignatures,.claude/skills/write-vfunc-as-yaml/SKILL.md,human,
+91,receptron/mulmocast-app,.claude/skills/qa-create/SKILL.md,agent,co-authored-by trailer
+92,abdu6666/Bunny-AI-Agent,templates/web-game-expert/.claude/skills/artifact/SKILL.md,agent,co-authored-by trailer
+93,karanhudia/borg-ui,.claude/skills/borg-live-debug/SKILL.md,agent,co-authored-by trailer
+94,marketingLendario/cohort-de-marketing,.claude/skills/swipe-file/SKILL.md,agent,co-authored-by trailer
+95,Nebulavenus/forge-gpu,.claude/skills/dev-docs-review/SKILL.md,agent,co-authored-by trailer; message marker
+96,Team-VoW/WynncraftVoiceProject,.claude/skills/reverb/SKILL.md,human,
+97,innovaccer/design-system,.claude/skills/a11y/SKILL.md,human,
+98,Pantani/tdmcp,.claude/skills/tdmcp-raytk-integration/SKILL.md,agent,co-authored-by trailer
+99,owid/owid-grapher,.claude/skills/add-synonym/SKILL.md,agent,co-authored-by trailer
+100,eduard256/Strix,.claude/skills/add_protocol_strix/SKILL.md,human,
+101,DAAF-Contribution-Community/daaf,.claude/skills/stata-python-translation/SKILL.md,agent,co-authored-by trailer
+102,clashperk/clashperk,.claude/skills/gitbook/SKILL.md,human,
+103,decentraland/unity-explorer,.claude/skills/debug-widget/SKILL.md,human,
+104,mattmireles/kokoro-coreml,.claude/skills/audit-fix-loop/SKILL.md,agent,message marker
+105,APRO-com/ai-oracle-skills,.claude/skills/ai-oracle-integration/SKILL.md,human,
+106,maximcoding/react-native-bare-starter,.claude/skills/rn-code-reviewer/SKILL.md,agent,co-authored-by trailer
+107,artsy/eigen,.claude/skills/bump-ios-version/SKILL.md,human,
+108,XRPLF/xrpl-dev-portal,.claude/skills/generate-release-notes/SKILL.md,human,
+109,thapaliyabikendra/ai-artifacts,.claude/skills/abp-crud-implementation/SKILL.md,human,
+110,loopyard/loopyard,.claude/skills/fix-bug/SKILL.md,human,
+111,shuotao/REVIT_MCP_study,.claude/skills/dll-to-mcp-tool/SKILL.md,agent,co-authored-by trailer
+112,cropflre/nowen-note,.claude/skills/chinese-commit/SKILL.md,human,
+113,etrebels/claude-code-growth-os,.claude/skills/event-to-pipeline/SKILL.md,agent,message marker
+114,abbaye/WpfHexEditorIDE,Sources/.claude/skills/loc-guard/SKILL.md,agent,co-authored-by trailer
+115,bruin-data/ingestr,.claude/skills/bigquery-destination/SKILL.md,agent,co-authored-by trailer
+116,tantaman/strut,.claude/skills/verify/SKILL.md,human,
+117,nightscout/nocturne,.claude/skills/frontend-testing/SKILL.md,human,
+118,elastic/docs-builder,.claude/skills/mcp-search/SKILL.md,agent,co-authored-by trailer
+119,RetireJS/retire.js,.claude/skills/retire-add-ast-query/SKILL.md,human,
+120,yanfengliu/python_mini_metro,.claude/skills/multi-cli-review/SKILL.md,agent,co-authored-by trailer
+121,nitros9project/nitros9,.claude/skills/annotate-asm/SKILL.md,agent,co-authored-by trailer
+122,vobase/vobase,.claude/skills/changeset/SKILL.md,agent,co-authored-by trailer
+123,LiorCohen/sdd,.claude/skills/skills-standards/SKILL.md,agent,co-authored-by trailer
+124,SynkraAI/aiox-core,.claude/skills/coderabbit-review/SKILL.md,agent,co-authored-by trailer
+125,bitwarden/android,.claude/skills/implementing-android-code/SKILL.md,agent,co-authored-by trailer
+126,TheOrcDev/videorc,.claude/skills/videorc-design/SKILL.md,agent,co-authored-by trailer
+127,curiositech/some_claude_skills,.claude/skills/webapp-testing/SKILL.md,human,
+128,alirezarezvani/gaios,.claude/skills/daily/SKILL.md,agent,co-authored-by trailer
+129,DangQuangSE/team-development-skills,.claude/skills/ck-quality/SKILL.md,human,
+130,muxso/Shepherd,.claude/skills/openapi-bootstrap/SKILL.md,human,
+131,TCG-Engine/TCGEngine,.claude/skills/swusim-implement-card/SKILL.md,human,
+132,samarv/Shanon,.claude/skills/ost-interviewing/SKILL.md,human,
+133,CodingThrust/problem-reductions,.claude/skills/update-papers/SKILL.md,human,
+134,fzyzcjy/flutter_rust_bridge,.claude/skills/frb-android-emulator-prepare/SKILL.md,human,
+135,Women-Coding-Community/wcc-frontend,.claude/skills/pre-commit-review/SKILL.md,human,
+136,Comfy-Org/ComfyUI_frontend,.claude/skills/writing-storybook-stories/SKILL.md,agent,co-authored-by trailer; message marker
+137,hyndaniel/fifa-world-cup-2026,.claude/skills/彩票入库/SKILL.md,human,
+138,aave/aave-sdk,.claude/skills/update-gql-schema/SKILL.md,human,
+139,GabrielOnDelphi/Claude-Tools-for-Delphi,.claude/skills/light-ref-Threading/SKILL.md,human,
+140,nick-pape/grackle,.claude/skills/demo-record/SKILL.md,agent,co-authored-by trailer
+141,gabrielmoreira/agent-skills-mirror,mirrors/repos/retentioneering@retentioneering-tools/.claude/skills/retentioneering-product-analytics/SKILL.md,human,
+142,littlered-operator/littlered,.claude/skills/lrctl-debug/SKILL.md,agent,co-authored-by trailer
+143,thesnappingdog/gtm-context-os,.claude/skills/draft-sequence/SKILL.md,agent,co-authored-by trailer
+144,tkellogg/lanius,.claude/skills/lanius-brand/SKILL.md,agent,co-authored-by trailer
+145,larsbrubaker/clipper2-rust,.claude/skills/fix-test-failures/SKILL.md,agent,co-authored-by trailer
+146,odylith/odylith,.claude/skills/odylith-start/SKILL.md,human,
+147,ProfSynapse/Synaptic-Tuner,.claude/skills/transcript-distillation/SKILL.md,agent,co-authored-by trailer
+148,livingtongues/living-dictionaries,.claude/skills/svelte-ui/SKILL.md,agent,co-authored-by trailer
+149,hyperlink-academy/leaflet,.claude/skills/update-default-theme/SKILL.md,agent,co-authored-by trailer
+150,kivo360/OmoiOS,.claude/skills/spec-driven-dev/SKILL.md,human,
+151,posit-dev/positron,.claude/skills/e2e-failure-analyzer/SKILL.md,agent,message marker
+152,drey7925/perovskite,.claude/skills/game_input_demo/SKILL.md,human,
+153,alien-id/agent-id,.claude/skills/release/SKILL.md,agent,co-authored-by trailer
+154,BodhiSearch/BodhiApp,.claude/skills/test-services/SKILL.md,agent,co-authored-by trailer
+155,Lands-1203/Flow2Spec,.claude/skills/f2s-doc-milestone/SKILL.md,agent,co-authored-by trailer
+156,lowdefy/lowdefy,.claude/skills/l-write-block-e2e/SKILL.md,agent,co-authored-by trailer
+157,dadukhankevin/DarkMatter,.claude/skills/darkmatter-wallet/SKILL.md,agent,co-authored-by trailer
+158,en-dash-consulting/n-dx,.claude/skills/triage/SKILL.md,agent,co-authored-by trailer
+159,TARPS-group/prob-pipe,.claude/skills/criticize-with-docs/SKILL.md,human,
+160,joseconti/klytos,.claude/skills/klytos-custom-post-types/SKILL.md,human,
+161,matteomarjanovic/currents,.claude/skills/frontend-shadcn-svelte/SKILL.md,human,
+162,yugabyte/yugabyte-db,.claude/skills/ash-instrumentation/SKILL.md,human,
+163,dylanroscover/Embody,.claude/skills/brief/SKILL.md,agent,co-authored-by trailer
+164,TrainLCD/MobileApp,.claude/skills/argent-react-native-app-workflow/SKILL.md,agent,co-authored-by trailer
+165,onsi/biloba,.claude/skills/biloba-dom-method/SKILL.md,human,
+166,baekenough/oh-my-customcode,.claude/skills/omcustom-loop/SKILL.md,agent,co-authored-by trailer
+167,hegeldev/hegel-go,.claude/skills/go-concurrency/SKILL.md,agent,co-authored-by trailer
+168,dogganidhal/noddde,.claude/skills/new-spec/SKILL.md,agent,co-authored-by trailer
+169,Nimblesite/Deslop,.claude/skills/upgrade-packages/SKILL.md,human,
+170,hyhmrright/brooks-lint,.claude/skills/release/SKILL.md,agent,co-authored-by trailer
+171,EmbedBuild/specbox-engine,.claude/skills/adapt-ui/SKILL.md,agent,co-authored-by trailer
+172,maxprain12/dome,.claude/skills/observability-dome/SKILL.md,human,
+173,eric-tramel/slop-guard,.claude/skills/qa/SKILL.md,human,
+174,catlog22/maestro-flow,.claude/skills/team-review/SKILL.md,agent,co-authored-by trailer
+175,zilliztech/knowhere,.claude/skills/building/SKILL.md,human,
+176,Ziphil/ZpdicOnlineNova,.claude/skills/cleanup-worktree/SKILL.md,human,
+177,MakePrisms/agicash,.claude/skills/react-router-framework-mode/SKILL.md,human,
+178,claude-code-expert/brewnet,.claude/skills/troubleshooting/SKILL.md,human,
+179,f/wvw.dev,.claude/skills/wvw-apps-json/SKILL.md,human,
+180,roy4222/PawAI,.claude/skills/ros2-test-suite/SKILL.md,agent,co-authored-by trailer
+181,ruby-docx/docx,.claude/skills/release-docx/SKILL.md,agent,co-authored-by trailer
+182,benbrastmckie/nvim,.claude/skills/skill-team-implement/SKILL.md,agent,co-authored-by trailer
+183,HamedMP/matrix-os,.claude/skills/preview-env/SKILL.md,human,
+184,2017YANR02/cuberoot.me,.claude/skills/wca-record-badge/SKILL.md,human,
+185,keboola/mcp-server,.claude/skills/release-notes/SKILL.md,agent,co-authored-by trailer
+186,cockroachdb/cockroach,.claude/skills/engflow-artifacts/SKILL.md,agent,co-authored-by trailer
+187,pydantic/talks,2026-05-pycon/.claude/skills/deckx/SKILL.md,human,
+188,mui/base-ui,.claude/skills/base-ui-review/SKILL.md,human,
+189,swingerman/lovelace-fluid-level-background-card,.claude/skills/cut-release/SKILL.md,human,
+190,oxidecomputer/omicron,.claude/skills/add-api-version/SKILL.md,human,
+191,SatcherInstitute/health-equity-tracker,.claude/skills/release/SKILL.md,agent,co-authored-by trailer; message marker
+192,rysweet/amplihack,.claude/skills/amplihack-expert/SKILL.md,agent,co-authored-by trailer
+193,AIBiz-Automatyzacje/workspace-template-mobile,.claude/skills/eas-hosting/SKILL.md,agent,co-authored-by trailer
+194,ldayton/Parable,.claude/skills/verify-counts/SKILL.md,human,
+195,Conceptual-Machines/magda-core,.claude/skills/windows-signing/SKILL.md,agent,co-authored-by trailer
+196,K9i-0/ccpocket,.claude/skills/self-review/SKILL.md,agent,co-authored-by trailer
+197,Pantani/tdmcp,.claude/skills/tdmcp-backlog-campaign/SKILL.md,agent,co-authored-by trailer
+198,freeman5860/KnowledgeBase,.claude/skills/translate/SKILL.md,agent,co-authored-by trailer
+199,oimiragieo/agent-studio,.claude/skills/assimilate/SKILL.md,human,
+200,shep-ai/shep,.claude/skills/shadcn-ui/SKILL.md,agent,co-authored-by trailer
