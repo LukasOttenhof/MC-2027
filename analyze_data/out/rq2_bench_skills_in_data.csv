@@ -1,0 +1,99 @@
+bench_skill_id,subdomain,n_matches,best_jaccard,match_skill_id,match_ce,match_near_spread,match_exact_spread,match_in_popular,match_in_pool,max_near_spread_any_match
+add-uint-support,API Development,0,,,,,,,,
+fix,Developer Tools,0,,,,,,,,
+tdd-workflow,Security & Testing,0,,,,,,,,
+security-review,Security & Testing,0,,,,,,,,
+springboot-tdd,Security & Testing,0,,,,,,,,
+add-admin-api-endpoint,API Development,0,,,,,,,,
+mcp-builder,API Development,1,0.844,ng-forge/ng-forge::.claude/skills/mcp-builder/SKILL.md,5.891764767672974,159.0,0.0,True,True,159.0
+python-resilience,Deployment & DevOps,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/python-resilience/SKILL.md,6.650612539390695,9.0,48.0,False,False,9.0
+xlsx,Developer Tools,1,0.961,phuetz/code-buddy::cowork/.claude/skills/xlsx/SKILL.md,6.588199659751926,315.0,0.0,True,True,315.0
+turborepo,Developer Tools,1,0.953,beep-effect/beep-effect::.claude/skills/turborepo/SKILL.md,5.460017585559814,202.0,5.0,True,True,202.0
+github-actions-templates,Deployment & DevOps,1,1.0,Asymmetric-al/core::.claude/skills/github-actions-templates/SKILL.md,5.248815536743829,42.0,44.0,True,True,42.0
+analytics-events,Analytics & Monitoring,1,1.0,metabase/metabase::.claude/skills/analytics-events/SKILL.md,7.304721003111837,2.0,8.0,False,False,2.0
+prometheus-configuration,Analytics & Monitoring,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/prometheus-configuration/SKILL.md,6.775099142345413,6.0,28.0,False,False,6.0
+python-anti-patterns,Security & Testing,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/python-anti-patterns/SKILL.md,5.622265841270008,17.0,29.0,True,True,17.0
+implementing-jsc-classes-zig,API Development,0,,,,,,,,
+add-malli-schemas,API Development,0,,,,,,,,
+clojure-write,Developer Tools,1,0.82,metabase/metabase::.claude/skills/clojure-write/SKILL.md,7.323521492215704,2.0,4.0,False,False,2.0
+django-patterns,API Development,0,,,,,,,,
+python-background-jobs,API Development,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/python-background-jobs/SKILL.md,7.067502959970947,7.0,56.0,False,False,7.0
+python-configuration,API Development,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/python-configuration/SKILL.md,6.7107539816065245,8.0,53.0,False,False,8.0
+creating-financial-models,Data Science & ML,0,,,,,,,,
+prompt-engineering-patterns,Developer Tools,0,,,,,,,,
+risk-metrics-calculation,Analytics & Monitoring,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/risk-metrics-calculation/SKILL.md,7.897563316044172,14.0,26.0,True,True,14.0
+vector-index-tuning,API Development,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/vector-index-tuning/SKILL.md,8.070897635369539,9.0,29.0,False,False,9.0
+rag-implementation,Data Science & ML,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/rag-implementation/SKILL.md,7.347968765021345,5.0,20.0,False,False,5.0
+spark-optimization,Data Science & ML,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/spark-optimization/SKILL.md,7.5781576319617105,38.0,30.0,True,True,38.0
+similarity-search-patterns,Data Science & ML,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/similarity-search-patterns/SKILL.md,6.185135884505867,9.0,29.0,False,False,9.0
+llm-evaluation,Data Science & ML,0,,,,,,,,
+analyze-ci,Deployment & DevOps,0,,,,,,,,
+python-packaging,Developer Tools,1,0.992,ActiveInferenceInstitute/Journal-Utilities::.claude/skills/python-packaging/SKILL.md,5.909392251139015,12.0,31.0,True,True,12.0
+gitops-workflow,Deployment & DevOps,1,1.0,thc1006/nephoran-intent-operator::.claude/skills/gitops-workflow/SKILL.md,6.4380285474643095,52.0,2.0,True,True,52.0
+linkerd-patterns,Deployment & DevOps,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/linkerd-patterns/SKILL.md,5.982305716310737,35.0,26.0,True,True,35.0
+changelog-automation,Deployment & DevOps,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/changelog-automation/SKILL.md,5.865186320939115,8.0,34.0,False,False,8.0
+k8s-manifest-generator,Deployment & DevOps,1,1.0,thc1006/nephoran-intent-operator::.claude/skills/k8s-manifest-generator/SKILL.md,6.041076856866421,13.0,2.0,True,True,13.0
+nx-workspace-patterns,Developer Tools,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/nx-workspace-patterns/SKILL.md,6.1262114186874586,25.0,26.0,True,True,25.0
+bazel-build-optimization,Developer Tools,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/bazel-build-optimization/SKILL.md,7.129119745210018,34.0,28.0,True,True,34.0
+istio-traffic-management,Deployment & DevOps,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/istio-traffic-management/SKILL.md,7.265455757211004,32.0,29.0,True,True,32.0
+bash-defensive-patterns,Developer Tools,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/bash-defensive-patterns/SKILL.md,6.113079099782552,13.0,28.0,True,True,13.0
+gitlab-ci-patterns,Deployment & DevOps,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/gitlab-ci-patterns/SKILL.md,6.683754629601752,38.0,54.0,True,True,38.0
+implementing-agent-modes,Developer Tools,0,,,,,,,,
+python-observability,Analytics & Monitoring,0,,,,,,,,
+distributed-tracing,Analytics & Monitoring,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/distributed-tracing/SKILL.md,7.235585547926403,40.0,29.0,True,True,40.0
+service-mesh-observability,Analytics & Monitoring,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/service-mesh-observability/SKILL.md,6.660980768332739,35.0,24.0,True,True,35.0
+slo-implementation,Deployment & DevOps,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/slo-implementation/SKILL.md,6.918608643221163,44.0,26.0,True,True,44.0
+python-performance-optimization,Developer Tools,0,,,,,,,,
+grafana-dashboards,Analytics & Monitoring,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/grafana-dashboards/SKILL.md,5.356345807379625,56.0,30.0,True,True,56.0
+dbt-transformation-patterns,Data Science & ML,1,1.0,JeffGreen311/eve-agent-v2-unleashed::.claude/skills/dbt-transformation-patterns/SKILL.md,7.002401553413729,9.0,26.0,False,False,9.0
+langsmith-fetch,Analytics & Monitoring,0,,,,,,,,
+v3-performance-optimization,Deployment & DevOps,0,,,,,,,,
+terraform-module-patterns,Deployment & DevOps,1,0.812,aws-samples/sample-finops-agent::.claude/skills/terraform-style-guide/SKILL.md,6.408823062185737,12.0,20.0,True,True,12.0
+terraform-testing,Deployment & DevOps,0,,,,,,,,
+fastapi-patterns,API Development,1,0.992,ReflexioAI/claude-smart::.claude/skills/fastapi/SKILL.md,6.211172181103397,11.0,2.0,True,True,11.0
+sqlalchemy-orm-patterns,Developer Tools,0,,,,,,,,
+pytest-plugin-development,Security & Testing,0,,,,,,,,
+pandas-dataframe-patterns,Data Science & ML,0,,,,,,,,
+polars-dataframe,Data Science & ML,1,0.945,charlieviettq/awesome-agent-skill::.claude/skills/polars/SKILL.md,5.959148611935384,55.0,0.0,True,True,55.0
+beautifulsoup-parsing,Developer Tools,0,,,,,,,,
+bats-shell-testing,Security & Testing,0,,,,,,,,
+scipy-scientific-computing,Data Science & ML,0,,,,,,,,
+statsmodels-regression,Data Science & ML,1,0.953,charlieviettq/awesome-agent-skill::.claude/skills/statsmodels/SKILL.md,7.53375046754347,57.0,0.0,True,True,57.0
+pillow-image-processing,Developer Tools,0,,,,,,,,
+mypy-type-checking,Developer Tools,0,,,,,,,,
+networkx-graph-algorithms,Data Science & ML,1,1.0,charlieviettq/awesome-agent-skill::.claude/skills/networkx/SKILL.md,6.244484435745141,63.0,0.0,True,True,63.0
+asyncio-patterns,API Development,0,,,,,,,,
+sympy-symbolic-math,Data Science & ML,1,0.938,charlieviettq/awesome-agent-skill::.claude/skills/sympy/SKILL.md,7.558504879762455,57.0,0.0,True,True,57.0
+pydicom-dicom-parsing,Data Science & ML,1,0.945,Blurjp/ImagePrepMCP::.claude/skills/scientific-pydicom/SKILL.md,8.776824589934495,32.0,30.0,True,True,32.0
+vitest-unit-testing,Security & Testing,0,,,,,,,,
+graphql-schema-design,API Development,0,,,,,,,,
+drizzle-orm-patterns,Developer Tools,0,,,,,,,,
+zod-schema-validation,API Development,0,,,,,,,,
+jest-advanced-patterns,Security & Testing,0,,,,,,,,
+xstate-state-machine,Developer Tools,1,1.0,AkaraChen/angel-engine::.claude/skills/xstate-v5/SKILL.md,7.83571055094652,1.0,4.0,False,False,1.0
+prisma-schema-patterns,API Development,0,,,,,,,,
+typeorm-patterns,Developer Tools,0,,,,,,,,
+kysely-query-builder,Developer Tools,0,,,,,,,,
+fastify-patterns,API Development,0,,,,,,,,
+hono-patterns,API Development,0,,,,,,,,
+tanstack-query-patterns,API Development,0,,,,,,,,
+trpc-patterns,API Development,0,,,,,,,,
+valibot-validation,Developer Tools,0,,,,,,,,
+react-hook-form-patterns,Developer Tools,0,,,,,,,,
+zustand-state-management,Developer Tools,0,,,,,,,,
+sequelize-orm,API Development,0,,,,,,,,
+cheerio-parsing,Data Science & ML,0,,,,,,,,
+grpc-service-definition,API Development,0,,,,,,,,
+go-monads-mo,Developer Tools,0,,,,,,,,
+go-concurrency-patterns,Developer Tools,0,,,,,,,,
+cobra-cli-development,Developer Tools,0,,,,,,,,
+viper-configuration,API Development,0,,,,,,,,
+go-testify-patterns,Security & Testing,0,,,,,,,,
+go-fx-di,API Development,0,,,,,,,,
+samber-lo-functional,Developer Tools,0,,,,,,,,
+go-cache-hot,API Development,0,,,,,,,,
+go-errors-oops,Developer Tools,0,,,,,,,,
+go-swagger-codegen,API Development,0,,,,,,,,
+clap-cli-patterns,Developer Tools,0,,,,,,,,
+axum-web-patterns,API Development,0,,,,,,,,
+junit5-testing,Security & Testing,0,,,,,,,,

@@ -1,0 +1,5 @@
+level,test,n_terms,wald_chi2,p_wald,n
+major,near_spread A: CE x category,5,9.454361329183639,0.09225692415837981,32793
+major,exact_spread A: CE x category,5,9.365656434672813,0.0953385370629221,32793
+sub,near_spread A: CE x category,19,49.072584226674756,0.00017922047769114476,32793
+sub,exact_spread A: CE x category,19,19.259663744686282,0.44029582541259366,32793
