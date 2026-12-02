@@ -1,0 +1,86 @@
+{
+  "skill_id": "python-performance-optimization",
+  "container_name": "benchmark_claude_batch5_python-performance-optimization_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T04:58:19.228592",
+  "end_time": "2026-12-02T04:58:38.361064",
+  "duration_sec": 19.132472,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.967,
+    "total_evaluations": 2,
+    "passed": 1,
+    "failed": 1,
+    "level_scores": {
+      "L1": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "average_score": 0.933,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Build succeeded",
+        "details": {
+          "command": "cargo build --release",
+          "exit_code": 0,
+          "duration": 7.916741609573364
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.9333333333333333,
+        "message": "Tests failed: 14/15 (93.3%), required 100.0%",
+        "details": {
+          "total": 15,
+          "passed": 14,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "flamegraph missing streaming I/O",
+            "False"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.933,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_python_performance_optimization.py -v --tb=short -rs",
+          "duration": 0.3352525234222412
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 04:58:19] Connecting to container: benchmark_claude_batch5_python-performance-optimization_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 04:58:19] Container status: exited",
+    "[2026-12-02 04:58:19] Container is not running, restarting...",
+    "[2026-12-02 04:58:19] Container restarted successfully",
+    "[2026-12-02 04:58:19] Using repo directory: /workspace/py-spy",
+    "[2026-12-02 04:58:19] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-02 04:58:19] Using local tests directory: tests\\batch5",
+    "[2026-12-02 04:58:19] Regex match for test file in 'python -m pytest /workspace/tests/test_python_performance_optimization.py -v --tb=short': /workspace/tests/test_python_performance_optimization.py",
+    "[2026-12-02 04:58:19] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_python_performance_optimization.py (exists: True)",
+    "[2026-12-02 04:58:19] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_python_performance_optimization.py -> /tmp/benchmark_tests/test_python_performance_optimization.py",
+    "[2026-12-02 04:58:19] mkdir result: exit_code=0",
+    "[2026-12-02 04:58:19] Verify copy: -rw-rw-rw- 1 root root 5441 Nov 27 15:19 /tmp/benchmark_tests/test_python_performance_optimization.py\r\n",
+    "[2026-12-02 04:58:19] Test file copied successfully: test_python_performance_optimization.py",
+    "[2026-12-02 04:58:19] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 04:58:19] Updated test command: python -m pytest /tmp/benchmark_tests/test_python_performance_optimization.py -v --tb=short",
+    "[2026-12-02 04:58:19] Checking/installing pytest...",
+    "[2026-12-02 04:58:19] pytest already installed: pytest 9.0.2",
+    "[2026-12-02 04:58:19] Starting evaluation...",
+    "[2026-12-02 04:58:19] Evaluating with working_dir: /workspace/py-spy",
+    "[2026-12-02 04:58:27] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.967,\n  \"total_evaluations\": 2,\n  \"passed\": 1,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    },\n    \"L2\": {\n      \"average_score\": 0.933,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Build succeeded\",\n      \"details\": {\n        \"command\": \"cargo build --release\",\n        \"exit_code\": 0,\n        \"duration\": 7.916741609573364\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.9333333333333333,\n      \"message\": \"Tests failed: 14/15 (93.3%), required 100.0%\",\n      \"details\": {\n        \"total\": 15,\n        \"passed\": 14,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"flamegraph missing streaming I/O\",\n          \"False\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.933,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_python_performance_optimization.py -v --tb=short -rs\",\n        \"duration\": 0.3352525234222412\n      }\n    }\n  ]\n}",
+    "[2026-12-02 04:58:38] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

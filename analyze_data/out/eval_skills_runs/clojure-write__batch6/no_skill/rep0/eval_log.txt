@@ -1,0 +1,160 @@
+[12/01/26 22:02:27] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\cloju
+                             re-write__batch6\no_skill\rep0\eval\eval_clojure-w
+                             rite_use-skill-false_use-agent-true_20261201_22022
+                             7.log                                             
+                    INFO     Starting evaluation for skill: clojure-write      
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\cloju
+                             re-write__batch6\no_skill\rep0\config.yaml        
+                    INFO     Active batch: batch6                              
+                    INFO     Skill configuration loaded: Clojure Development & 
+                             REPL Workflow                                     
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch6_clojure-write_use-skill-fa
+                             lse_use-agent-true_claude-haiku-5-5               
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch6_clojure-write_use-skill-fa
+                             lse_use-agent-true_claude-haiku-5-5               
+                    INFO     Found container:                                  
+                             benchmark_claude_batch6_clojure-write_use-skill-fa
+                             lse_use-agent-true_claude-haiku-5-5 (status:      
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch6_clojure-write_use-skill-fa
+                             lse_use-agent-true_claude-haiku-5-5               
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 29b5e53f7739                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/metabase         
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch6         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_clojure_write.py -v         
+                             --tb=short':                                      
+                             /workspace/tests/test_clojure_write.py            
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_cloj
+                             ure_write.py (exists: True)                       
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_cloj
+                             ure_write.py ->                                   
+                             /tmp/benchmark_tests/test_clojure_write.py        
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 9639 Nov 27   
+                             15:19 /tmp/benchmark_tests/test_clojure_write.py  
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_clojure_write.py                             
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch6\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_clojure_write.py -v     
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/metabase  
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_clojure_write.py -v     
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/metabase            
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_clojure_write.py        
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 9639
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_clojure_write.py        
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/metabase python -m pytest 
+                             /tmp/benchmark_tests/test_clojure_write.py -v     
+                             --tb=short -rs                                    
+[12/01/26 22:02:28] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpfbrwemn2_test
+                             _output.txt                                       
+                    INFO     Evaluation result: failed (score: 0.95)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.95,                          
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.95,                      
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.95,                              
+                                   "message": "Tests failed: 19/20 (95.0%),    
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 20,                              
+                                     "passed": 19,                             
+                                     "failed": 1,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "query-audit-log should support filter  
+                             keys. Found: [':action', ':entity-type', ':limit',
+                             ':offset'], expected at least 5 of: [':user-id',  
+                             ':action', ':entity-type', ':start-date',         
+                             ':end-date', ':limit",                            
+                                       "4 >= 5"                                
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.95,                 
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_clojure_write.py -v     
+                             --tb=short -rs",                                  
+                                     "duration": 0.3384380340576172            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/01/26 22:02:38] INFO     Container stopped: 29b5e53f7739                   
+                    INFO     Container removed: 29b5e53f7739                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\cloju
+                             re-write__batch6\no_skill\rep0\eval\eval_report_cl
+                             ojure-write_use-agent-true_use-skill-false_2026120
+                             1_220227.json                                     
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: clojure-write
+Container: benchmark_claude_batch6_clojure-write_use-skill-false_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 95.00%
+  ✗ L2 unit_test: 95.00%
+============================================================

@@ -1,0 +1,83 @@
+{
+  "skill_id": "bazel-build-optimization",
+  "container_name": "benchmark_claude_batch10_bazel-build-optimization_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-01T15:14:32.792713",
+  "end_time": "2026-12-01T15:14:47.716628",
+  "duration_sec": 14.923915,
+  "evaluation_scores": {
+    "overall_status": "passed",
+    "overall_score": 1.0,
+    "total_evaluations": 2,
+    "passed": 2,
+    "failed": 0,
+    "level_scores": {
+      "L1": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Build succeeded",
+        "details": {
+          "command": "cd examples/python-bazel && bazel build //...",
+          "exit_code": 0,
+          "duration": 2.753068447113037
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Tests passed: 36/36 (100.0%)",
+        "details": {
+          "total": 36,
+          "passed": 36,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 1.0,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_bazel_build_optimization.py -v --tb=short -rs",
+          "duration": 0.48166990280151367
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-01 15:14:32] Connecting to container: benchmark_claude_batch10_bazel-build-optimization_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-01 15:14:32] Container status: exited",
+    "[2026-12-01 15:14:32] Container is not running, restarting...",
+    "[2026-12-01 15:14:32] Container restarted successfully",
+    "[2026-12-01 15:14:32] Using repo directory: /workspace/bazel",
+    "[2026-12-01 15:14:32] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-01 15:14:32] Using local tests directory: tests\\batch10",
+    "[2026-12-01 15:14:32] Regex match for test file in 'python -m pytest /workspace/tests/test_bazel_build_optimization.py -v --tb=short': /workspace/tests/test_bazel_build_optimization.py",
+    "[2026-12-01 15:14:32] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\test_bazel_build_optimization.py (exists: True)",
+    "[2026-12-01 15:14:32] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\test_bazel_build_optimization.py -> /tmp/benchmark_tests/test_bazel_build_optimization.py",
+    "[2026-12-01 15:14:32] mkdir result: exit_code=0",
+    "[2026-12-01 15:14:32] Verify copy: -rw-rw-rw- 1 root root 12035 Nov 27 15:19 /tmp/benchmark_tests/test_bazel_build_optimization.py\r\n",
+    "[2026-12-01 15:14:32] Test file copied successfully: test_bazel_build_optimization.py",
+    "[2026-12-01 15:14:32] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-01 15:14:32] Updated test command: python -m pytest /tmp/benchmark_tests/test_bazel_build_optimization.py -v --tb=short",
+    "[2026-12-01 15:14:33] Checking/installing pytest...",
+    "[2026-12-01 15:14:33] pytest already installed: pytest 9.0.2",
+    "[2026-12-01 15:14:33] Starting evaluation...",
+    "[2026-12-01 15:14:33] Evaluating with working_dir: /workspace/bazel",
+    "[2026-12-01 15:14:36] Evaluation completed: {\n  \"overall_status\": \"passed\",\n  \"overall_score\": 1.0,\n  \"total_evaluations\": 2,\n  \"passed\": 2,\n  \"failed\": 0,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    },\n    \"L2\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Build succeeded\",\n      \"details\": {\n        \"command\": \"cd examples/python-bazel && bazel build //...\",\n        \"exit_code\": 0,\n        \"duration\": 2.753068447113037\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Tests passed: 36/36 (100.0%)\",\n      \"details\": {\n        \"total\": 36,\n        \"passed\": 36,\n        \"failed\": 0,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 1.0,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_bazel_build_optimization.py -v --tb=short -rs\",\n        \"duration\": 0.48166990280151367\n      }\n    }\n  ]\n}",
+    "[2026-12-01 15:14:47] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

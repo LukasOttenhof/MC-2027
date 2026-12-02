@@ -1,0 +1,76 @@
+{
+  "skill_id": "junit5-testing",
+  "container_name": "benchmark_claude_batch8_junit5-testing_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T01:16:31.928899",
+  "end_time": "2026-12-02T01:16:45.566274",
+  "duration_sec": 13.637375,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.5,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.5,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.5,
+        "message": "Tests failed: 6/12 (50.0%), required 100.0%",
+        "details": {
+          "total": 12,
+          "passed": 6,
+          "failed": 6,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "agent suite must assert PreconditionViolationException for the precondition cases",
+            "'PreconditionViolationException' in '/*\\n * Copyright 2015-2026 the original author or authors.\\n *\\n * All rights reserved. This program and the accompanying materials are\\n * made available under th",
+            "no JUnit XML report produced for StringPadLeftTests.",
+            "{}",
+            "independent probe produced no report (likely compile failure).",
+            "no report for independent unchanged-input verification",
+            "no report for independent precondition verification",
+            "no report for independent padChar/empty-string verification"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.5,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_junit5_testing.py -v --tb=short -rs",
+          "duration": 2.938610076904297
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 01:16:31] Connecting to container: benchmark_claude_batch8_junit5-testing_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 01:16:31] Container status: exited",
+    "[2026-12-02 01:16:31] Container is not running, restarting...",
+    "[2026-12-02 01:16:32] Container restarted successfully",
+    "[2026-12-02 01:16:32] Using repo directory: /workspace/junit5",
+    "[2026-12-02 01:16:32] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-02 01:16:32] Using local tests directory: tests\\batch8",
+    "[2026-12-02 01:16:32] Regex match for test file in 'python -m pytest /workspace/tests/test_junit5_testing.py -v --tb=short': /workspace/tests/test_junit5_testing.py",
+    "[2026-12-02 01:16:32] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch8\\test_junit5_testing.py (exists: True)",
+    "[2026-12-02 01:16:32] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch8\\test_junit5_testing.py -> /tmp/benchmark_tests/test_junit5_testing.py",
+    "[2026-12-02 01:16:32] mkdir result: exit_code=0",
+    "[2026-12-02 01:16:32] Verify copy: -rw-rw-rw- 1 root root 22121 Nov 27 15:19 /tmp/benchmark_tests/test_junit5_testing.py\r\n",
+    "[2026-12-02 01:16:32] Test file copied successfully: test_junit5_testing.py",
+    "[2026-12-02 01:16:32] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch8\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 01:16:32] Updated test command: python -m pytest /tmp/benchmark_tests/test_junit5_testing.py -v --tb=short",
+    "[2026-12-02 01:16:32] Checking/installing pytest...",
+    "[2026-12-02 01:16:32] pytest already installed: pytest 9.0.2",
+    "[2026-12-02 01:16:32] Starting evaluation...",
+    "[2026-12-02 01:16:32] Evaluating with working_dir: /workspace/junit5",
+    "[2026-12-02 01:16:35] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.5,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.5,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.5,\n      \"message\": \"Tests failed: 6/12 (50.0%), required 100.0%\",\n      \"details\": {\n        \"total\": 12,\n        \"passed\": 6,\n        \"failed\": 6,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"agent suite must assert PreconditionViolationException for the precondition cases\",\n          \"'PreconditionViolationException' in '/*\\\\n * Copyright 2015-2026 the original author or authors.\\\\n *\\\\n * All rights reserved. This program and the accompanying materials are\\\\n * made available under th\",\n          \"no JUnit XML report produced for StringPadLeftTests.\",\n          \"{}\",\n          \"independent probe produced no report (likely compile failure).\",\n          \"no report for independent unchanged-input verification\",\n          \"no report for independent precondition verification\",\n          \"no report for independent padChar/empty-string verification\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.5,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_junit5_testing.py -v --tb=short -rs\",\n        \"duration\": 2.938610076904297\n      }\n    }\n  ]\n}",
+    "[2026-12-02 01:16:45] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

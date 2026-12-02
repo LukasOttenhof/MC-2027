@@ -1,0 +1,45 @@
+global:
+  workspace_dir: /workspace
+  golden_reference_dir: /tmp/golden_reference
+  reports_dir: ./outputs/reports
+  log_level: INFO
+  tasks_dir: tasks
+  tests_dir: tests
+  batches:
+  - batch7
+  active_batch: batch7
+  network_mode: bridge
+  container_backend: docker
+skills:
+- id: bats-shell-testing
+  name: Bats Shell Testing
+  description: See task file for detailed mission requirements.
+  type: feature
+  repo:
+    url: https://github.com/bats-core/bats-core
+    commit: d9faff0d7bc32e7adebc6552446f978118d3ab3b
+    sparse_checkout: []
+  environment:
+    base_image: zhangyiiiiii/swe-skills-bench-python-cli2168:latest
+    dockerfile: ''
+    build_context: ''
+    build_args: {}
+    env_vars: {}
+    setup_commands:
+    - apt-get update && apt-get install -y bats
+    pre_process: null
+    limits:
+      cpus: '4'
+      memory: 8g
+      timeout_per_command: 600
+      max_iterations: 1
+      total_timeout_sec: 2400
+    evaluation:
+    - level: L2
+      method: unit_test
+      enabled: true
+      params:
+        test_command: python -m pytest /workspace/tests/test_bats_shell_testing.py
+          -v --tb=short
+        min_pass_rate: 1.0
+        timeout: 300

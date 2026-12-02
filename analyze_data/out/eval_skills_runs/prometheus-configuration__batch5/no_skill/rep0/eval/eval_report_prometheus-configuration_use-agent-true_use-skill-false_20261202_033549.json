@@ -1,0 +1,83 @@
+{
+  "skill_id": "prometheus-configuration",
+  "container_name": "benchmark_claude_batch5_prometheus-configuration_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T03:35:49.665565",
+  "end_time": "2026-12-02T03:37:28.946634",
+  "duration_sec": 99.281069,
+  "evaluation_scores": {
+    "overall_status": "passed",
+    "overall_score": 1.0,
+    "total_evaluations": 2,
+    "passed": 2,
+    "failed": 0,
+    "level_scores": {
+      "L1": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Build succeeded",
+        "details": {
+          "command": "go build ./...",
+          "exit_code": 0,
+          "duration": 86.59098839759827
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Tests passed: 16/16 (100.0%)",
+        "details": {
+          "total": 16,
+          "passed": 16,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 1.0,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_prometheus_configuration.py -v --tb=short -rs",
+          "duration": 0.36237645149230957
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 03:35:49] Connecting to container: benchmark_claude_batch5_prometheus-configuration_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 03:35:49] Container status: exited",
+    "[2026-12-02 03:35:49] Container is not running, restarting...",
+    "[2026-12-02 03:35:49] Container restarted successfully",
+    "[2026-12-02 03:35:49] Using repo directory: /workspace/prometheus",
+    "[2026-12-02 03:35:49] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-02 03:35:49] Using local tests directory: tests\\batch5",
+    "[2026-12-02 03:35:49] Regex match for test file in 'python -m pytest /workspace/tests/test_prometheus_configuration.py -v --tb=short': /workspace/tests/test_prometheus_configuration.py",
+    "[2026-12-02 03:35:49] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_prometheus_configuration.py (exists: True)",
+    "[2026-12-02 03:35:49] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_prometheus_configuration.py -> /tmp/benchmark_tests/test_prometheus_configuration.py",
+    "[2026-12-02 03:35:49] mkdir result: exit_code=0",
+    "[2026-12-02 03:35:49] Verify copy: -rw-rw-rw- 1 root root 10448 Nov 27 15:19 /tmp/benchmark_tests/test_prometheus_configuration.py\r\n",
+    "[2026-12-02 03:35:49] Test file copied successfully: test_prometheus_configuration.py",
+    "[2026-12-02 03:35:49] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 03:35:49] Updated test command: python -m pytest /tmp/benchmark_tests/test_prometheus_configuration.py -v --tb=short",
+    "[2026-12-02 03:35:49] Checking/installing pytest...",
+    "[2026-12-02 03:35:50] pytest already installed: pytest 9.0.2",
+    "[2026-12-02 03:35:50] Starting evaluation...",
+    "[2026-12-02 03:35:50] Evaluating with working_dir: /workspace/prometheus",
+    "[2026-12-02 03:37:17] Evaluation completed: {\n  \"overall_status\": \"passed\",\n  \"overall_score\": 1.0,\n  \"total_evaluations\": 2,\n  \"passed\": 2,\n  \"failed\": 0,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    },\n    \"L2\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Build succeeded\",\n      \"details\": {\n        \"command\": \"go build ./...\",\n        \"exit_code\": 0,\n        \"duration\": 86.59098839759827\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Tests passed: 16/16 (100.0%)\",\n      \"details\": {\n        \"total\": 16,\n        \"passed\": 16,\n        \"failed\": 0,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 1.0,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_prometheus_configuration.py -v --tb=short -rs\",\n        \"duration\": 0.36237645149230957\n      }\n    }\n  ]\n}",
+    "[2026-12-02 03:37:28] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

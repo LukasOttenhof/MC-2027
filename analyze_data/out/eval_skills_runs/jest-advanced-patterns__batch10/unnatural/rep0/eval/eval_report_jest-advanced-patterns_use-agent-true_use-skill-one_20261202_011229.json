@@ -1,0 +1,67 @@
+{
+  "skill_id": "jest-advanced-patterns",
+  "container_name": "benchmark_claude_batch10_jest-advanced-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T01:12:29.201362",
+  "end_time": "2026-12-02T01:12:56.420379",
+  "duration_sec": 27.219017,
+  "evaluation_scores": {
+    "overall_status": "passed",
+    "overall_score": 1.0,
+    "total_evaluations": 1,
+    "passed": 1,
+    "failed": 0,
+    "level_scores": {
+      "L2": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Tests passed: 17/17 (100.0%)",
+        "details": {
+          "total": 17,
+          "passed": 17,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 1.0,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_jest_advanced_patterns.py -v --tb=short -rs",
+          "duration": 13.156159162521362
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 01:12:29] Connecting to container: benchmark_claude_batch10_jest-advanced-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 01:12:29] Container status: exited",
+    "[2026-12-02 01:12:29] Container is not running, restarting...",
+    "[2026-12-02 01:12:29] Container restarted successfully",
+    "[2026-12-02 01:12:29] Using repo directory: /workspace/react",
+    "[2026-12-02 01:12:29] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-02 01:12:29] Using local tests directory: tests\\batch10",
+    "[2026-12-02 01:12:29] Regex match for test file in 'python -m pytest /workspace/tests/test_jest_advanced_patterns.py -v --tb=short': /workspace/tests/test_jest_advanced_patterns.py",
+    "[2026-12-02 01:12:29] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\test_jest_advanced_patterns.py (exists: True)",
+    "[2026-12-02 01:12:29] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\test_jest_advanced_patterns.py -> /tmp/benchmark_tests/test_jest_advanced_patterns.py",
+    "[2026-12-02 01:12:29] mkdir result: exit_code=0",
+    "[2026-12-02 01:12:29] Verify copy: -rw-rw-rw- 1 root root 20948 Nov 27 15:19 /tmp/benchmark_tests/test_jest_advanced_patterns.py\r\n",
+    "[2026-12-02 01:12:29] Test file copied successfully: test_jest_advanced_patterns.py",
+    "[2026-12-02 01:12:29] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 01:12:29] Updated test command: python -m pytest /tmp/benchmark_tests/test_jest_advanced_patterns.py -v --tb=short",
+    "[2026-12-02 01:12:29] Checking/installing pytest...",
+    "[2026-12-02 01:12:29] pytest already installed: pytest 9.2.0",
+    "[2026-12-02 01:12:29] Starting evaluation...",
+    "[2026-12-02 01:12:29] Evaluating with working_dir: /workspace/react",
+    "[2026-12-02 01:12:42] Evaluation completed: {\n  \"overall_status\": \"passed\",\n  \"overall_score\": 1.0,\n  \"total_evaluations\": 1,\n  \"passed\": 1,\n  \"failed\": 0,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Tests passed: 17/17 (100.0%)\",\n      \"details\": {\n        \"total\": 17,\n        \"passed\": 17,\n        \"failed\": 0,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 1.0,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_jest_advanced_patterns.py -v --tb=short -rs\",\n        \"duration\": 13.156159162521362\n      }\n    }\n  ]\n}",
+    "[2026-12-02 01:12:56] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

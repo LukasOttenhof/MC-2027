@@ -1,0 +1,72 @@
+{
+  "skill_id": "kysely-query-builder",
+  "container_name": "benchmark_claude_batch6_kysely-query-builder_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T10:39:29.573063",
+  "end_time": "2026-12-02T10:39:42.734635",
+  "duration_sec": 13.161572,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.429,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.429,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.42857142857142855,
+        "message": "Tests failed: 6/14 (42.9%), required 100.0%",
+        "details": {
+          "total": 14,
+          "passed": 6,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 8,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "pnpm build failed:",
+            "[ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite",
+            "1 == 0",
+            "[ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite\\n    at Module._load (node:internal/modules/cjs/loader:1031:13)\\n    at Module.require (node:internal/modules/cjs/loader:1289:19)\\n  "
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.429,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_kysely_query_builder.py -v --tb=short -rs",
+          "duration": 0.6354210376739502
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 10:39:29] Connecting to container: benchmark_claude_batch6_kysely-query-builder_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 10:39:29] Container status: exited",
+    "[2026-12-02 10:39:29] Container is not running, restarting...",
+    "[2026-12-02 10:39:29] Container restarted successfully",
+    "[2026-12-02 10:39:29] Using repo directory: /workspace/kysely",
+    "[2026-12-02 10:39:29] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-02 10:39:29] Using local tests directory: tests\\batch6",
+    "[2026-12-02 10:39:29] Regex match for test file in 'python -m pytest /workspace/tests/test_kysely_query_builder.py -v --tb=short': /workspace/tests/test_kysely_query_builder.py",
+    "[2026-12-02 10:39:29] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_kysely_query_builder.py (exists: True)",
+    "[2026-12-02 10:39:29] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_kysely_query_builder.py -> /tmp/benchmark_tests/test_kysely_query_builder.py",
+    "[2026-12-02 10:39:29] mkdir result: exit_code=0",
+    "[2026-12-02 10:39:29] Verify copy: -rw-rw-rw- 1 root root 16019 Nov 27 15:19 /tmp/benchmark_tests/test_kysely_query_builder.py\r\n",
+    "[2026-12-02 10:39:29] Test file copied successfully: test_kysely_query_builder.py",
+    "[2026-12-02 10:39:29] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 10:39:29] Updated test command: python -m pytest /tmp/benchmark_tests/test_kysely_query_builder.py -v --tb=short",
+    "[2026-12-02 10:39:29] Checking/installing pytest...",
+    "[2026-12-02 10:39:29] pytest already installed: pytest 9.2.0",
+    "[2026-12-02 10:39:30] Starting evaluation...",
+    "[2026-12-02 10:39:30] Evaluating with working_dir: /workspace/kysely",
+    "[2026-12-02 10:39:30] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.429,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.429,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.42857142857142855,\n      \"message\": \"Tests failed: 6/14 (42.9%), required 100.0%\",\n      \"details\": {\n        \"total\": 14,\n        \"passed\": 6,\n        \"failed\": 0,\n        \"skipped\": 0,\n        \"errors\": 8,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"pnpm build failed:\",\n          \"[ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite\",\n          \"1 == 0\",\n          \"[ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite\\\\n    at Module._load (node:internal/modules/cjs/loader:1031:13)\\\\n    at Module.require (node:internal/modules/cjs/loader:1289:19)\\\\n  \"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.429,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_kysely_query_builder.py -v --tb=short -rs\",\n        \"duration\": 0.6354210376739502\n      }\n    }\n  ]\n}",
+    "[2026-12-02 10:39:42] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

@@ -1,0 +1,158 @@
+[12/02/26 02:53:33] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\kysel
+                             y-query-builder__batch6\unnatural\rep0\eval\eval_k
+                             ysely-query-builder_use-skill-one_use-agent-true_2
+                             0261202_025333.log                                
+                    INFO     Starting evaluation for skill:                    
+                             kysely-query-builder                              
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\kysel
+                             y-query-builder__batch6\unnatural\rep0\config.yaml
+                    INFO     Active batch: batch6                              
+                    INFO     Skill configuration loaded: Kysely Query Builder  
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch6_kysely-query-builder_use-s
+                             kill-one_use-agent-true_claude-haiku-5-5          
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch6_kysely-query-builder_use-s
+                             kill-one_use-agent-true_claude-haiku-5-5          
+                    INFO     Found container:                                  
+                             benchmark_claude_batch6_kysely-query-builder_use-s
+                             kill-one_use-agent-true_claude-haiku-5-5 (status: 
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch6_kysely-query-builder_use-s
+                             kill-one_use-agent-true_claude-haiku-5-5          
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 1ca441497897                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/kysely           
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch6         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_kysely_query_builder.py -v  
+                             --tb=short':                                      
+                             /workspace/tests/test_kysely_query_builder.py     
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_kyse
+                             ly_query_builder.py (exists: True)                
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_kyse
+                             ly_query_builder.py ->                            
+                             /tmp/benchmark_tests/test_kysely_query_builder.py 
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 16019 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_kysely_query_builder.py 
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_kysely_query_builder.py                      
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch6\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_kysely_query_builder.py 
+                             -v --tb=short                                     
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.2.0            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/kysely    
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_kysely_query_builder.py 
+                             -v --tb=short                                     
+                    INFO     Working directory: /workspace/kysely              
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_kysely_query_builder.py 
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             16019 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_kysely_query_builder.py 
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/kysely
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_kysely_query_builder.py 
+                             -v --tb=short -rs                                 
+                    INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmp8je9puvz_test
+                             _output.txt                                       
+                    INFO     Evaluation result: failed (score: 0.43)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.429,                         
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.429,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.42857142857142855,               
+                                   "message": "Tests failed: 6/14 (42.9%),     
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 14,                              
+                                     "passed": 6,                              
+                                     "failed": 0,                              
+                                     "skipped": 0,                             
+                                     "errors": 8,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "pnpm build failed:",                   
+                                       "127 == 0",                             
+                                       "not found"                             
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.429,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_kysely_query_builder.py 
+                             -v --tb=short -rs",                               
+                                     "duration": 0.22397947311401367           
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/02/26 02:53:44] INFO     Container stopped: 1ca441497897                   
+[12/02/26 02:53:45] INFO     Container removed: 1ca441497897                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\kysel
+                             y-query-builder__batch6\unnatural\rep0\eval\eval_r
+                             eport_kysely-query-builder_use-agent-true_use-skil
+                             l-one_20261202_025333.json                        
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: kysely-query-builder
+Container: benchmark_claude_batch6_kysely-query-builder_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 42.90%
+  ✗ L2 unit_test: 42.86%
+============================================================

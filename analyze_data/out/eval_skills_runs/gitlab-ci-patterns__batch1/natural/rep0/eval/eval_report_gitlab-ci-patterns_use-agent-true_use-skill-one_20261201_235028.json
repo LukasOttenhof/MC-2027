@@ -1,0 +1,78 @@
+{
+  "skill_id": "gitlab-ci-patterns",
+  "container_name": "benchmark_claude_batch1_gitlab-ci-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-01T23:50:28.884759",
+  "end_time": "2026-12-01T23:50:41.082984",
+  "duration_sec": 12.198225,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.643,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.643,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.6428571428571429,
+        "message": "Tests failed: 9/14 (64.3%), required 100.0%",
+        "details": {
+          "total": 14,
+          "passed": 9,
+          "failed": 5,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "SAST template doesn't reference scanner image",
+            "1 >= 2",
+            "Dependency Scanning missing artifacts section",
+            "'artifacts' in '# This template moved to Jobs/Dependency-Scanning.gitlab-ci.yml in GitLab 14.8\\n# Issue: https://gitlab.com/gitlab-org/gitlab/-/issues/292977\\n\\ninclude:\\n  - template: Jobs/Dependency",
+            "SAST template missing report artifact",
+            "'report' in '# this template moved to jobs/sast.gitlab-ci.yml in gitlab 14.0\\n# issue: https://gitlab.com/gitlab-org/gitlab/-/issues/292977\\n\\ninclude:\\n  - template: jobs/sast.gitlab-ci.yml\\n'",
+            "lib/gitlab/ci/templates/Security/SAST.gitlab-ci.yml missing execution control (rules/only/when)",
+            "False",
+            "lib/gitlab/ci/templates/Security/SAST.gitlab-ci.yml has no variables for configuration",
+            "('variables' in '# This template moved to Jobs/SAST.gitlab-ci.yml in GitLab 14.0\\n# Issue: https://gitlab.com/gitlab-org/gitlab/-/issues/292977\\n\\ninclude:\\n  - template: Jobs/SAST.gitlab-ci.yml\\n' or"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.643,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_gitlab_ci_patterns.py -v --tb=short -rs",
+          "duration": 0.29856252670288086
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-01 23:50:28] Connecting to container: benchmark_claude_batch1_gitlab-ci-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-01 23:50:28] Container status: exited",
+    "[2026-12-01 23:50:28] Container is not running, restarting...",
+    "[2026-12-01 23:50:28] Container restarted successfully",
+    "[2026-12-01 23:50:28] Using repo directory: /workspace/gitlabhq",
+    "[2026-12-01 23:50:28] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-01 23:50:28] Using local tests directory: tests\\batch1",
+    "[2026-12-01 23:50:28] Regex match for test file in 'python -m pytest /workspace/tests/test_gitlab_ci_patterns.py -v --tb=short': /workspace/tests/test_gitlab_ci_patterns.py",
+    "[2026-12-01 23:50:28] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\test_gitlab_ci_patterns.py (exists: True)",
+    "[2026-12-01 23:50:28] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\test_gitlab_ci_patterns.py -> /tmp/benchmark_tests/test_gitlab_ci_patterns.py",
+    "[2026-12-01 23:50:29] mkdir result: exit_code=0",
+    "[2026-12-01 23:50:29] Verify copy: -rw-rw-rw- 1 root root 4894 Nov 27 15:19 /tmp/benchmark_tests/test_gitlab_ci_patterns.py\r\n",
+    "[2026-12-01 23:50:29] Test file copied successfully: test_gitlab_ci_patterns.py",
+    "[2026-12-01 23:50:29] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-01 23:50:29] Updated test command: python -m pytest /tmp/benchmark_tests/test_gitlab_ci_patterns.py -v --tb=short",
+    "[2026-12-01 23:50:29] Checking/installing pytest...",
+    "[2026-12-01 23:50:29] pytest already installed: pytest 9.0.2",
+    "[2026-12-01 23:50:29] Starting evaluation...",
+    "[2026-12-01 23:50:29] Evaluating with working_dir: /workspace/gitlabhq",
+    "[2026-12-01 23:50:29] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.643,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.643,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.6428571428571429,\n      \"message\": \"Tests failed: 9/14 (64.3%), required 100.0%\",\n      \"details\": {\n        \"total\": 14,\n        \"passed\": 9,\n        \"failed\": 5,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"SAST template doesn't reference scanner image\",\n          \"1 >= 2\",\n          \"Dependency Scanning missing artifacts section\",\n          \"'artifacts' in '# This template moved to Jobs/Dependency-Scanning.gitlab-ci.yml in GitLab 14.8\\\\n# Issue: https://gitlab.com/gitlab-org/gitlab/-/issues/292977\\\\n\\\\ninclude:\\\\n  - template: Jobs/Dependency\",\n          \"SAST template missing report artifact\",\n          \"'report' in '# this template moved to jobs/sast.gitlab-ci.yml in gitlab 14.0\\\\n# issue: https://gitlab.com/gitlab-org/gitlab/-/issues/292977\\\\n\\\\ninclude:\\\\n  - template: jobs/sast.gitlab-ci.yml\\\\n'\",\n          \"lib/gitlab/ci/templates/Security/SAST.gitlab-ci.yml missing execution control (rules/only/when)\",\n          \"False\",\n          \"lib/gitlab/ci/templates/Security/SAST.gitlab-ci.yml has no variables for configuration\",\n          \"('variables' in '# This template moved to Jobs/SAST.gitlab-ci.yml in GitLab 14.0\\\\n# Issue: https://gitlab.com/gitlab-org/gitlab/-/issues/292977\\\\n\\\\ninclude:\\\\n  - template: Jobs/SAST.gitlab-ci.yml\\\\n' or\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.643,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_gitlab_ci_patterns.py -v --tb=short -rs\",\n        \"duration\": 0.29856252670288086\n      }\n    }\n  ]\n}",
+    "[2026-12-01 23:50:41] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

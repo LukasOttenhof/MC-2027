@@ -1,0 +1,89 @@
+{
+  "skill_id": "spark-optimization",
+  "container_name": "benchmark_claude_batch6_spark-optimization_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T06:37:47.942812",
+  "end_time": "2026-12-02T06:55:47.566483",
+  "duration_sec": 1079.623671,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.974,
+    "total_evaluations": 2,
+    "passed": 1,
+    "failed": 1,
+    "level_scores": {
+      "L1": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "average_score": 0.947,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Build succeeded",
+        "details": {
+          "command": "./build/mvn -DskipTests package",
+          "exit_code": 0,
+          "duration": 1066.5184819698334
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.9473684210526315,
+        "message": "Tests failed: 18/19 (94.7%), required 100.0%",
+        "details": {
+          "total": 19,
+          "passed": 18,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "Failed to import partition_utils:",
+            "No module named 'pyspark'",
+            "1 == 0",
+            "No module named \\'pyspark\\'\\n').returncode",
+            "No module named"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.947,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_spark_optimization.py -v --tb=short -rs",
+          "duration": 0.3595726490020752
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 06:37:47] Connecting to container: benchmark_claude_batch6_spark-optimization_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 06:37:47] Container status: exited",
+    "[2026-12-02 06:37:47] Container is not running, restarting...",
+    "[2026-12-02 06:37:48] Container restarted successfully",
+    "[2026-12-02 06:37:48] Using repo directory: /workspace/spark",
+    "[2026-12-02 06:37:48] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-02 06:37:48] Using local tests directory: tests\\batch6",
+    "[2026-12-02 06:37:48] Regex match for test file in 'python -m pytest /workspace/tests/test_spark_optimization.py -v --tb=short': /workspace/tests/test_spark_optimization.py",
+    "[2026-12-02 06:37:48] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_spark_optimization.py (exists: True)",
+    "[2026-12-02 06:37:48] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_spark_optimization.py -> /tmp/benchmark_tests/test_spark_optimization.py",
+    "[2026-12-02 06:37:48] mkdir result: exit_code=0",
+    "[2026-12-02 06:37:48] Verify copy: -rw-rw-rw- 1 root root 7325 Nov 27 15:19 /tmp/benchmark_tests/test_spark_optimization.py\r\n",
+    "[2026-12-02 06:37:48] Test file copied successfully: test_spark_optimization.py",
+    "[2026-12-02 06:37:48] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 06:37:48] Updated test command: python -m pytest /tmp/benchmark_tests/test_spark_optimization.py -v --tb=short",
+    "[2026-12-02 06:37:48] Checking/installing pytest...",
+    "[2026-12-02 06:37:48] pytest already installed: pytest 9.0.2",
+    "[2026-12-02 06:37:48] Starting evaluation...",
+    "[2026-12-02 06:37:48] Evaluating with working_dir: /workspace/spark",
+    "[2026-12-02 06:55:35] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.974,\n  \"total_evaluations\": 2,\n  \"passed\": 1,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    },\n    \"L2\": {\n      \"average_score\": 0.947,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Build succeeded\",\n      \"details\": {\n        \"command\": \"./build/mvn -DskipTests package\",\n        \"exit_code\": 0,\n        \"duration\": 1066.5184819698334\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.9473684210526315,\n      \"message\": \"Tests failed: 18/19 (94.7%), required 100.0%\",\n      \"details\": {\n        \"total\": 19,\n        \"passed\": 18,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"Failed to import partition_utils:\",\n          \"No module named 'pyspark'\",\n          \"1 == 0\",\n          \"No module named \\\\'pyspark\\\\'\\\\n').returncode\",\n          \"No module named\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.947,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_spark_optimization.py -v --tb=short -rs\",\n        \"duration\": 0.3595726490020752\n      }\n    }\n  ]\n}",
+    "[2026-12-02 06:55:47] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

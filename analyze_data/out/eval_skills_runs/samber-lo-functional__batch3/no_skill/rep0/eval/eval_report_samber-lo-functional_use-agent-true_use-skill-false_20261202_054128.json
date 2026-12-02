@@ -1,0 +1,72 @@
+{
+  "skill_id": "samber-lo-functional",
+  "container_name": "benchmark_claude_batch3_samber-lo-functional_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T05:41:31.556767",
+  "end_time": "2026-12-02T05:41:44.416393",
+  "duration_sec": 12.859626,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.786,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.786,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.7857142857142857,
+        "message": "Tests failed: 11/14 (78.6%), required 100.0%",
+        "details": {
+          "total": 14,
+          "passed": 11,
+          "failed": 3,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "FAIL\tgithub.com/samber/lo/examples/invverify_9ab0904ac2 [build failed]",
+            "1 == 0",
+            "FAIL\tgithub.com/samber/lo/examples/invverify_e836a3bf3f [build failed]",
+            "FAIL\tgithub.com/samber/lo/examples/invverify_0747d442a1 [build failed]"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.786,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_samber_lo_functional.py -v --tb=short -rs",
+          "duration": 2.1028435230255127
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 05:41:31] Connecting to container: benchmark_claude_batch3_samber-lo-functional_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 05:41:31] Container status: exited",
+    "[2026-12-02 05:41:31] Container is not running, restarting...",
+    "[2026-12-02 05:41:31] Container restarted successfully",
+    "[2026-12-02 05:41:31] Using repo directory: /workspace/lo",
+    "[2026-12-02 05:41:31] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-02 05:41:31] Using local tests directory: tests\\batch3",
+    "[2026-12-02 05:41:31] Regex match for test file in 'python -m pytest /workspace/tests/test_samber_lo_functional.py -v --tb=short': /workspace/tests/test_samber_lo_functional.py",
+    "[2026-12-02 05:41:31] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\test_samber_lo_functional.py (exists: True)",
+    "[2026-12-02 05:41:31] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\test_samber_lo_functional.py -> /tmp/benchmark_tests/test_samber_lo_functional.py",
+    "[2026-12-02 05:41:31] mkdir result: exit_code=0",
+    "[2026-12-02 05:41:31] Verify copy: -rw-rw-rw- 1 root root 15558 Nov 27 15:19 /tmp/benchmark_tests/test_samber_lo_functional.py\r\n",
+    "[2026-12-02 05:41:31] Test file copied successfully: test_samber_lo_functional.py",
+    "[2026-12-02 05:41:31] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 05:41:31] Updated test command: python -m pytest /tmp/benchmark_tests/test_samber_lo_functional.py -v --tb=short",
+    "[2026-12-02 05:41:31] Checking/installing pytest...",
+    "[2026-12-02 05:41:31] pytest already installed: pytest 9.0.2",
+    "[2026-12-02 05:41:31] Starting evaluation...",
+    "[2026-12-02 05:41:31] Evaluating with working_dir: /workspace/lo",
+    "[2026-12-02 05:41:34] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.786,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.786,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.7857142857142857,\n      \"message\": \"Tests failed: 11/14 (78.6%), required 100.0%\",\n      \"details\": {\n        \"total\": 14,\n        \"passed\": 11,\n        \"failed\": 3,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"FAIL\\tgithub.com/samber/lo/examples/invverify_9ab0904ac2 [build failed]\",\n          \"1 == 0\",\n          \"FAIL\\tgithub.com/samber/lo/examples/invverify_e836a3bf3f [build failed]\",\n          \"FAIL\\tgithub.com/samber/lo/examples/invverify_0747d442a1 [build failed]\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.786,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_samber_lo_functional.py -v --tb=short -rs\",\n        \"duration\": 2.1028435230255127\n      }\n    }\n  ]\n}",
+    "[2026-12-02 05:41:44] Cleanup completed (container removed)"
+  ],
+  "error": null
+}
