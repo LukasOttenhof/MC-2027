@@ -1,8 +1,8 @@
-[12/02/26 08:24:26] INFO     Logger initialized with level: INFO               
+[12/02/26 11:14:26] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\trpc-
                              patterns__batch1\no_skill\rep0\eval\eval_trpc-patt
-                             erns_use-skill-false_use-agent-true_20261202_08242
+                             erns_use-skill-false_use-agent-true_20261202_11142
                              6.log                                             
                     INFO     Starting evaluation for skill: trpc-patterns      
                     INFO     Loaded configuration from:                        
@@ -28,7 +28,7 @@
                              lse_use-agent-true_claude-haiku-5-5               
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/02/26 08:24:27] INFO     Container restarted: b354719d00f5                 
+                    INFO     Container restarted: 2be7b30ebd76                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/trpc             
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -83,20 +83,20 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_trpc_patterns.py -v     
                              --tb=short -rs                                    
-                    INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp1u6h7mje_test
+[12/02/26 11:14:36] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmp9pxspmnr_test
                              _output.txt                                       
-                    INFO     Evaluation result: failed (score: 0.42)           
+                    INFO     Evaluation result: failed (score: 0.50)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
                                "overall_status": "failed",                     
-                               "overall_score": 0.417,                         
+                               "overall_score": 0.5,                           
                                "total_evaluations": 1,                         
                                "passed": 0,                                    
                                "failed": 1,                                    
                                "level_scores": {                               
                                  "L2": {                                       
-                                   "average_score": 0.417,                     
+                                   "average_score": 0.5,                       
                                    "pass_rate": 0.0                            
                                  }                                             
                                },                                              
@@ -105,26 +105,47 @@
                                    "level": "L2",                              
                                    "method": "unit_test",                      
                                    "status": "failed",                         
-                                   "score": 0.4166666666666667,                
-                                   "message": "Tests failed: 5/12 (41.7%),     
+                                   "score": 0.5,                               
+                                   "message": "Tests failed: 6/12 (50.0%),     
                              required 100.0%",                                 
                                    "details": {                                
                                      "total": 12,                              
-                                     "passed": 5,                              
-                                     "failed": 7,                              
+                                     "passed": 6,                              
+                                     "failed": 6,                              
                                      "skipped": 0,                             
                                      "errors": 0,                              
                                      "failed_tests": [],                       
                                      "skip_error_reasons": [                   
-                                       "[Errno 2] No such file or directory:   
-                             'pnpm'"                                           
+                                       "acceptance suite must have >= 12       
+                             passing cases, saw 1.",                           
+                                       "1 >= 12",                              
+                                       "independent driver 'indep_unauth'      
+                             failed.",                                         
+                                       "Could not invoke caller factory with   
+                             (user, store) in any known shape: undefined",     
+                                       "(",                                    
+                                       "1 == 0",                               
+                                       "\\x1b[39m(\\n    \\x1b[90m   |         
+                             \\x1b[39m        \\x1b[31m^\\x1b[39m\\n           
+                             \\x1b[90m 92| \\x1b[39m    'Could not invoke      
+                             caller factory with (user, store) in any known    
+                             '\u2026\\n    \\x1b[90m 93| \\x1b[39m             
+                             \\x1b[32m",                                       
+                                       "independent driver 'indep_validation'  
+                             failed.",                                         
+                                       "independent driver 'indep_valid_role'  
+                             failed.",                                         
+                                       "independent driver 'indep_public'      
+                             failed.",                                         
+                                       "independent driver 'indep_isolation'   
+                             failed."                                          
                                      ],                                        
                                      "min_pass_rate": 1.0,                     
-                                     "actual_pass_rate": 0.417,                
+                                     "actual_pass_rate": 0.5,                  
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_trpc_patterns.py -v     
                              --tb=short -rs",                                  
-                                     "duration": 0.2997705936431885            
+                                     "duration": 9.586071491241455             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -132,18 +153,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 08:24:37] INFO     Container stopped: b354719d00f5                   
-[12/02/26 08:24:42] INFO     Container removed: b354719d00f5                   
+[12/02/26 11:14:46] INFO     Container stopped: 2be7b30ebd76                   
+[12/02/26 11:14:51] INFO     Container removed: 2be7b30ebd76                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
-                    INFO     *** INFRA ERROR  — this cell is INVALID and must  
-                             be re-run; the score (if any) MUST NOT be counted 
-                             ***                                               
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\trpc-
                              patterns__batch1\no_skill\rep0\eval\eval_report_tr
                              pc-patterns_use-agent-true_use-skill-false_2026120
-                             2_082426.json                                     
+                             2_111426.json                                     
 
 ============================================================
 EVALUATION RESULT SUMMARY
@@ -153,6 +171,6 @@ Container: benchmark_claude_batch1_trpc-patterns_use-skill-false_use-agent-true_
 Success: ✓
 
 Evaluation Scores:
-  Overall Score: 41.70%
-  ✗ L2 unit_test: 41.67%
+  Overall Score: 50.00%
+  ✗ L2 unit_test: 50.00%
 ============================================================

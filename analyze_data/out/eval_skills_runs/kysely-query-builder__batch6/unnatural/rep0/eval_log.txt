@@ -1,9 +1,9 @@
-[12/02/26 02:53:33] INFO     Logger initialized with level: INFO               
+[12/02/26 11:05:30] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\kysel
                              y-query-builder__batch6\unnatural\rep0\eval\eval_k
                              ysely-query-builder_use-skill-one_use-agent-true_2
-                             0261202_025333.log                                
+                             0261202_110530.log                                
                     INFO     Starting evaluation for skill:                    
                              kysely-query-builder                              
                     INFO     Loaded configuration from:                        
@@ -29,7 +29,7 @@
                              kill-one_use-agent-true_claude-haiku-5-5          
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 1ca441497897                 
+                    INFO     Container restarted: 2f6470dc7bf8                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/kysely           
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -85,8 +85,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_kysely_query_builder.py 
                              -v --tb=short -rs                                 
-                    INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp8je9puvz_test
+[12/02/26 11:05:31] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpbpz3yjni_test
                              _output.txt                                       
                     INFO     Evaluation result: failed (score: 0.43)           
                     INFO     Evaluation completed: failed                      
@@ -119,15 +119,21 @@
                                      "failed_tests": [],                       
                                      "skip_error_reasons": [                   
                                        "pnpm build failed:",                   
-                                       "127 == 0",                             
-                                       "not found"                             
+                                       "[ERR_UNKNOWN_BUILTIN_MODULE]: No such  
+                             built-in module: node:sqlite",                    
+                                       "1 == 0",                               
+                                       "[ERR_UNKNOWN_BUILTIN_MODULE]: No such  
+                             built-in module: node:sqlite\\n    at Module._load
+                             (node:internal/modules/cjs/loader:1031:13)\\n     
+                             at Module.require                                 
+                             (node:internal/modules/cjs/loader:1289:19)\\n  "  
                                      ],                                        
                                      "min_pass_rate": 1.0,                     
                                      "actual_pass_rate": 0.429,                
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_kysely_query_builder.py 
                              -v --tb=short -rs",                               
-                                     "duration": 0.22397947311401367           
+                                     "duration": 0.6370534896850586            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -135,15 +141,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 02:53:44] INFO     Container stopped: 1ca441497897                   
-[12/02/26 02:53:45] INFO     Container removed: 1ca441497897                   
+[12/02/26 11:05:41] INFO     Container stopped: 2f6470dc7bf8                   
+[12/02/26 11:05:43] INFO     Container removed: 2f6470dc7bf8                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\kysel
                              y-query-builder__batch6\unnatural\rep0\eval\eval_r
                              eport_kysely-query-builder_use-agent-true_use-skil
-                             l-one_20261202_025333.json                        
+                             l-one_20261202_110530.json                        
 
 ============================================================
 EVALUATION RESULT SUMMARY

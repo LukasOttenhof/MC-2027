@@ -53,3 +53,16 @@
 2026-12-02 10:40:49 | INFO     | src.proxy.claude_code_proxy | skill_mode=one: prepended /test-writer to task prompt
 2026-12-02 10:40:49 | INFO     | src.proxy.claude_code_proxy | Task file written to: /workspace/task.md
 2026-12-02 10:40:49 | INFO     | src.proxy.claude_code_proxy | Executing Claude Code in container...
+2026-12-02 10:51:58 | INFO     | src.proxy.claude_code_proxy | Output log saved to: E:\MC-2027\swe-skills-bench\outputs\claude_process\claude\claude-haiku-5-5\batch6\claude_output\claude_log_kysely-query-builder_use-agent-true_use-skill-one_20261202_104049.log
+2026-12-02 10:51:58 | INFO     | src.proxy.claude_code_proxy | Found 1 thinking JSONL file(s) to copy
+2026-12-02 10:51:58 | INFO     | src.proxy.claude_code_proxy | Thinking JSONL saved to: E:\MC-2027\swe-skills-bench\outputs\claude_process\claude\claude-haiku-5-5\batch6\claude_thinking\claude_kysely-query-builder_use-agent-true_use-skill-one_20261202_104049.jsonl
+2026-12-02 10:51:58 | INFO     | src.orchestrator.lifecycle | Claude Code completed successfully in 668.90s
+2026-12-02 10:51:58 | INFO     | src.orchestrator.lifecycle | Output length: 0 chars
+2026-12-02 10:51:58 | INFO     | src.orchestrator.lifecycle | Claude Code result: success=True, duration=668.90s
+2026-12-02 10:51:58 | INFO     | src.orchestrator.lifecycle | Stage transition: interaction -> completed
+2026-12-02 10:51:58 | INFO     | benchmark | ========================= Cleanup =========================
+2026-12-02 10:51:58 | INFO     | src.orchestrator.lifecycle | Stage transition: completed -> cleanup
+2026-12-02 10:52:08 | INFO     | src.orchestrator.docker_manager | Container stopped: 73faa5dacbe0
+2026-12-02 10:52:08 | INFO     | src.orchestrator.lifecycle | Container stopped but preserved: benchmark_claude_batch6_kysely-query-builder_use-skill-one_use-agent-true_claude-haiku-5-5
+2026-12-02 10:52:08 | INFO     | src.orchestrator.lifecycle | Run eval.py with matching parameters to evaluate
+2026-12-02 10:52:08 | INFO     | __main__ | Report saved to: E:\MC-2027\analyze_data\out\eval_skills_runs\kysely-query-builder__batch6\natural\rep0\interact\report_kysely-query-builder_use-agent-true_use-skill-one_20261202_103943.json
