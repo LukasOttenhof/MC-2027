@@ -1,0 +1,46 @@
+global:
+  workspace_dir: /workspace
+  golden_reference_dir: /tmp/golden_reference
+  reports_dir: ./outputs/reports
+  log_level: INFO
+  tasks_dir: tasks
+  tests_dir: tests
+  batches:
+  - batch4
+  active_batch: batch4
+  network_mode: bridge
+  container_backend: docker
+skills:
+- id: go-swagger-codegen
+  name: Go Swagger Codegen
+  description: See task file for detailed mission requirements.
+  type: feature
+  repo:
+    url: https://github.com/swaggo/swag
+    commit: fa1d2c801b35b1ee6d7baa0187580eb898c6e79c
+    sparse_checkout: []
+  environment:
+    base_image: zhangyiiiiii/swe-skills-bench-golang-cli2168:latest
+    dockerfile: ''
+    build_context: ''
+    build_args: {}
+    env_vars: {}
+    setup_commands:
+    - go install github.com/swaggo/swag/cmd/swag@latest
+    - cd /workspace/swag && go mod download
+    pre_process: null
+    limits:
+      cpus: '4'
+      memory: 8g
+      timeout_per_command: 600
+      max_iterations: 1
+      total_timeout_sec: 2400
+    evaluation:
+    - level: L2
+      method: unit_test
+      enabled: true
+      params:
+        test_command: python -m pytest /workspace/tests/test_go_swagger_codegen.py
+          -v --tb=short
+        min_pass_rate: 1.0
+        timeout: 300

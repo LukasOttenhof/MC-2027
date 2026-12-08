@@ -1,0 +1,82 @@
+{
+  "skill_id": "zod-schema-validation",
+  "container_name": "benchmark_claude_batch1_zod-schema-validation_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T13:30:59.866246",
+  "end_time": "2026-12-02T13:31:24.144411",
+  "duration_sec": 24.278165,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.267,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.267,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.26666666666666666,
+        "message": "Tests failed: 4/15 (26.7%), required 100.0%",
+        "details": {
+          "total": 15,
+          "passed": 4,
+          "failed": 11,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "valid link row spec failed",
+            "Couldn't find the node_modules state file - running an install might help (findPackageLocation)",
+            "1 == 0",
+            "Couldn't find the node_modules state file - running an install might help (findPackageLocation)\\n\\n$ yarn run [--inspect] [--inspect-brk] [-T,--top-level] [-B,--binaries-only] [--require #0] <scriptNa",
+            "paid coercion spec failed",
+            "inPerson missing address spec failed",
+            "unknown location type spec failed",
+            "multi-violation spec failed",
+            "unknown key spec failed",
+            "endTime cross-field spec failed",
+            "non-object input spec failed",
+            "bounds spec failed",
+            "link url spec failed",
+            "agent's own bookingImportSchema.test.ts did not pass"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.267,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_zod_schema_validation.py -v --tb=short -rs",
+          "duration": 13.301710605621338
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 13:30:59] Connecting to container: benchmark_claude_batch1_zod-schema-validation_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 13:30:59] Container status: exited",
+    "[2026-12-02 13:30:59] Container is not running, restarting...",
+    "[2026-12-02 13:30:59] Container restarted successfully",
+    "[2026-12-02 13:30:59] Using repo directory: /workspace/cal.com",
+    "[2026-12-02 13:30:59] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-02 13:30:59] Using local tests directory: tests\\batch1",
+    "[2026-12-02 13:30:59] Regex match for test file in 'python -m pytest /workspace/tests/test_zod_schema_validation.py -v --tb=short': /workspace/tests/test_zod_schema_validation.py",
+    "[2026-12-02 13:30:59] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\test_zod_schema_validation.py (exists: True)",
+    "[2026-12-02 13:31:00] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\test_zod_schema_validation.py -> /tmp/benchmark_tests/test_zod_schema_validation.py",
+    "[2026-12-02 13:31:00] mkdir result: exit_code=0",
+    "[2026-12-02 13:31:00] Verify copy: -rw-rw-rw- 1 root root 22094 Nov 27 15:19 /tmp/benchmark_tests/test_zod_schema_validation.py\r\n",
+    "[2026-12-02 13:31:00] Test file copied successfully: test_zod_schema_validation.py",
+    "[2026-12-02 13:31:00] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 13:31:00] Updated test command: python -m pytest /tmp/benchmark_tests/test_zod_schema_validation.py -v --tb=short",
+    "[2026-12-02 13:31:00] Checking/installing pytest...",
+    "[2026-12-02 13:31:00] pytest already installed: pytest 9.2.0",
+    "[2026-12-02 13:31:00] Starting evaluation...",
+    "[2026-12-02 13:31:00] Evaluating with working_dir: /workspace/cal.com",
+    "[2026-12-02 13:31:13] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.267,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.267,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.26666666666666666,\n      \"message\": \"Tests failed: 4/15 (26.7%), required 100.0%\",\n      \"details\": {\n        \"total\": 15,\n        \"passed\": 4,\n        \"failed\": 11,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"valid link row spec failed\",\n          \"Couldn't find the node_modules state file - running an install might help (findPackageLocation)\",\n          \"1 == 0\",\n          \"Couldn't find the node_modules state file - running an install might help (findPackageLocation)\\\\n\\\\n$ yarn run [--inspect] [--inspect-brk] [-T,--top-level] [-B,--binaries-only] [--require #0] <scriptNa\",\n          \"paid coercion spec failed\",\n          \"inPerson missing address spec failed\",\n          \"unknown location type spec failed\",\n          \"multi-violation spec failed\",\n          \"unknown key spec failed\",\n          \"endTime cross-field spec failed\",\n          \"non-object input spec failed\",\n          \"bounds spec failed\",\n          \"link url spec failed\",\n          \"agent's own bookingImportSchema.test.ts did not pass\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.267,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_zod_schema_validation.py -v --tb=short -rs\",\n        \"duration\": 13.301710605621338\n      }\n    }\n  ]\n}",
+    "[2026-12-02 13:31:24] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

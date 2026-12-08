@@ -1,0 +1,201 @@
+[12/02/26 11:22:31] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\turbo
+                             repo__batch6\natural\rep0\eval\eval_turborepo_use-
+                             skill-one_use-agent-true_20261202_112231.log      
+                    INFO     Starting evaluation for skill: turborepo          
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\turbo
+                             repo__batch6\natural\rep0\config.yaml             
+                    INFO     Active batch: batch6                              
+                    INFO     Skill configuration loaded: Turborepo Monorepo    
+                             Build System                                      
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch6_turborepo_use-skill-one_us
+                             e-agent-true_claude-haiku-5-5                     
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch6_turborepo_use-skill-one_us
+                             e-agent-true_claude-haiku-5-5                     
+                    INFO     Found container:                                  
+                             benchmark_claude_batch6_turborepo_use-skill-one_us
+                             e-agent-true_claude-haiku-5-5 (status: exited)    
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch6_turborepo_use-skill-one_us
+                             e-agent-true_claude-haiku-5-5                     
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 2484fa803132                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/turbo            
+                    INFO     _copy_local_test_files: Found 2 evaluation configs
+                    INFO     Using local tests directory: tests\batch6         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_turborepo.py -v --tb=short':
+                             /workspace/tests/test_turborepo.py                
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_turb
+                             orepo.py (exists: True)                           
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_turb
+                             orepo.py -> /tmp/benchmark_tests/test_turborepo.py
+                    INFO     mkdir result: exit_code=0                         
+[12/02/26 11:22:32] INFO     Verify copy: -rw-rw-rw- 1 root root 9179 Nov 27   
+                             15:19 /tmp/benchmark_tests/test_turborepo.py      
+                                                                               
+                    INFO     Test file copied successfully: test_turborepo.py  
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch6\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_turborepo.py -v         
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/turbo     
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=2)                                         
+                    INFO     Running evaluation: L1 - build_check              
+                    INFO     Running build check                               
+                    INFO     Evaluation result: failed (score: 0.00)           
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_turborepo.py -v         
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/turbo               
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_turborepo.py            
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 9179
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_turborepo.py            
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/turbo 
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_turborepo.py -v         
+                             --tb=short -rs                                    
+                    INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpgxdsy04a_test
+                             _output.txt                                       
+                    INFO     Evaluation result: failed (score: 0.17)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.083,                         
+                               "total_evaluations": 2,                         
+                               "passed": 0,                                    
+                               "failed": 2,                                    
+                               "level_scores": {                               
+                                 "L1": {                                       
+                                   "average_score": 0.0,                       
+                                   "pass_rate": 0.0                            
+                                 },                                            
+                                 "L2": {                                       
+                                   "average_score": 0.167,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L1",                              
+                                   "method": "build_check",                    
+                                   "status": "failed",                         
+                                   "score": 0.0,                               
+                                   "message": "Build failed with exit code 2", 
+                                   "details": {                                
+                                     "command": "cd examples/cache-demo && npm 
+                             install && npm run build",                        
+                                     "exit_code": 2,                           
+                                     "expected_exit_code": 0,                  
+                                     "error_summary": "sh: 1: cd: can't cd to  
+                             examples/cache-demo",                             
+                                     "full_output": "sh: 1: cd: can't cd to    
+                             examples/cache-demo\r\n"                          
+                                   }                                           
+                                 },                                            
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.16666666666666666,               
+                                   "message": "Tests failed: 3/18 (16.7%),     
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 18,                              
+                                     "passed": 3,                              
+                                     "failed": 15,                             
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "packages/ui/package.json not found at  
+                             /workspace/turbo/packages/ui/package.json",       
+                                       "False",                                
+                                       "packages/utils/package.json not found  
+                             at /workspace/turbo/packages/utils/package.json", 
+                                       "apps/web/package.json not found at     
+                             /workspace/turbo/apps/web/package.json",          
+                                       "CI workflow file not found at          
+                             /workspace/turbo/.github/workflows/ci.yml or      
+                             /workspace/turbo/.github/workflows/ci.yaml",      
+                                       "(False or False)",                     
+                                       "Expecting property name enclosed in    
+                             double quotes: line 5 column 3 (char 97)",        
+                                       "Root script 'lint' should delegate via 
+                             'turbo run', got: pnpm exec oxlint --deny-warnings
+                             .",                                               
+                                       "'turbo' in 'pnpm exec oxlint           
+                             --deny-warnings .'",                              
+                                       "Root package.json should define        
+                             workspaces, got: []",                             
+                                       "0 >= 2",                               
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/turbo/apps/web/package.json'",        
+                                       "CI workflow file not found",           
+                                       "None is not None",                     
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/turbo/packages/ui/package.json'"      
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.167,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_turborepo.py -v         
+                             --tb=short -rs",                                  
+                                     "duration": 0.35483241081237793           
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/02/26 11:22:42] INFO     Container stopped: 2484fa803132                   
+                    INFO     Container removed: 2484fa803132                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\turbo
+                             repo__batch6\natural\rep0\eval\eval_report_turbore
+                             po_use-agent-true_use-skill-one_20261202_112231.js
+                             on                                                
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: turborepo
+Container: benchmark_claude_batch6_turborepo_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 8.30%
+  ✗ L1 build_check: 0.00%
+  ✗ L2 unit_test: 16.67%
+============================================================

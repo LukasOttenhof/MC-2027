@@ -1,0 +1,72 @@
+{
+  "skill_id": "graphql-schema-design",
+  "container_name": "benchmark_claude_batch2_graphql-schema-design_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T00:49:59.674651",
+  "end_time": "2026-12-02T00:50:36.614779",
+  "duration_sec": 36.940128,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.333,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.333,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.3333333333333333,
+        "message": "Tests failed: 6/18 (33.3%), required 100.0%",
+        "details": {
+          "total": 18,
+          "passed": 6,
+          "failed": 12,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "jest produced no parseable JSON report.",
+            "Cannot read properties of null (reading 'articles')\\n\\n      386 |     const d1 = await discover(s1);\\n      387 |     const a1 = await run(s1, `query{ ${d1.articlesQ.name}{ ${d1.idField} } }`);\\n    ",
+            "Cannot read properties of null (reading 'articles')",
+            "None is not None"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.333,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_graphql_schema_design.py -v --tb=short -rs",
+          "duration": 24.58788537979126
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 00:49:59] Connecting to container: benchmark_claude_batch2_graphql-schema-design_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 00:49:59] Container status: exited",
+    "[2026-12-02 00:49:59] Container is not running, restarting...",
+    "[2026-12-02 00:49:59] Container restarted successfully",
+    "[2026-12-02 00:49:59] Using repo directory: /workspace/apollo-server",
+    "[2026-12-02 00:49:59] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-02 00:49:59] Using local tests directory: tests\\batch2",
+    "[2026-12-02 00:49:59] Regex match for test file in 'python -m pytest /workspace/tests/test_graphql_schema_design.py -v --tb=short': /workspace/tests/test_graphql_schema_design.py",
+    "[2026-12-02 00:49:59] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_graphql_schema_design.py (exists: True)",
+    "[2026-12-02 00:49:59] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_graphql_schema_design.py -> /tmp/benchmark_tests/test_graphql_schema_design.py",
+    "[2026-12-02 00:49:59] mkdir result: exit_code=0",
+    "[2026-12-02 00:49:59] Verify copy: -rw-rw-rw- 1 root root 32773 Nov 27 15:19 /tmp/benchmark_tests/test_graphql_schema_design.py\r\n",
+    "[2026-12-02 00:49:59] Test file copied successfully: test_graphql_schema_design.py",
+    "[2026-12-02 00:49:59] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 00:49:59] Updated test command: python -m pytest /tmp/benchmark_tests/test_graphql_schema_design.py -v --tb=short",
+    "[2026-12-02 00:49:59] Checking/installing pytest...",
+    "[2026-12-02 00:50:00] pytest already installed: pytest 9.2.0",
+    "[2026-12-02 00:50:00] Starting evaluation...",
+    "[2026-12-02 00:50:00] Evaluating with working_dir: /workspace/apollo-server",
+    "[2026-12-02 00:50:24] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.333,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.333,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.3333333333333333,\n      \"message\": \"Tests failed: 6/18 (33.3%), required 100.0%\",\n      \"details\": {\n        \"total\": 18,\n        \"passed\": 6,\n        \"failed\": 12,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"jest produced no parseable JSON report.\",\n          \"Cannot read properties of null (reading 'articles')\\\\n\\\\n      386 |     const d1 = await discover(s1);\\\\n      387 |     const a1 = await run(s1, `query{ ${d1.articlesQ.name}{ ${d1.idField} } }`);\\\\n    \",\n          \"Cannot read properties of null (reading 'articles')\",\n          \"None is not None\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.333,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_graphql_schema_design.py -v --tb=short -rs\",\n        \"duration\": 24.58788537979126\n      }\n    }\n  ]\n}",
+    "[2026-12-02 00:50:36] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

@@ -1,0 +1,48 @@
+global:
+  workspace_dir: /workspace
+  golden_reference_dir: /tmp/golden_reference
+  reports_dir: ./outputs/reports
+  log_level: INFO
+  tasks_dir: tasks
+  tests_dir: tests
+  batches:
+  - batch4
+  active_batch: batch4
+  network_mode: bridge
+  container_backend: docker
+skills:
+- id: vector-index-tuning
+  name: Vector Index Tuning
+  description: See task file for detailed mission requirements.
+  type: feature
+  repo:
+    url: https://github.com/facebookresearch/faiss
+    commit: 0759009bd7ddf290170c930c70a722badd05aa7d
+    sparse_checkout: []
+  environment:
+    base_image: zhangyiiiiii/swe-skills-bench-python-cli2168:latest
+    dockerfile: ''
+    build_context: ''
+    build_args: {}
+    limits:
+      max_iterations: 1
+      total_timeout_sec: 2400
+    env_vars: {}
+    setup_commands: []
+    pre_process: null
+    evaluation:
+    - level: L1
+      method: build_check
+      enabled: true
+      params:
+        build_command: cmake -B build && cmake --build build
+        expected_exit_code: 0
+        timeout: 1200
+    - level: L2
+      method: unit_test
+      enabled: true
+      params:
+        test_command: python -m pytest /workspace/tests/test_vector_index_tuning.py
+          -v --tb=short
+        min_pass_rate: 1.0
+        timeout: 300

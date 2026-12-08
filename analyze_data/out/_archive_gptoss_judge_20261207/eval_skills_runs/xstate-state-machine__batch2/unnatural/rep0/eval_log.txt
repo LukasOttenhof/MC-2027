@@ -1,0 +1,173 @@
+[12/02/26 13:24:10] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\xstat
+                             e-state-machine__batch2\unnatural\rep0\eval\eval_x
+                             state-state-machine_use-skill-one_use-agent-true_2
+                             0261202_132410.log                                
+                    INFO     Starting evaluation for skill:                    
+                             xstate-state-machine                              
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\xstat
+                             e-state-machine__batch2\unnatural\rep0\config.yaml
+                    INFO     Active batch: batch2                              
+                    INFO     Skill configuration loaded: Xstate State Machine  
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch2_xstate-state-machine_use-s
+                             kill-one_use-agent-true_claude-haiku-5-5          
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch2_xstate-state-machine_use-s
+                             kill-one_use-agent-true_claude-haiku-5-5          
+                    INFO     Found container:                                  
+                             benchmark_claude_batch2_xstate-state-machine_use-s
+                             kill-one_use-agent-true_claude-haiku-5-5 (status: 
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch2_xstate-state-machine_use-s
+                             kill-one_use-agent-true_claude-haiku-5-5          
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 8d968c55107e                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/xstate           
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch2         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_xstate_state_machine.py -v  
+                             --tb=short':                                      
+                             /workspace/tests/test_xstate_state_machine.py     
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch2\test_xsta
+                             te_state_machine.py (exists: True)                
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch2\test_xsta
+                             te_state_machine.py ->                            
+                             /tmp/benchmark_tests/test_xstate_state_machine.py 
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 25191 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_xstate_state_machine.py 
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_xstate_state_machine.py                      
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch2\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_xstate_state_machine.py 
+                             -v --tb=short                                     
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.2.0            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/xstate    
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_xstate_state_machine.py 
+                             -v --tb=short                                     
+                    INFO     Working directory: /workspace/xstate              
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_xstate_state_machine.py 
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             25191 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_xstate_state_machine.py 
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/xstate
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_xstate_state_machine.py 
+                             -v --tb=short -rs                                 
+[12/02/26 13:24:25] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpwvqvh1mv_test
+                             _output.txt                                       
+                    INFO     Evaluation result: failed (score: 0.46)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.462,                         
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.462,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.46153846153846156,               
+                                   "message": "Tests failed: 6/13 (46.2%),     
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 13,                              
+                                     "passed": 6,                              
+                                     "failed": 7,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "happy-path scenario failed:",          
+                                       "expected 'cart' to be 'shipping' //    
+                             Object.is equality",                              
+                                       "False",                                
+                                       "per-step-gate scenario failed:",       
+                                       "back-clamp scenario failed:",          
+                                       "expected 'cart' to be 'payment' //     
+                             Object.is equality",                              
+                                       "edit-then-reconfirm scenario failed:", 
+                                       "confirmed-terminal scenario failed:",  
+                                       "expected 'cart' to be 'confirmed' //   
+                             Object.is equality",                              
+                                       "snapshot.can capability scenario       
+                             failed:",                                         
+                                       "expected false to be true // Object.is 
+                             equality",                                        
+                                       "edit-shipping mid-flow scenario        
+                             failed:"                                          
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.462,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_xstate_state_machine.py 
+                             -v --tb=short -rs",                               
+                                     "duration": 14.801321983337402            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/02/26 13:24:35] INFO     Container stopped: 8d968c55107e                   
+[12/02/26 13:24:36] INFO     Container removed: 8d968c55107e                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\xstat
+                             e-state-machine__batch2\unnatural\rep0\eval\eval_r
+                             eport_xstate-state-machine_use-agent-true_use-skil
+                             l-one_20261202_132410.json                        
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: xstate-state-machine
+Container: benchmark_claude_batch2_xstate-state-machine_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 46.20%
+  ✗ L2 unit_test: 46.15%
+============================================================

@@ -1,0 +1,77 @@
+{
+  "skill_id": "langsmith-fetch",
+  "container_name": "benchmark_claude_batch10_langsmith-fetch_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-08T14:11:06.610036",
+  "end_time": "2026-12-08T14:11:17.893994",
+  "duration_sec": 11.283958,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.042,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.042,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.041666666666666664,
+        "message": "Tests failed: 1/24 (4.2%), required 100.0%",
+        "details": {
+          "total": 24,
+          "passed": 1,
+          "failed": 23,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "langsmith_fetch.py not found",
+            "False",
+            "langsmith_fetch_cli.py not found",
+            "test_langsmith_fetch.py not found",
+            "[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/tools/langsmith_fetch.py'",
+            "[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/tools/langsmith_fetch_cli.py'",
+            "pyproject.toml does not register langsmith-fetch script",
+            "'langsmith-fetch' in '[build-system]\\nrequires = [\"hatchling\"]\\nbuild-backend = \"hatchling.build\"\\n\\n[project]\\nname = \"langchain-classic\"\\ndescription = \"Building applications with LLMs through compo",
+            "not found"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.042,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_langsmith_fetch.py -v --tb=short -rs",
+          "duration": 0.33928656578063965
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-08 14:11:06] Connecting to container: benchmark_claude_batch10_langsmith-fetch_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-08 14:11:06] Container status: exited",
+    "[2026-12-08 14:11:06] Container is not running, restarting...",
+    "[2026-12-08 14:11:06] Container restarted successfully",
+    "[2026-12-08 14:11:06] Using repo directory: /workspace/langchain",
+    "[2026-12-08 14:11:06] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-08 14:11:06] Using local tests directory: tests\\batch10",
+    "[2026-12-08 14:11:06] Regex match for test file in 'python -m pytest /workspace/tests/test_langsmith_fetch.py -v --tb=short': /workspace/tests/test_langsmith_fetch.py",
+    "[2026-12-08 14:11:06] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\test_langsmith_fetch.py (exists: True)",
+    "[2026-12-08 14:11:06] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\test_langsmith_fetch.py -> /tmp/benchmark_tests/test_langsmith_fetch.py",
+    "[2026-12-08 14:11:06] mkdir result: exit_code=0",
+    "[2026-12-08 14:11:06] Verify copy: -rw-rw-rw- 1 root root 7953 Nov 27 15:19 /tmp/benchmark_tests/test_langsmith_fetch.py\r\n",
+    "[2026-12-08 14:11:06] Test file copied successfully: test_langsmith_fetch.py",
+    "[2026-12-08 14:11:06] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-08 14:11:06] Updated test command: python -m pytest /tmp/benchmark_tests/test_langsmith_fetch.py -v --tb=short",
+    "[2026-12-08 14:11:06] Checking/installing pytest...",
+    "[2026-12-08 14:11:06] pytest already installed: pytest 9.0.2",
+    "[2026-12-08 14:11:06] Starting evaluation...",
+    "[2026-12-08 14:11:06] Evaluating with working_dir: /workspace/langchain",
+    "[2026-12-08 14:11:07] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.042,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.042,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.041666666666666664,\n      \"message\": \"Tests failed: 1/24 (4.2%), required 100.0%\",\n      \"details\": {\n        \"total\": 24,\n        \"passed\": 1,\n        \"failed\": 23,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"langsmith_fetch.py not found\",\n          \"False\",\n          \"langsmith_fetch_cli.py not found\",\n          \"test_langsmith_fetch.py not found\",\n          \"[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/tools/langsmith_fetch.py'\",\n          \"[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/tools/langsmith_fetch_cli.py'\",\n          \"pyproject.toml does not register langsmith-fetch script\",\n          \"'langsmith-fetch' in '[build-system]\\\\nrequires = [\\\"hatchling\\\"]\\\\nbuild-backend = \\\"hatchling.build\\\"\\\\n\\\\n[project]\\\\nname = \\\"langchain-classic\\\"\\\\ndescription = \\\"Building applications with LLMs through compo\",\n          \"not found\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.042,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_langsmith_fetch.py -v --tb=short -rs\",\n        \"duration\": 0.33928656578063965\n      }\n    }\n  ]\n}",
+    "[2026-12-08 14:11:17] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

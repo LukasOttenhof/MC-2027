@@ -1,0 +1,72 @@
+{
+  "skill_id": "clojure-write",
+  "container_name": "benchmark_claude_batch6_clojure-write_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-01T22:09:17.662132",
+  "end_time": "2026-12-01T22:09:29.777149",
+  "duration_sec": 12.115017,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.8,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.8,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.8,
+        "message": "Tests failed: 16/20 (80.0%), required 100.0%",
+        "details": {
+          "total": 20,
+          "passed": 16,
+          "failed": 4,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "api/audit_log.clj not found at /workspace/metabase/src/metabase/api/audit_log.clj",
+            "False",
+            "[Errno 2] No such file or directory: '/workspace/metabase/src/metabase/api/audit_log.clj'",
+            "not found"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.8,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_clojure_write.py -v --tb=short -rs",
+          "duration": 0.3402383327484131
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-01 22:09:17] Connecting to container: benchmark_claude_batch6_clojure-write_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-01 22:09:17] Container status: exited",
+    "[2026-12-01 22:09:17] Container is not running, restarting...",
+    "[2026-12-01 22:09:17] Container restarted successfully",
+    "[2026-12-01 22:09:17] Using repo directory: /workspace/metabase",
+    "[2026-12-01 22:09:17] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-01 22:09:17] Using local tests directory: tests\\batch6",
+    "[2026-12-01 22:09:17] Regex match for test file in 'python -m pytest /workspace/tests/test_clojure_write.py -v --tb=short': /workspace/tests/test_clojure_write.py",
+    "[2026-12-01 22:09:17] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_clojure_write.py (exists: True)",
+    "[2026-12-01 22:09:17] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_clojure_write.py -> /tmp/benchmark_tests/test_clojure_write.py",
+    "[2026-12-01 22:09:17] mkdir result: exit_code=0",
+    "[2026-12-01 22:09:17] Verify copy: -rw-rw-rw- 1 root root 9639 Nov 27 15:19 /tmp/benchmark_tests/test_clojure_write.py\r\n",
+    "[2026-12-01 22:09:17] Test file copied successfully: test_clojure_write.py",
+    "[2026-12-01 22:09:17] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-01 22:09:17] Updated test command: python -m pytest /tmp/benchmark_tests/test_clojure_write.py -v --tb=short",
+    "[2026-12-01 22:09:17] Checking/installing pytest...",
+    "[2026-12-01 22:09:18] pytest already installed: pytest 9.0.2",
+    "[2026-12-01 22:09:18] Starting evaluation...",
+    "[2026-12-01 22:09:18] Evaluating with working_dir: /workspace/metabase",
+    "[2026-12-01 22:09:18] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.8,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.8,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.8,\n      \"message\": \"Tests failed: 16/20 (80.0%), required 100.0%\",\n      \"details\": {\n        \"total\": 20,\n        \"passed\": 16,\n        \"failed\": 4,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"api/audit_log.clj not found at /workspace/metabase/src/metabase/api/audit_log.clj\",\n          \"False\",\n          \"[Errno 2] No such file or directory: '/workspace/metabase/src/metabase/api/audit_log.clj'\",\n          \"not found\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.8,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_clojure_write.py -v --tb=short -rs\",\n        \"duration\": 0.3402383327484131\n      }\n    }\n  ]\n}",
+    "[2026-12-01 22:09:29] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

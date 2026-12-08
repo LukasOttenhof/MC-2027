@@ -1,0 +1,175 @@
+[12/02/26 11:18:02] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\trpc-
+                             patterns__batch1\natural\rep0\eval\eval_trpc-patte
+                             rns_use-skill-one_use-agent-true_20261202_111802.l
+                             og                                                
+                    INFO     Starting evaluation for skill: trpc-patterns      
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\trpc-
+                             patterns__batch1\natural\rep0\config.yaml         
+                    INFO     Active batch: batch1                              
+                    INFO     Skill configuration loaded: Trpc Patterns         
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch1_trpc-patterns_use-skill-on
+                             e_use-agent-true_claude-haiku-5-5                 
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch1_trpc-patterns_use-skill-on
+                             e_use-agent-true_claude-haiku-5-5                 
+                    INFO     Found container:                                  
+                             benchmark_claude_batch1_trpc-patterns_use-skill-on
+                             e_use-agent-true_claude-haiku-5-5 (status: exited)
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch1_trpc-patterns_use-skill-on
+                             e_use-agent-true_claude-haiku-5-5                 
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: b7951a6e3639                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/trpc             
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch1         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_trpc_patterns.py -v         
+                             --tb=short':                                      
+                             /workspace/tests/test_trpc_patterns.py            
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch1\test_trpc
+                             _patterns.py (exists: True)                       
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch1\test_trpc
+                             _patterns.py ->                                   
+                             /tmp/benchmark_tests/test_trpc_patterns.py        
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 26926 Nov 27  
+                             15:19 /tmp/benchmark_tests/test_trpc_patterns.py  
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_trpc_patterns.py                             
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch1\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_trpc_patterns.py -v     
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.2.0            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/trpc      
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_trpc_patterns.py -v     
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/trpc                
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_trpc_patterns.py        
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             26926 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_trpc_patterns.py        
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/trpc  
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_trpc_patterns.py -v     
+                             --tb=short -rs                                    
+[12/02/26 11:18:12] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmp8vpiqbcn_test
+                             _output.txt                                       
+                    INFO     Evaluation result: failed (score: 0.50)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.5,                           
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.5,                       
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.5,                               
+                                   "message": "Tests failed: 6/12 (50.0%),     
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 12,                              
+                                     "passed": 6,                              
+                                     "failed": 6,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "acceptance suite must have >= 12       
+                             passing cases, saw 1.",                           
+                                       "1 >= 12",                              
+                                       "independent driver 'indep_unauth'      
+                             failed.",                                         
+                                       "Could not invoke caller factory with   
+                             (user, store) in any known shape: undefined",     
+                                       "(",                                    
+                                       "1 == 0",                               
+                                       "\\x1b[39m(\\n    \\x1b[90m   |         
+                             \\x1b[39m        \\x1b[31m^\\x1b[39m\\n           
+                             \\x1b[90m 92| \\x1b[39m    'Could not invoke      
+                             caller factory with (user, store) in any known    
+                             '\u2026\\n    \\x1b[90m 93| \\x1b[39m             
+                             \\x1b[32m",                                       
+                                       "independent driver 'indep_validation'  
+                             failed.",                                         
+                                       "independent driver 'indep_valid_role'  
+                             failed.",                                         
+                                       "independent driver 'indep_public'      
+                             failed.",                                         
+                                       "independent driver 'indep_isolation'   
+                             failed."                                          
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.5,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_trpc_patterns.py -v     
+                             --tb=short -rs",                                  
+                                     "duration": 9.5485520362854               
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/02/26 11:18:22] INFO     Container stopped: b7951a6e3639                   
+[12/02/26 11:18:26] INFO     Container removed: b7951a6e3639                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\trpc-
+                             patterns__batch1\natural\rep0\eval\eval_report_trp
+                             c-patterns_use-agent-true_use-skill-one_20261202_1
+                             11802.json                                        
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: trpc-patterns
+Container: benchmark_claude_batch1_trpc-patterns_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 50.00%
+  ✗ L2 unit_test: 50.00%
+============================================================

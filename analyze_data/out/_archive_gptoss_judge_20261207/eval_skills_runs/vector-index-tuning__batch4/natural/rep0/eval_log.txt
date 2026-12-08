@@ -1,0 +1,205 @@
+[12/02/26 12:34:04] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\vecto
+                             r-index-tuning__batch4\natural\rep0\eval\eval_vect
+                             or-index-tuning_use-skill-one_use-agent-true_20261
+                             202_123404.log                                    
+                    INFO     Starting evaluation for skill: vector-index-tuning
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\vecto
+                             r-index-tuning__batch4\natural\rep0\config.yaml   
+                    INFO     Active batch: batch4                              
+                    INFO     Skill configuration loaded: Vector Index Tuning   
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch4_vector-index-tuning_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5           
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch4_vector-index-tuning_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5           
+                    INFO     Found container:                                  
+                             benchmark_claude_batch4_vector-index-tuning_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5 (status:  
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch4_vector-index-tuning_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5           
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+[12/02/26 12:34:05] INFO     Container restarted: a17b63fedde0                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/faiss            
+                    INFO     _copy_local_test_files: Found 2 evaluation configs
+                    INFO     Using local tests directory: tests\batch4         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_vector_index_tuning.py -v   
+                             --tb=short':                                      
+                             /workspace/tests/test_vector_index_tuning.py      
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch4\test_vect
+                             or_index_tuning.py (exists: True)                 
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch4\test_vect
+                             or_index_tuning.py ->                             
+                             /tmp/benchmark_tests/test_vector_index_tuning.py  
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 8623 Nov 27   
+                             15:19                                             
+                             /tmp/benchmark_tests/test_vector_index_tuning.py  
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_vector_index_tuning.py                       
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch4\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_vector_index_tuning.py  
+                             -v --tb=short                                     
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/faiss     
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=2)                                         
+                    INFO     Running evaluation: L1 - build_check              
+                    INFO     Running build check                               
+                    INFO     Evaluation result: failed (score: 0.00)           
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_vector_index_tuning.py  
+                             -v --tb=short                                     
+                    INFO     Working directory: /workspace/faiss               
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_vector_index_tuning.py  
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 8623
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_vector_index_tuning.py  
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/faiss 
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_vector_index_tuning.py  
+                             -v --tb=short -rs                                 
+                    INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpnjcnz7v2_test
+                             _output.txt                                       
+                    INFO     Evaluation result: failed (score: 0.96)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.48,                          
+                               "total_evaluations": 2,                         
+                               "passed": 0,                                    
+                               "failed": 2,                                    
+                               "level_scores": {                               
+                                 "L1": {                                       
+                                   "average_score": 0.0,                       
+                                   "pass_rate": 0.0                            
+                                 },                                            
+                                 "L2": {                                       
+                                   "average_score": 0.96,                      
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L1",                              
+                                   "method": "build_check",                    
+                                   "status": "failed",                         
+                                   "score": 0.0,                               
+                                   "message": "Build failed with exit code 1", 
+                                   "details": {                                
+                                     "command": "cmake -B build && cmake       
+                             --build build",                                   
+                                     "exit_code": 1,                           
+                                     "expected_exit_code": 0,                  
+                                     "error_summary": "-- The CXX compiler     
+                             identification is GNU 13.3.0\r\n-- Detecting CXX  
+                             compiler ABI info\r\n-- Detecting CXX compiler ABI
+                             info - done\r\n-- Check for working CXX compiler: 
+                             /usr/bin/c++ - skipped\r\n-- Detecting CXX compile
+                             features\r",                                      
+                                     "full_output": "-- The CXX compiler       
+                             identification is GNU 13.3.0\r\n-- Detecting CXX  
+                             compiler ABI info\r\n-- Detecting CXX compiler ABI
+                             info - done\r\n-- Check for working CXX compiler: 
+                             /usr/bin/c++ - skipped\r\n-- Detecting CXX compile
+                             features\r\n-- Detecting CXX compile features -   
+                             done\r\n\u001b[31mCMake Error at                  
+                             /usr/share/cmake-3.28/Modules/Internal/CMakeCUDAFi
+                             ndToolkit.cmake:104 (message):\r\n  Failed to find
+                             nvcc.\r\n\r\n  Compiler requires the CUDA toolkit.
+                             Please set the CUDAToolkit_ROOT\r\n               
+                             variable.\r\nCall Stack (most recent call         
+                             first):\r\n                                       
+                             /usr/share/cmake-3.28/Modules/CMakeDetermineCUDACo
+                             mpiler.cmake:89 (cmake_cuda_find_toolkit)\r\n     
+                             CMakeLists.txt:85                                 
+                             (enable_language)\r\n\r\n\u001b[0m\r\n--          
+                             Configuring incomplete, errors occurred!\r\n"     
+                                   }                                           
+                                 },                                            
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.96,                              
+                                   "message": "Tests failed: 24/25 (96.0%),    
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 25,                              
+                                     "passed": 24,                             
+                                     "failed": 1,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "Could not import HNSWTuner:",          
+                                       "No module named 'numpy'",              
+                                       "('OK' in '' or 'OK' in '')",           
+                                       "No module named                        
+                             \\'numpy\\'\\n').stdout",                         
+                                       "No module named"                       
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.96,                 
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_vector_index_tuning.py  
+                             -v --tb=short -rs",                               
+                                     "duration": 0.3501160144805908            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/02/26 12:34:16] INFO     Container stopped: a17b63fedde0                   
+                    INFO     Container removed: a17b63fedde0                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\vecto
+                             r-index-tuning__batch4\natural\rep0\eval\eval_repo
+                             rt_vector-index-tuning_use-agent-true_use-skill-on
+                             e_20261202_123404.json                            
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: vector-index-tuning
+Container: benchmark_claude_batch4_vector-index-tuning_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 48.00%
+  ✗ L1 build_check: 0.00%
+  ✗ L2 unit_test: 96.00%
+============================================================

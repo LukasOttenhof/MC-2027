@@ -1,0 +1,152 @@
+[12/01/26 14:49:56] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\axum-
+                             web-patterns__batch1\natural\rep0\eval\eval_axum-w
+                             eb-patterns_use-skill-one_use-agent-true_20261201_
+                             144956.log                                        
+                    INFO     Starting evaluation for skill: axum-web-patterns  
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\axum-
+                             web-patterns__batch1\natural\rep0\config.yaml     
+                    INFO     Active batch: batch1                              
+                    INFO     Skill configuration loaded: Axum Web Patterns     
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch1_axum-web-patterns_use-skil
+                             l-one_use-agent-true_claude-haiku-5-5             
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch1_axum-web-patterns_use-skil
+                             l-one_use-agent-true_claude-haiku-5-5             
+                    INFO     Found container:                                  
+                             benchmark_claude_batch1_axum-web-patterns_use-skil
+                             l-one_use-agent-true_claude-haiku-5-5 (status:    
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch1_axum-web-patterns_use-skil
+                             l-one_use-agent-true_claude-haiku-5-5             
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+[12/01/26 14:49:57] INFO     Container restarted: 26106668fcab                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/shuttle          
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch1         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_axum_web_patterns.py -v     
+                             --tb=short':                                      
+                             /workspace/tests/test_axum_web_patterns.py        
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch1\test_axum
+                             _web_patterns.py (exists: True)                   
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch1\test_axum
+                             _web_patterns.py ->                               
+                             /tmp/benchmark_tests/test_axum_web_patterns.py    
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 19192 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_axum_web_patterns.py    
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_axum_web_patterns.py                         
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch1\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_axum_web_patterns.py -v 
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/shuttle   
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_axum_web_patterns.py -v 
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/shuttle             
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_axum_web_patterns.py    
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             19192 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_axum_web_patterns.py    
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/shuttle python -m pytest  
+                             /tmp/benchmark_tests/test_axum_web_patterns.py -v 
+                             --tb=short -rs                                    
+[12/01/26 14:50:01] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmprt6qan5r_test
+                             _output.txt                                       
+                    INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Evaluation completed: passed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "passed",                     
+                               "overall_score": 1.0,                           
+                               "total_evaluations": 1,                         
+                               "passed": 1,                                    
+                               "failed": 0,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Tests passed: 15/15 (100.0%)",  
+                                   "details": {                                
+                                     "total": 15,                              
+                                     "passed": 15,                             
+                                     "failed": 0,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [],                 
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 1.0,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_axum_web_patterns.py -v 
+                             --tb=short -rs",                                  
+                                     "duration": 3.797488212585449             
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/01/26 14:50:11] INFO     Container stopped: 26106668fcab                   
+                    INFO     Container removed: 26106668fcab                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\axum-
+                             web-patterns__batch1\natural\rep0\eval\eval_report
+                             _axum-web-patterns_use-agent-true_use-skill-one_20
+                             261201_144956.json                                
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: axum-web-patterns
+Container: benchmark_claude_batch1_axum-web-patterns_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 100.00%
+  ✓ L2 unit_test: 100.00%
+============================================================

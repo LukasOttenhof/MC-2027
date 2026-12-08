@@ -1,0 +1,83 @@
+{
+  "skill_id": "zustand-state-management",
+  "container_name": "benchmark_claude_batch6_zustand-state-management_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T13:41:15.355061",
+  "end_time": "2026-12-02T13:42:24.107975",
+  "duration_sec": 68.752914,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.2,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.2,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.2,
+        "message": "Tests failed: 3/15 (20.0%), required 100.0%",
+        "details": {
+          "total": 15,
+          "passed": 3,
+          "failed": 12,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "vitest driver for 'agent wizardStore.test.ts suite' failed (rc=1).",
+            "[ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite",
+            "1 == 0",
+            "[ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite\\n    at Module._load (node:internal/modules/cjs/loader:1031:13)\\n    at Module.require (node:internal/modules/cjs/loader:1289:19)\\n  ",
+            "vitest driver for 'initial state shape' failed (rc=1).",
+            "vitest driver for 'setField email error toggle' failed (rc=1).",
+            "vitest driver for 'password + displayName rules' failed (rc=1).",
+            "vitest driver for 'currentStepValid active step only' failed (rc=1).",
+            "vitest driver for 'next blocked records error' failed (rc=1).",
+            "vitest driver for 'next advances on valid step' failed (rc=1).",
+            "vitest driver for 'next clamped at last step' failed (rc=1).",
+            "vitest driver for 'prev decrement/noop/preserve' failed (rc=1).",
+            "vitest driver for 'isComplete all-steps-valid' failed (rc=1).",
+            "vitest driver for 'reset restores initial state' failed (rc=1).",
+            "vitest driver for 'derived consistency mixed sequence' failed (rc=1)."
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.2,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_zustand_state_management.py -v --tb=short -rs",
+          "duration": 57.25117778778076
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 13:41:15] Connecting to container: benchmark_claude_batch6_zustand-state-management_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 13:41:15] Container status: exited",
+    "[2026-12-02 13:41:15] Container is not running, restarting...",
+    "[2026-12-02 13:41:15] Container restarted successfully",
+    "[2026-12-02 13:41:15] Using repo directory: /workspace/zustand",
+    "[2026-12-02 13:41:15] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-02 13:41:15] Using local tests directory: tests\\batch6",
+    "[2026-12-02 13:41:15] Regex match for test file in 'python -m pytest /workspace/tests/test_zustand_state_management.py -v --tb=short': /workspace/tests/test_zustand_state_management.py",
+    "[2026-12-02 13:41:15] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_zustand_state_management.py (exists: True)",
+    "[2026-12-02 13:41:15] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_zustand_state_management.py -> /tmp/benchmark_tests/test_zustand_state_management.py",
+    "[2026-12-02 13:41:15] mkdir result: exit_code=0",
+    "[2026-12-02 13:41:15] Verify copy: -rw-rw-rw- 1 root root 22070 Nov 27 15:19 /tmp/benchmark_tests/test_zustand_state_management.py\r\n",
+    "[2026-12-02 13:41:15] Test file copied successfully: test_zustand_state_management.py",
+    "[2026-12-02 13:41:15] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 13:41:15] Updated test command: python -m pytest /tmp/benchmark_tests/test_zustand_state_management.py -v --tb=short",
+    "[2026-12-02 13:41:15] Checking/installing pytest...",
+    "[2026-12-02 13:41:15] pytest already installed: pytest 9.2.0",
+    "[2026-12-02 13:41:15] Starting evaluation...",
+    "[2026-12-02 13:41:15] Evaluating with working_dir: /workspace/zustand",
+    "[2026-12-02 13:42:12] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.2,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.2,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.2,\n      \"message\": \"Tests failed: 3/15 (20.0%), required 100.0%\",\n      \"details\": {\n        \"total\": 15,\n        \"passed\": 3,\n        \"failed\": 12,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"vitest driver for 'agent wizardStore.test.ts suite' failed (rc=1).\",\n          \"[ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite\",\n          \"1 == 0\",\n          \"[ERR_UNKNOWN_BUILTIN_MODULE]: No such built-in module: node:sqlite\\\\n    at Module._load (node:internal/modules/cjs/loader:1031:13)\\\\n    at Module.require (node:internal/modules/cjs/loader:1289:19)\\\\n  \",\n          \"vitest driver for 'initial state shape' failed (rc=1).\",\n          \"vitest driver for 'setField email error toggle' failed (rc=1).\",\n          \"vitest driver for 'password + displayName rules' failed (rc=1).\",\n          \"vitest driver for 'currentStepValid active step only' failed (rc=1).\",\n          \"vitest driver for 'next blocked records error' failed (rc=1).\",\n          \"vitest driver for 'next advances on valid step' failed (rc=1).\",\n          \"vitest driver for 'next clamped at last step' failed (rc=1).\",\n          \"vitest driver for 'prev decrement/noop/preserve' failed (rc=1).\",\n          \"vitest driver for 'isComplete all-steps-valid' failed (rc=1).\",\n          \"vitest driver for 'reset restores initial state' failed (rc=1).\",\n          \"vitest driver for 'derived consistency mixed sequence' failed (rc=1).\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.2,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_zustand_state_management.py -v --tb=short -rs\",\n        \"duration\": 57.25117778778076\n      }\n    }\n  ]\n}",
+    "[2026-12-02 13:42:24] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

@@ -1,0 +1,87 @@
+{
+  "skill_id": "grafana-dashboards",
+  "container_name": "benchmark_claude_batch7_grafana-dashboards_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T00:45:31.639231",
+  "end_time": "2026-12-02T00:46:49.676245",
+  "duration_sec": 78.037014,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.435,
+    "total_evaluations": 2,
+    "passed": 0,
+    "failed": 2,
+    "level_scores": {
+      "L1": {
+        "average_score": 0.0,
+        "pass_rate": 0.0
+      },
+      "L2": {
+        "average_score": 0.87,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "failed",
+        "score": 0.0,
+        "message": "Build failed with exit code 1",
+        "details": {
+          "command": "go build ./...",
+          "exit_code": 1,
+          "expected_exit_code": 0,
+          "error_summary": "go: downloading github.com/urfave/cli/v3 v3.6.2\r\ngo: downloading github.com/urfave/cli/v2 v2.27.7\r\ngo: downloading github.com/yudai/gojsondiff v1.0.0\r\ngo: downloading github.com/madflojo/testcerts v1.4.0\r\ngo: downloading pgregory.net/rapid v1.2.0\r",
+          "full_output": "go: downloading github.com/urfave/cli/v3 v3.6.2\r\ngo: downloading github.com/urfave/cli/v2 v2.27.7\r\ngo: downloading github.com/yudai/gojsondiff v1.0.0\r\ngo: downloading github.com/madflojo/testcerts v1.4.0\r\ngo: downloading pgregory.net/rapid v1.2.0\r\ngo: downloading github.com/grafana/nanogit v0.13.0\r\ngo: downloading github.com/1NCE-GmbH/grpc-go-pool v0.0.0-20231117122434-2a5bb974daa2\r\ngo: downloading github.com/openfga/openfga v1.11.3\r\ngo: downloading github.com/openfga/language/pkg/go v0.2.0-beta.2.0.20251027165255-0f8f255e5f6c\r\ngo: downloading github.com/urfave/cli v1.22.17\r\ngo: downloading github.com/pressly/goose/v3 v3.26.0\r\ngo: downloading github.com/grafana/grafana-cloud-migration-snapshot v1.10.0\r\ngo: downloading filippo.io/age v1.2.1\r\ngo: downloading github.com/blevesearch/bleve/v2 v2.5.7\r\ngo: downloading github.com/blevesearch/bleve_index_api v1.3.0\r\ngo: downloading go.etcd.io/bbolt v1.4.3\r\ngo: downloading github.com/DATA-DOG/go-sqlmock v1.5.2\r\ngo: downloading github.com/grafana/grafana-openapi-client-go v0.0.0-20231213163343-bd475d63fb79\r\ngo: downloading github.com/grafana/e2e v0.1.1\r\ngo: downloading github.com/grafana/grafana-api-golang-client v0.27.0\r\ngo: downloading github.com/grafana/nanogit/gittest v0.10.2\r\ngo: downloading github.com/migueleliasweb/go-github-mock v1.5.0\r\ngo: downloading github.com/sergi/go-diff v1.3.2-0.20230802210424-5b0b94c5c0d3\r\ngo: downloading github.com/yudai/golcs v0.0.0-20170316035057-ecda9a501e82\r\ngo: downloading github.com/Masterminds/squirrel v1.5.4\r\ngo: downloading github.com/oklog/ulid/v2 v2.1.1\r\ngo: downloading github.com/spf13/viper v1.21.0\r\ngo: downloading github.com/Yiling-J/theine-go v0.6.2\r\ngo: downloading github.com/emirpasic/gods v1.18.1\r\ngo: downloading github.com/IBM/pgxpoolprometheus v1.1.2\r\ngo: downloading github.com/cpuguy83/go-md2man/v2 v2.0.7\r\ngo: downloading github.com/xrash/smetrics v0.0.0-20240521201337-686a1a2994c1\r\ngo: downloading github.com/sethvargo/go-retry v0.3.0\r\ngo: downloading github.com/apache/thrift v0.22.0\r\ngo: downloading github.com/testcontainers/testcontainers-go v0.40.0\r\ngo: downloading github.com/google/go-github/v73 v73.0.0\r\ngo: downloading github.com/natefinch/wrap v0.2.0\r\ngo: downloading github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8\r\ngo: downloading github.com/blevesearch/geo v0.2.4\r\ngo: downloading github.com/lann/builder v0.0.0-20180802200727-47ae307949d0\r\ngo: downloading github.com/mfridman/interpolate v0.0.2\r\ngo: downloading github.com/RoaringBitmap/roaring/v2 v2.4.5\r\ngo: downloading github.com/blevesearch/scorch_segment_api/v2 v2.3.13\r\ngo: downloading github.com/blevesearch/vellum v1.1.0\r\ngo: downloading github.com/blevesearch/zapx/v11 v11.4.2\r\ngo: downloading github.com/blevesearch/zapx/v12 v12.4.2\r\ngo: downloading github.com/blevesearch/zapx/v13 v13.4.2\r\ngo: downloading github.com/blevesearch/zapx/v14 v14.4.2\r\ngo: downloading github.com/blevesearch/zapx/v15 v15.4.2\r\ngo: downloading github.com/blevesearch/zapx/v16 v16.2.8\r\ngo: downloading github.com/blevesearch/upsidedown_store_api v1.0.2\r\ngo: downloading github.com/blevesearch/gtreap v0.1.1\r\ngo: downloading github.com/sagikazarmark/locafero v0.11.0\r\ngo: downloading github.com/spf13/afero v1.15.0\r\ngo: downloading github.com/blevesearch/snowballstem v0.9.0\r\ngo: downloading github.com/blevesearch/segment v0.9.1\r\ngo: downloading github.com/russross/blackfriday/v2 v2.1.0\r\ngo: downloading github.com/lann/ps v0.0.0-20150810152359-62de8c46ede0\r\ngo: downloading github.com/blevesearch/mmap-go v1.0.4\r\ngo: downloading github.com/subosito/gotenv v1.6.0\r\ngo: downloading github.com/pelletier/go-toml/v2 v2.2.4\r\ngo: downloading github.com/blevesearch/go-porterstemmer v1.0.3\r\ngo: downloading github.com/bits-and-blooms/bitset v1.22.0\r\ngo: downloading github.com/russross/blackfriday v1.6.0\r\ngo: downloading github.com/pelletier/go-toml v1.9.5\r\ngo: downloading github.com/containerd/platforms v0.2.1\r\ngo: downloading github.com/shirou/gopsutil/v4 v4.25.6\r\ngo: downloading github.com/cpuguy83/dockercfg v0.3.2\r\ngo: downloading github.com/moby/term v0.5.0\r\ngo: downloading github.com/magiconair/properties v1.8.10\r\ngo: downloading github.com/morikuni/aec v1.0.0\r\ngo: downloading github.com/moby/patternmatcher v0.6.0\r\ngo: downloading github.com/moby/go-archive v0.1.0\r\ngo: downloading github.com/containerd/log v0.1.0\r\ngo: downloading github.com/moby/sys/userns v0.1.0\r\ngo: downloading github.com/moby/sys/sequential v0.6.0\r\ngo: downloading github.com/moby/sys/user v0.4.0\r\ngo: downloading github.com/tklauser/go-sysconf v0.3.14\r\ngo: downloading github.com/tklauser/numcpus v0.8.0\r\n# github.com/grafana/grafana/scripts/build/release_publisher\r\nruntime.main_main·f: function main is undeclared in the main package\r\n"
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.8695652173913043,
+        "message": "Tests failed: 20/23 (87.0%), required 100.0%",
+        "details": {
+          "total": 23,
+          "passed": 20,
+          "failed": 3,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "[Errno 2] No such file or directory: '/workspace/grafana/pkg/api/routing/dashboard_routes.go'"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.87,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_grafana_dashboards.py -v --tb=short -rs",
+          "duration": 17.3666250705719
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 00:45:31] Connecting to container: benchmark_claude_batch7_grafana-dashboards_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 00:45:31] Container status: exited",
+    "[2026-12-02 00:45:31] Container is not running, restarting...",
+    "[2026-12-02 00:45:31] Container restarted successfully",
+    "[2026-12-02 00:45:31] Using repo directory: /workspace/grafana",
+    "[2026-12-02 00:45:31] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-02 00:45:31] Using local tests directory: tests\\batch7",
+    "[2026-12-02 00:45:31] Regex match for test file in 'python -m pytest /workspace/tests/test_grafana_dashboards.py -v --tb=short': /workspace/tests/test_grafana_dashboards.py",
+    "[2026-12-02 00:45:31] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch7\\test_grafana_dashboards.py (exists: True)",
+    "[2026-12-02 00:45:31] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch7\\test_grafana_dashboards.py -> /tmp/benchmark_tests/test_grafana_dashboards.py",
+    "[2026-12-02 00:45:31] mkdir result: exit_code=0",
+    "[2026-12-02 00:45:31] Verify copy: -rw-rw-rw- 1 root root 6324 Nov 27 15:19 /tmp/benchmark_tests/test_grafana_dashboards.py\r\n",
+    "[2026-12-02 00:45:31] Test file copied successfully: test_grafana_dashboards.py",
+    "[2026-12-02 00:45:31] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch7\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 00:45:31] Updated test command: python -m pytest /tmp/benchmark_tests/test_grafana_dashboards.py -v --tb=short",
+    "[2026-12-02 00:45:31] Checking/installing pytest...",
+    "[2026-12-02 00:45:31] pytest already installed: pytest 9.0.2",
+    "[2026-12-02 00:45:31] Starting evaluation...",
+    "[2026-12-02 00:45:31] Evaluating with working_dir: /workspace/grafana",
+    "[2026-12-02 00:46:34] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.435,\n  \"total_evaluations\": 2,\n  \"passed\": 0,\n  \"failed\": 2,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 0.0,\n      \"pass_rate\": 0.0\n    },\n    \"L2\": {\n      \"average_score\": 0.87,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"failed\",\n      \"score\": 0.0,\n      \"message\": \"Build failed with exit code 1\",\n      \"details\": {\n        \"command\": \"go build ./...\",\n        \"exit_code\": 1,\n        \"expected_exit_code\": 0,\n        \"error_summary\": \"go: downloading github.com/urfave/cli/v3 v3.6.2\\r\\ngo: downloading github.com/urfave/cli/v2 v2.27.7\\r\\ngo: downloading github.com/yudai/gojsondiff v1.0.0\\r\\ngo: downloading github.com/madflojo/testcerts v1.4.0\\r\\ngo: downloading pgregory.net/rapid v1.2.0\\r\",\n        \"full_output\": \"go: downloading github.com/urfave/cli/v3 v3.6.2\\r\\ngo: downloading github.com/urfave/cli/v2 v2.27.7\\r\\ngo: downloading github.com/yudai/gojsondiff v1.0.0\\r\\ngo: downloading github.com/madflojo/testcerts v1.4.0\\r\\ngo: downloading pgregory.net/rapid v1.2.0\\r\\ngo: downloading github.com/grafana/nanogit v0.13.0\\r\\ngo: downloading github.com/1NCE-GmbH/grpc-go-pool v0.0.0-20231117122434-2a5bb974daa2\\r\\ngo: downloading github.com/openfga/openfga v1.11.3\\r\\ngo: downloading github.com/openfga/language/pkg/go v0.2.0-beta.2.0.20251027165255-0f8f255e5f6c\\r\\ngo: downloading github.com/urfave/cli v1.22.17\\r\\ngo: downloading github.com/pressly/goose/v3 v3.26.0\\r\\ngo: downloading github.com/grafana/grafana-cloud-migration-snapshot v1.10.0\\r\\ngo: downloading filippo.io/age v1.2.1\\r\\ngo: downloading github.com/blevesearch/bleve/v2 v2.5.7\\r\\ngo: downloading github.com/blevesearch/bleve_index_api v1.3.0\\r\\ngo: downloading go.etcd.io/bbolt v1.4.3\\r\\ngo: downloading github.com/DATA-DOG/go-sqlmock v1.5.2\\r\\ngo: downloading github.com/grafana/grafana-openapi-client-go v0.0.0-20231213163343-bd475d63fb79\\r\\ngo: downloading github.com/grafana/e2e v0.1.1\\r\\ngo: downloading github.com/grafana/grafana-api-golang-client v0.27.0\\r\\ngo: downloading github.com/grafana/nanogit/gittest v0.10.2\\r\\ngo: downloading github.com/migueleliasweb/go-github-mock v1.5.0\\r\\ngo: downloading github.com/sergi/go-diff v1.3.2-0.20230802210424-5b0b94c5c0d3\\r\\ngo: downloading github.com/yudai/golcs v0.0.0-20170316035057-ecda9a501e82\\r\\ngo: downloading github.com/Masterminds/squirrel v1.5.4\\r\\ngo: downloading github.com/oklog/ulid/v2 v2.1.1\\r\\ngo: downloading github.com/spf13/viper v1.21.0\\r\\ngo: downloading github.com/Yiling-J/theine-go v0.6.2\\r\\ngo: downloading github.com/emirpasic/gods v1.18.1\\r\\ngo: downloading github.com/IBM/pgxpoolprometheus v1.1.2\\r\\ngo: downloading github.com/cpuguy83/go-md2man/v2 v2.0.7\\r\\ngo: downloading github.com/xrash/smetrics v0.0.0-20240521201337-686a1a2994c1\\r\\ngo: downloading github.com/sethvargo/go-retry v0.3.0\\r\\ngo: downloading github.com/apache/thrift v0.22.0\\r\\ngo: downloading github.com/testcontainers/testcontainers-go v0.40.0\\r\\ngo: downloading github.com/google/go-github/v73 v73.0.0\\r\\ngo: downloading github.com/natefinch/wrap v0.2.0\\r\\ngo: downloading github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8\\r\\ngo: downloading github.com/blevesearch/geo v0.2.4\\r\\ngo: downloading github.com/lann/builder v0.0.0-20180802200727-47ae307949d0\\r\\ngo: downloading github.com/mfridman/interpolate v0.0.2\\r\\ngo: downloading github.com/RoaringBitmap/roaring/v2 v2.4.5\\r\\ngo: downloading github.com/blevesearch/scorch_segment_api/v2 v2.3.13\\r\\ngo: downloading github.com/blevesearch/vellum v1.1.0\\r\\ngo: downloading github.com/blevesearch/zapx/v11 v11.4.2\\r\\ngo: downloading github.com/blevesearch/zapx/v12 v12.4.2\\r\\ngo: downloading github.com/blevesearch/zapx/v13 v13.4.2\\r\\ngo: downloading github.com/blevesearch/zapx/v14 v14.4.2\\r\\ngo: downloading github.com/blevesearch/zapx/v15 v15.4.2\\r\\ngo: downloading github.com/blevesearch/zapx/v16 v16.2.8\\r\\ngo: downloading github.com/blevesearch/upsidedown_store_api v1.0.2\\r\\ngo: downloading github.com/blevesearch/gtreap v0.1.1\\r\\ngo: downloading github.com/sagikazarmark/locafero v0.11.0\\r\\ngo: downloading github.com/spf13/afero v1.15.0\\r\\ngo: downloading github.com/blevesearch/snowballstem v0.9.0\\r\\ngo: downloading github.com/blevesearch/segment v0.9.1\\r\\ngo: downloading github.com/russross/blackfriday/v2 v2.1.0\\r\\ngo: downloading github.com/lann/ps v0.0.0-20150810152359-62de8c46ede0\\r\\ngo: downloading github.com/blevesearch/mmap-go v1.0.4\\r\\ngo: downloading github.com/subosito/gotenv v1.6.0\\r\\ngo: downloading github.com/pelletier/go-toml/v2 v2.2.4\\r\\ngo: downloading github.com/blevesearch/go-porterstemmer v1.0.3\\r\\ngo: downloading github.com/bits-and-blooms/bitset v1.22.0\\r\\ngo: downloading github.com/russross/blackfriday v1.6.0\\r\\ngo: downloading github.com/pelletier/go-toml v1.9.5\\r\\ngo: downloading github.com/containerd/platforms v0.2.1\\r\\ngo: downloading github.com/shirou/gopsutil/v4 v4.25.6\\r\\ngo: downloading github.com/cpuguy83/dockercfg v0.3.2\\r\\ngo: downloading github.com/moby/term v0.5.0\\r\\ngo: downloading github.com/magiconair/properties v1.8.10\\r\\ngo: downloading github.com/morikuni/aec v1.0.0\\r\\ngo: downloading github.com/moby/patternmatcher v0.6.0\\r\\ngo: downloading github.com/moby/go-archive v0.1.0\\r\\ngo: downloading github.com/containerd/log v0.1.0\\r\\ngo: downloading github.com/moby/sys/userns v0.1.0\\r\\ngo: downloading github.com/moby/sys/sequential v0.6.0\\r\\ngo: downloading github.com/moby/sys/user v0.4.0\\r\\ngo: downloading github.com/tklauser/go-sysconf v0.3.14\\r\\ngo: downloading github.com/tklauser/numcpus v0.8.0\\r\\n# github.com/grafana/grafana/scripts/build/release_publisher\\r\\nruntime.main_main\\u00b7f: function main is undeclared in the main package\\r\\n\"\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.8695652173913043,\n      \"message\": \"Tests failed: 20/23 (87.0%), required 100.0%\",\n      \"details\": {\n        \"total\": 23,\n        \"passed\": 20,\n        \"failed\": 3,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"[Errno 2] No such file or directory: '/workspace/grafana/pkg/api/routing/dashboard_routes.go'\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.87,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_grafana_dashboards.py -v --tb=short -rs\",\n        \"duration\": 17.3666250705719\n      }\n    }\n  ]\n}",
+    "[2026-12-02 00:46:49] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

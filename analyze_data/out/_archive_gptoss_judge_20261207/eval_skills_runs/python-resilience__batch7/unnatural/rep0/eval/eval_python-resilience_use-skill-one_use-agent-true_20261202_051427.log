@@ -1,0 +1,93 @@
+2026-12-02 05:14:27 | INFO     | src.orchestrator.logger | Logger initialized with level: INFO
+2026-12-02 05:14:27 | INFO     | src.orchestrator.logger | Log file: E:\MC-2027\analyze_data\out\eval_skills_runs\python-resilience__batch7\unnatural\rep0\eval\eval_python-resilience_use-skill-one_use-agent-true_20261202_051427.log
+2026-12-02 05:14:27 | INFO     | __main__ | Starting evaluation for skill: python-resilience
+2026-12-02 05:14:27 | INFO     | __main__ | Loaded configuration from: E:\MC-2027\analyze_data\out\eval_skills_runs\python-resilience__batch7\unnatural\rep0\config.yaml
+2026-12-02 05:14:27 | INFO     | __main__ | Active batch: batch7
+2026-12-02 05:14:27 | INFO     | __main__ | Skill configuration loaded: Python Resilience Patterns
+2026-12-02 05:14:27 | INFO     | __main__ | Looking for container: benchmark_claude_batch7_python-resilience_use-skill-one_use-agent-true_claude-haiku-5-5
+2026-12-02 05:14:27 | INFO     | src.orchestrator.docker_manager | Docker client initialized successfully
+2026-12-02 05:14:27 | INFO     | benchmark | =================== Container Connection ===================
+2026-12-02 05:14:27 | INFO     | __main__ | Connecting to container: benchmark_claude_batch7_python-resilience_use-skill-one_use-agent-true_claude-haiku-5-5
+2026-12-02 05:14:27 | INFO     | src.orchestrator.docker_manager | Found container: benchmark_claude_batch7_python-resilience_use-skill-one_use-agent-true_claude-haiku-5-5 (status: exited)
+2026-12-02 05:14:27 | INFO     | src.orchestrator.docker_manager | Attached to container: benchmark_claude_batch7_python-resilience_use-skill-one_use-agent-true_claude-haiku-5-5
+2026-12-02 05:14:27 | INFO     | __main__ | Container status: exited
+2026-12-02 05:14:27 | INFO     | __main__ | Container is not running, restarting...
+2026-12-02 05:14:27 | INFO     | src.orchestrator.docker_manager | Container restarted: e8cb90f119ce
+2026-12-02 05:14:27 | INFO     | __main__ | Container restarted successfully
+2026-12-02 05:14:27 | INFO     | __main__ | Using repo directory: /workspace/httpx
+2026-12-02 05:14:27 | INFO     | __main__ | _copy_local_test_files: Found 1 evaluation configs
+2026-12-02 05:14:27 | INFO     | __main__ | Using local tests directory: tests\batch7
+2026-12-02 05:14:27 | INFO     | __main__ | Regex match for test file in 'python -m pytest /workspace/tests/test_python_resilience.py -v --tb=short': /workspace/tests/test_python_resilience.py
+2026-12-02 05:14:27 | INFO     | __main__ | Checking local test file: E:\MC-2027\swe-skills-bench\tests\batch7\test_python_resilience.py (exists: True)
+2026-12-02 05:14:27 | INFO     | __main__ | Copying test file to container: E:\MC-2027\swe-skills-bench\tests\batch7\test_python_resilience.py -> /tmp/benchmark_tests/test_python_resilience.py
+2026-12-02 05:14:27 | INFO     | __main__ | mkdir result: exit_code=0
+2026-12-02 05:14:27 | INFO     | __main__ | Verify copy: -rw-rw-rw- 1 root root 9641 Nov 27 15:19 /tmp/benchmark_tests/test_python_resilience.py
+
+2026-12-02 05:14:27 | INFO     | __main__ | Test file copied successfully: test_python_resilience.py
+2026-12-02 05:14:27 | INFO     | __main__ | Dependency utils copied: E:\MC-2027\swe-skills-bench\tests\batch7\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py
+2026-12-02 05:14:27 | INFO     | __main__ | Updated test command: python -m pytest /tmp/benchmark_tests/test_python_resilience.py -v --tb=short
+2026-12-02 05:14:27 | INFO     | __main__ | Checking/installing pytest...
+2026-12-02 05:14:28 | INFO     | __main__ | pytest already installed: pytest 8.4.1
+2026-12-02 05:14:28 | INFO     | benchmark | ======================== Evaluation ========================
+2026-12-02 05:14:28 | INFO     | __main__ | Starting evaluation...
+2026-12-02 05:14:28 | INFO     | __main__ | Evaluating with working_dir: /workspace/httpx
+2026-12-02 05:14:28 | INFO     | src.evaluator.base_evaluator | Starting evaluation
+2026-12-02 05:14:28 | INFO     | src.evaluator.base_evaluator | Loaded evaluation configs from: environment (count=1)
+2026-12-02 05:14:28 | INFO     | src.evaluator.base_evaluator | Running evaluation: L2 - unit_test
+2026-12-02 05:14:28 | INFO     | src.evaluator.unit_test_runner | Running unit tests
+2026-12-02 05:14:28 | INFO     | src.evaluator.unit_test_runner | Test command: python -m pytest /tmp/benchmark_tests/test_python_resilience.py -v --tb=short
+2026-12-02 05:14:28 | INFO     | src.evaluator.unit_test_runner | Working directory: /workspace/httpx
+2026-12-02 05:14:28 | INFO     | src.evaluator.unit_test_runner | Test file check: /tmp/benchmark_tests/test_python_resilience.py
+2026-12-02 05:14:28 | INFO     | src.evaluator.unit_test_runner | Check result (exit=0): -rw-rw-rw- 1 root root 9641 Nov 27 15:19 /tmp/benchmark_tests/test_python_resilience.py
+
+2026-12-02 05:14:28 | INFO     | src.evaluator.unit_test_runner | Executing test command: cd /tmp/benchmark_tests && unset PYTHONPATH && SWE_REPO_DIR=/workspace/httpx python -m pytest /tmp/benchmark_tests/test_python_resilience.py -v --tb=short -rs
+2026-12-02 05:14:29 | INFO     | src.evaluator.unit_test_runner | Raw test output saved to: C:\Users\otten\AppData\Local\Temp\tmpn6modvin_test_output.txt
+2026-12-02 05:14:29 | INFO     | src.evaluator.base_evaluator | Evaluation result: failed (score: 0.88)
+2026-12-02 05:14:29 | INFO     | src.evaluator.base_evaluator | Evaluation completed: failed
+2026-12-02 05:14:29 | INFO     | __main__ | Evaluation completed: {
+  "overall_status": "failed",
+  "overall_score": 0.875,
+  "total_evaluations": 1,
+  "passed": 0,
+  "failed": 1,
+  "level_scores": {
+    "L2": {
+      "average_score": 0.875,
+      "pass_rate": 0.0
+    }
+  },
+  "details": [
+    {
+      "level": "L2",
+      "method": "unit_test",
+      "status": "failed",
+      "score": 0.875,
+      "message": "Tests failed: 14/16 (87.5%), required 100.0%",
+      "details": {
+        "total": 16,
+        "passed": 14,
+        "failed": 2,
+        "skipped": 0,
+        "errors": 0,
+        "failed_tests": [],
+        "skip_error_reasons": [
+          "Retryable status codes should include 429",
+          "'429' in 'from __future__ import annotations\\n\\nimport enum\\nimport random\\nimport time\\nimport typing\\nfrom dataclasses import dataclass\\n\\nimport anyio\\n\\nfrom ._client import AsyncClient\\nfrom ._co",
+          "Module should define default retry config values (max_retries=3, backoff_base=0.5, backoff_max=30)",
+          "(False or False or False)"
+        ],
+        "min_pass_rate": 1.0,
+        "actual_pass_rate": 0.875,
+        "test_command": "python -m pytest /tmp/benchmark_tests/test_python_resilience.py -v --tb=short -rs",
+        "duration": 1.699995994567871
+      }
+    }
+  ]
+}
+2026-12-02 05:14:29 | INFO     | benchmark | ========================= Cleanup =========================
+2026-12-02 05:14:29 | INFO     | src.orchestrator.docker_manager | Cleaning up Docker resources...
+2026-12-02 05:14:40 | INFO     | src.orchestrator.docker_manager | Container stopped: e8cb90f119ce
+2026-12-02 05:14:40 | INFO     | src.orchestrator.docker_manager | Container removed: e8cb90f119ce
+2026-12-02 05:14:40 | INFO     | src.orchestrator.docker_manager | Cleanup completed
+2026-12-02 05:14:40 | INFO     | __main__ | Cleanup completed (container removed)
+2026-12-02 05:14:40 | INFO     | __main__ | Evaluation report saved to: E:\MC-2027\analyze_data\out\eval_skills_runs\python-resilience__batch7\unnatural\rep0\eval\eval_report_python-resilience_use-agent-true_use-skill-one_20261202_051427.json

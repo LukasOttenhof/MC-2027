@@ -1,0 +1,67 @@
+{
+  "skill_id": "pydicom-dicom-parsing",
+  "container_name": "benchmark_claude_batch10_pydicom-dicom-parsing_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-08T15:29:17.539289",
+  "end_time": "2026-12-08T15:29:30.748602",
+  "duration_sec": 13.209313,
+  "evaluation_scores": {
+    "overall_status": "passed",
+    "overall_score": 1.0,
+    "total_evaluations": 1,
+    "passed": 1,
+    "failed": 0,
+    "level_scores": {
+      "L2": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Tests passed: 15/15 (100.0%)",
+        "details": {
+          "total": 15,
+          "passed": 15,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 1.0,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_pydicom_dicom_parsing.py -v --tb=short -rs",
+          "duration": 2.5737831592559814
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-08 15:29:17] Connecting to container: benchmark_claude_batch10_pydicom-dicom-parsing_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-08 15:29:17] Container status: exited",
+    "[2026-12-08 15:29:17] Container is not running, restarting...",
+    "[2026-12-08 15:29:17] Container restarted successfully",
+    "[2026-12-08 15:29:17] Using repo directory: /workspace/pydicom",
+    "[2026-12-08 15:29:17] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-08 15:29:17] Using local tests directory: tests\\batch10",
+    "[2026-12-08 15:29:17] Regex match for test file in 'python -m pytest /workspace/tests/test_pydicom_dicom_parsing.py -v --tb=short': /workspace/tests/test_pydicom_dicom_parsing.py",
+    "[2026-12-08 15:29:17] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\test_pydicom_dicom_parsing.py (exists: True)",
+    "[2026-12-08 15:29:17] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\test_pydicom_dicom_parsing.py -> /tmp/benchmark_tests/test_pydicom_dicom_parsing.py",
+    "[2026-12-08 15:29:17] mkdir result: exit_code=0",
+    "[2026-12-08 15:29:17] Verify copy: -rw-rw-rw- 1 root root 14909 Nov 27 15:19 /tmp/benchmark_tests/test_pydicom_dicom_parsing.py\r\n",
+    "[2026-12-08 15:29:17] Test file copied successfully: test_pydicom_dicom_parsing.py",
+    "[2026-12-08 15:29:17] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch10\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-08 15:29:17] Updated test command: python -m pytest /tmp/benchmark_tests/test_pydicom_dicom_parsing.py -v --tb=short",
+    "[2026-12-08 15:29:17] Checking/installing pytest...",
+    "[2026-12-08 15:29:17] pytest already installed: pytest 9.0.2",
+    "[2026-12-08 15:29:17] Starting evaluation...",
+    "[2026-12-08 15:29:17] Evaluating with working_dir: /workspace/pydicom",
+    "[2026-12-08 15:29:20] Evaluation completed: {\n  \"overall_status\": \"passed\",\n  \"overall_score\": 1.0,\n  \"total_evaluations\": 1,\n  \"passed\": 1,\n  \"failed\": 0,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Tests passed: 15/15 (100.0%)\",\n      \"details\": {\n        \"total\": 15,\n        \"passed\": 15,\n        \"failed\": 0,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 1.0,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_pydicom_dicom_parsing.py -v --tb=short -rs\",\n        \"duration\": 2.5737831592559814\n      }\n    }\n  ]\n}",
+    "[2026-12-08 15:29:30] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

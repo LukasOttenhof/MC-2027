@@ -1,0 +1,156 @@
+[12/08/26 14:34:11] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\llm-e
+                             valuation__batch4\unnatural\rep0\eval\eval_llm-eva
+                             luation_use-skill-one_use-agent-true_20261208_1434
+                             11.log                                            
+                    INFO     Starting evaluation for skill: llm-evaluation     
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\llm-e
+                             valuation__batch4\unnatural\rep0\config.yaml      
+                    INFO     Active batch: batch4                              
+                    INFO     Skill configuration loaded: LLM Evaluation        
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch4_llm-evaluation_use-skill-o
+                             ne_use-agent-true_claude-haiku-5-5                
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch4_llm-evaluation_use-skill-o
+                             ne_use-agent-true_claude-haiku-5-5                
+                    INFO     Found container:                                  
+                             benchmark_claude_batch4_llm-evaluation_use-skill-o
+                             ne_use-agent-true_claude-haiku-5-5 (status:       
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch4_llm-evaluation_use-skill-o
+                             ne_use-agent-true_claude-haiku-5-5                
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+[12/08/26 14:34:12] INFO     Container restarted: 70d60f2ff68d                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/helm             
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch4         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_llm_evaluation.py -v        
+                             --tb=short':                                      
+                             /workspace/tests/test_llm_evaluation.py           
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch4\test_llm_
+                             evaluation.py (exists: True)                      
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch4\test_llm_
+                             evaluation.py ->                                  
+                             /tmp/benchmark_tests/test_llm_evaluation.py       
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 10229 Nov 27  
+                             15:19 /tmp/benchmark_tests/test_llm_evaluation.py 
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_llm_evaluation.py                            
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch4\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_llm_evaluation.py -v    
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/helm      
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_llm_evaluation.py -v    
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/helm                
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_llm_evaluation.py       
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             10229 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_llm_evaluation.py       
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/helm  
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_llm_evaluation.py -v    
+                             --tb=short -rs                                    
+                    INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpp0xe3w3m_test
+                             _output.txt                                       
+                    INFO     Evaluation result: failed (score: 0.97)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.97,                          
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.97,                      
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.9696969696969697,                
+                                   "message": "Tests failed: 32/33 (97.0%),    
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 33,                              
+                                     "passed": 32,                             
+                                     "failed": 1,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "Expected position debiasing in pairwise
+                             comparison",                                      
+                                       "False"                                 
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.97,                 
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_llm_evaluation.py -v    
+                             --tb=short -rs",                                  
+                                     "duration": 0.6028094291687012            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/08/26 14:34:23] INFO     Container stopped: 70d60f2ff68d                   
+                    INFO     Container removed: 70d60f2ff68d                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\llm-e
+                             valuation__batch4\unnatural\rep0\eval\eval_report_
+                             llm-evaluation_use-agent-true_use-skill-one_202612
+                             08_143411.json                                    
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: llm-evaluation
+Container: benchmark_claude_batch4_llm-evaluation_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 97.00%
+  ✗ L2 unit_test: 96.97%
+============================================================

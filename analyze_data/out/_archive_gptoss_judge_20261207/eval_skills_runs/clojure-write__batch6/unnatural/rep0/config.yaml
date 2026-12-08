@@ -1,0 +1,40 @@
+global:
+  workspace_dir: /workspace
+  golden_reference_dir: /tmp/golden_reference
+  reports_dir: ./outputs/reports
+  log_level: INFO
+  tasks_dir: tasks
+  tests_dir: tests
+  batches:
+  - batch6
+  active_batch: batch6
+  network_mode: bridge
+  container_backend: docker
+skills:
+- id: clojure-write
+  name: Clojure Development & REPL Workflow
+  description: See task file for detailed mission requirements.
+  type: feature
+  repo:
+    url: https://github.com/metabase/metabase
+    commit: d8bb291939a60c44d8ba6eb7bb132a5e0f271cf1
+    sparse_checkout: []
+  environment:
+    base_image: zhangyiiiiii/swe-skills-bench-clojure-cli2168:latest
+    dockerfile: ''
+    build_context: ''
+    build_args: {}
+    limits:
+      max_iterations: 1
+      total_timeout_sec: 2400
+    env_vars: {}
+    setup_commands: []
+    pre_process: null
+    evaluation:
+    - level: L2
+      method: unit_test
+      enabled: true
+      params:
+        test_command: python -m pytest /workspace/tests/test_clojure_write.py -v --tb=short
+        min_pass_rate: 1.0
+        timeout: 600

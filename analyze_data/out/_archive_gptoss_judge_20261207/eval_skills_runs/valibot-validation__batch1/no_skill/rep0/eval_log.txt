@@ -1,0 +1,165 @@
+[12/02/26 12:16:40] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\valib
+                             ot-validation__batch1\no_skill\rep0\eval\eval_vali
+                             bot-validation_use-skill-false_use-agent-true_2026
+                             1202_121640.log                                   
+                    INFO     Starting evaluation for skill: valibot-validation 
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\valib
+                             ot-validation__batch1\no_skill\rep0\config.yaml   
+                    INFO     Active batch: batch1                              
+                    INFO     Skill configuration loaded: Valibot Validation    
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch1_valibot-validation_use-ski
+                             ll-false_use-agent-true_claude-haiku-5-5          
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch1_valibot-validation_use-ski
+                             ll-false_use-agent-true_claude-haiku-5-5          
+                    INFO     Found container:                                  
+                             benchmark_claude_batch1_valibot-validation_use-ski
+                             ll-false_use-agent-true_claude-haiku-5-5 (status: 
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch1_valibot-validation_use-ski
+                             ll-false_use-agent-true_claude-haiku-5-5          
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 2859ea8fe742                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/valibot          
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch1         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_valibot_validation.py -v    
+                             --tb=short':                                      
+                             /workspace/tests/test_valibot_validation.py       
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch1\test_vali
+                             bot_validation.py (exists: True)                  
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch1\test_vali
+                             bot_validation.py ->                              
+                             /tmp/benchmark_tests/test_valibot_validation.py   
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 17878 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_valibot_validation.py   
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_valibot_validation.py                        
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch1\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_valibot_validation.py -v
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.2.0            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/valibot   
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_valibot_validation.py -v
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/valibot             
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_valibot_validation.py   
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             17878 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_valibot_validation.py   
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/valibot python -m pytest  
+                             /tmp/benchmark_tests/test_valibot_validation.py -v
+                             --tb=short -rs                                    
+[12/02/26 12:17:08] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmp12y6yuao_test
+                             _output.txt                                       
+                    INFO     Evaluation result: failed (score: 0.93)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.933,                         
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.933,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.9333333333333333,                
+                                   "message": "Tests failed: 14/15 (93.3%),    
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 15,                              
+                                     "passed": 14,                             
+                                     "failed": 1,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       " vitest run failed (rc=1).",           
+                                       "expected false to be true // Object.is 
+                             equality",                                        
+                                       "1 == 0",                               
+                                       "\\x1b[22m: expected false to be true //
+                             Object.is equality\\x1b[39m\\n\\n\\x1b[32m-       
+                             Expected\\x1b[39m\\n\\x1b[31m+                    
+                             Received\\x1b[39m\\n\\n\\x1b[32m-                 
+                             true\\x1b[39m\\n\\x1b[31m+                        
+                             false\\x1b[39m\\n\\n\\x1b[36m                     
+                             \\x1b[2m\u276f\\x1b["                             
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.933,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_valibot_validation.py -v
+                             --tb=short -rs",                                  
+                                     "duration": 27.60309863090515             
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/02/26 12:17:18] INFO     Container stopped: 2859ea8fe742                   
+[12/02/26 12:17:19] INFO     Container removed: 2859ea8fe742                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\valib
+                             ot-validation__batch1\no_skill\rep0\eval\eval_repo
+                             rt_valibot-validation_use-agent-true_use-skill-fal
+                             se_20261202_121640.json                           
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: valibot-validation
+Container: benchmark_claude_batch1_valibot-validation_use-skill-false_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 93.30%
+  ✗ L2 unit_test: 93.33%
+============================================================

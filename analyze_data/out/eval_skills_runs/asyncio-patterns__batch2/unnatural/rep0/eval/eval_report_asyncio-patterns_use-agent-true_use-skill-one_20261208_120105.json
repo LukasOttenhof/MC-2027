@@ -1,0 +1,70 @@
+{
+  "skill_id": "asyncio-patterns",
+  "container_name": "benchmark_claude_batch2_asyncio-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-08T12:01:05.634255",
+  "end_time": "2026-12-08T12:01:19.416496",
+  "duration_sec": 13.782241,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.929,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.929,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.9285714285714286,
+        "message": "Tests failed: 13/14 (92.9%), required 100.0%",
+        "details": {
+          "total": 14,
+          "passed": 13,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "driver exited 1",
+            "1 == 0"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.929,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_asyncio_patterns.py -v --tb=short -rs",
+          "duration": 3.0799849033355713
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-08 12:01:05] Connecting to container: benchmark_claude_batch2_asyncio-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-08 12:01:05] Container status: exited",
+    "[2026-12-08 12:01:05] Container is not running, restarting...",
+    "[2026-12-08 12:01:05] Container restarted successfully",
+    "[2026-12-08 12:01:05] Using repo directory: /workspace/aiohttp",
+    "[2026-12-08 12:01:05] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-08 12:01:05] Using local tests directory: tests\\batch2",
+    "[2026-12-08 12:01:05] Regex match for test file in 'python -m pytest /workspace/tests/test_asyncio_patterns.py -v --tb=short': /workspace/tests/test_asyncio_patterns.py",
+    "[2026-12-08 12:01:05] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_asyncio_patterns.py (exists: True)",
+    "[2026-12-08 12:01:05] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_asyncio_patterns.py -> /tmp/benchmark_tests/test_asyncio_patterns.py",
+    "[2026-12-08 12:01:05] mkdir result: exit_code=0",
+    "[2026-12-08 12:01:05] Verify copy: -rw-rw-rw- 1 root root 19103 Nov 27 15:19 /tmp/benchmark_tests/test_asyncio_patterns.py\r\n",
+    "[2026-12-08 12:01:05] Test file copied successfully: test_asyncio_patterns.py",
+    "[2026-12-08 12:01:05] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-08 12:01:05] Updated test command: python -m pytest /tmp/benchmark_tests/test_asyncio_patterns.py -v --tb=short",
+    "[2026-12-08 12:01:05] Checking/installing pytest...",
+    "[2026-12-08 12:01:05] pytest already installed: pytest 9.0.2",
+    "[2026-12-08 12:01:05] Starting evaluation...",
+    "[2026-12-08 12:01:05] Evaluating with working_dir: /workspace/aiohttp",
+    "[2026-12-08 12:01:09] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.929,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.929,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.9285714285714286,\n      \"message\": \"Tests failed: 13/14 (92.9%), required 100.0%\",\n      \"details\": {\n        \"total\": 14,\n        \"passed\": 13,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"driver exited 1\",\n          \"1 == 0\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.929,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_asyncio_patterns.py -v --tb=short -rs\",\n        \"duration\": 3.0799849033355713\n      }\n    }\n  ]\n}",
+    "[2026-12-08 12:01:19] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

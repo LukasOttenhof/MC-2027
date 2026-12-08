@@ -1,0 +1,88 @@
+2026-12-02 00:01:31 | INFO     | src.orchestrator.logger | Logger initialized with level: INFO
+2026-12-02 00:01:31 | INFO     | src.orchestrator.logger | Log file: E:\MC-2027\analyze_data\out\eval_skills_runs\go-concurrency-patterns__batch8\no_skill\rep0\eval\eval_go-concurrency-patterns_use-skill-false_use-agent-true_20261202_000131.log
+2026-12-02 00:01:31 | INFO     | __main__ | Starting evaluation for skill: go-concurrency-patterns
+2026-12-02 00:01:31 | INFO     | __main__ | Loaded configuration from: E:\MC-2027\analyze_data\out\eval_skills_runs\go-concurrency-patterns__batch8\no_skill\rep0\config.yaml
+2026-12-02 00:01:31 | INFO     | __main__ | Active batch: batch8
+2026-12-02 00:01:31 | INFO     | __main__ | Skill configuration loaded: Go Concurrency Patterns
+2026-12-02 00:01:31 | INFO     | __main__ | Looking for container: benchmark_claude_batch8_go-concurrency-patterns_use-skill-false_use-agent-true_claude-haiku-5-5
+2026-12-02 00:01:31 | INFO     | src.orchestrator.docker_manager | Docker client initialized successfully
+2026-12-02 00:01:31 | INFO     | benchmark | =================== Container Connection ===================
+2026-12-02 00:01:31 | INFO     | __main__ | Connecting to container: benchmark_claude_batch8_go-concurrency-patterns_use-skill-false_use-agent-true_claude-haiku-5-5
+2026-12-02 00:01:31 | INFO     | src.orchestrator.docker_manager | Found container: benchmark_claude_batch8_go-concurrency-patterns_use-skill-false_use-agent-true_claude-haiku-5-5 (status: exited)
+2026-12-02 00:01:31 | INFO     | src.orchestrator.docker_manager | Attached to container: benchmark_claude_batch8_go-concurrency-patterns_use-skill-false_use-agent-true_claude-haiku-5-5
+2026-12-02 00:01:31 | INFO     | __main__ | Container status: exited
+2026-12-02 00:01:31 | INFO     | __main__ | Container is not running, restarting...
+2026-12-02 00:01:32 | INFO     | src.orchestrator.docker_manager | Container restarted: 420874bbb5bf
+2026-12-02 00:01:32 | INFO     | __main__ | Container restarted successfully
+2026-12-02 00:01:32 | INFO     | __main__ | Using repo directory: /workspace/consul
+2026-12-02 00:01:32 | INFO     | __main__ | _copy_local_test_files: Found 1 evaluation configs
+2026-12-02 00:01:32 | INFO     | __main__ | Using local tests directory: tests\batch8
+2026-12-02 00:01:32 | INFO     | __main__ | Regex match for test file in 'python -m pytest /workspace/tests/test_go_concurrency_patterns.py -v --tb=short': /workspace/tests/test_go_concurrency_patterns.py
+2026-12-02 00:01:32 | INFO     | __main__ | Checking local test file: E:\MC-2027\swe-skills-bench\tests\batch8\test_go_concurrency_patterns.py (exists: True)
+2026-12-02 00:01:32 | INFO     | __main__ | Copying test file to container: E:\MC-2027\swe-skills-bench\tests\batch8\test_go_concurrency_patterns.py -> /tmp/benchmark_tests/test_go_concurrency_patterns.py
+2026-12-02 00:01:32 | INFO     | __main__ | mkdir result: exit_code=0
+2026-12-02 00:01:32 | INFO     | __main__ | Verify copy: -rw-rw-rw- 1 root root 22308 Nov 27 15:19 /tmp/benchmark_tests/test_go_concurrency_patterns.py
+
+2026-12-02 00:01:32 | INFO     | __main__ | Test file copied successfully: test_go_concurrency_patterns.py
+2026-12-02 00:01:32 | INFO     | __main__ | Dependency utils copied: E:\MC-2027\swe-skills-bench\tests\batch8\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py
+2026-12-02 00:01:32 | INFO     | __main__ | Updated test command: python -m pytest /tmp/benchmark_tests/test_go_concurrency_patterns.py -v --tb=short
+2026-12-02 00:01:32 | INFO     | __main__ | Checking/installing pytest...
+2026-12-02 00:01:32 | INFO     | __main__ | pytest already installed: pytest 9.0.2
+2026-12-02 00:01:32 | INFO     | benchmark | ======================== Evaluation ========================
+2026-12-02 00:01:32 | INFO     | __main__ | Starting evaluation...
+2026-12-02 00:01:32 | INFO     | __main__ | Evaluating with working_dir: /workspace/consul
+2026-12-02 00:01:32 | INFO     | src.evaluator.base_evaluator | Starting evaluation
+2026-12-02 00:01:32 | INFO     | src.evaluator.base_evaluator | Loaded evaluation configs from: environment (count=1)
+2026-12-02 00:01:32 | INFO     | src.evaluator.base_evaluator | Running evaluation: L2 - unit_test
+2026-12-02 00:01:32 | INFO     | src.evaluator.unit_test_runner | Running unit tests
+2026-12-02 00:01:32 | INFO     | src.evaluator.unit_test_runner | Test command: python -m pytest /tmp/benchmark_tests/test_go_concurrency_patterns.py -v --tb=short
+2026-12-02 00:01:32 | INFO     | src.evaluator.unit_test_runner | Working directory: /workspace/consul
+2026-12-02 00:01:32 | INFO     | src.evaluator.unit_test_runner | Test file check: /tmp/benchmark_tests/test_go_concurrency_patterns.py
+2026-12-02 00:01:32 | INFO     | src.evaluator.unit_test_runner | Check result (exit=0): -rw-rw-rw- 1 root root 22308 Nov 27 15:19 /tmp/benchmark_tests/test_go_concurrency_patterns.py
+
+2026-12-02 00:01:32 | INFO     | src.evaluator.unit_test_runner | Executing test command: cd /tmp/benchmark_tests && unset PYTHONPATH && SWE_REPO_DIR=/workspace/consul python -m pytest /tmp/benchmark_tests/test_go_concurrency_patterns.py -v --tb=short -rs
+2026-12-02 00:01:44 | INFO     | src.evaluator.unit_test_runner | Raw test output saved to: C:\Users\otten\AppData\Local\Temp\tmp04t3mw5g_test_output.txt
+2026-12-02 00:01:44 | INFO     | src.evaluator.base_evaluator | Evaluation result: passed (score: 1.00)
+2026-12-02 00:01:44 | INFO     | src.evaluator.base_evaluator | Evaluation completed: passed
+2026-12-02 00:01:44 | INFO     | __main__ | Evaluation completed: {
+  "overall_status": "passed",
+  "overall_score": 1.0,
+  "total_evaluations": 1,
+  "passed": 1,
+  "failed": 0,
+  "level_scores": {
+    "L2": {
+      "average_score": 1.0,
+      "pass_rate": 1.0
+    }
+  },
+  "details": [
+    {
+      "level": "L2",
+      "method": "unit_test",
+      "status": "passed",
+      "score": 1.0,
+      "message": "Tests passed: 12/12 (100.0%)",
+      "details": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "failed_tests": [],
+        "skip_error_reasons": [],
+        "min_pass_rate": 1.0,
+        "actual_pass_rate": 1.0,
+        "test_command": "python -m pytest /tmp/benchmark_tests/test_go_concurrency_patterns.py -v --tb=short -rs",
+        "duration": 12.662959098815918
+      }
+    }
+  ]
+}
+2026-12-02 00:01:44 | INFO     | benchmark | ========================= Cleanup =========================
+2026-12-02 00:01:44 | INFO     | src.orchestrator.docker_manager | Cleaning up Docker resources...
+2026-12-02 00:01:55 | INFO     | src.orchestrator.docker_manager | Container stopped: 420874bbb5bf
+2026-12-02 00:01:57 | INFO     | src.orchestrator.docker_manager | Container removed: 420874bbb5bf
+2026-12-02 00:01:57 | INFO     | src.orchestrator.docker_manager | Cleanup completed
+2026-12-02 00:01:57 | INFO     | __main__ | Cleanup completed (container removed)
+2026-12-02 00:01:57 | INFO     | __main__ | Evaluation report saved to: E:\MC-2027\analyze_data\out\eval_skills_runs\go-concurrency-patterns__batch8\no_skill\rep0\eval\eval_report_go-concurrency-patterns_use-agent-true_use-skill-false_20261202_000131.json

@@ -1,0 +1,47 @@
+global:
+  workspace_dir: /workspace
+  golden_reference_dir: /tmp/golden_reference
+  reports_dir: ./outputs/reports
+  log_level: INFO
+  tasks_dir: tasks
+  tests_dir: tests
+  batches:
+  - batch3
+  active_batch: batch3
+  network_mode: bridge
+  container_backend: docker
+skills:
+- id: mcp-builder
+  name: MCP Server Builder
+  description: See task file for detailed mission requirements.
+  type: feature
+  repo:
+    url: https://github.com/modelcontextprotocol/servers
+    commit: f4244583a6af9425633e433a3eec000d23f4e011
+    sparse_checkout: []
+  environment:
+    base_image: zhangyiiiiii/swe-skills-bench-python-cli2168:latest
+    dockerfile: ''
+    build_context: ''
+    build_args: {}
+    limits:
+      max_iterations: 1
+      total_timeout_sec: 1800
+    env_vars: {}
+    setup_commands: []
+    pre_process: null
+    evaluation:
+    - level: L1
+      method: build_check
+      enabled: true
+      params:
+        build_command: cd src/markdown-sqlite && npm run build
+        expected_exit_code: 0
+        timeout: 300
+    - level: L2
+      method: unit_test
+      enabled: true
+      params:
+        test_command: python -m pytest /workspace/tests/test_mcp_builder.py -v --tb=short
+        min_pass_rate: 1.0
+        timeout: 300

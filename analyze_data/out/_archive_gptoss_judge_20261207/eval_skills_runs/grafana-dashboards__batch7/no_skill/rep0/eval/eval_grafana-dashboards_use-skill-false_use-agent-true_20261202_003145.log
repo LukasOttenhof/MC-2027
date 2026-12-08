@@ -1,0 +1,111 @@
+2026-12-02 00:31:45 | INFO     | src.orchestrator.logger | Logger initialized with level: INFO
+2026-12-02 00:31:45 | INFO     | src.orchestrator.logger | Log file: E:\MC-2027\analyze_data\out\eval_skills_runs\grafana-dashboards__batch7\no_skill\rep0\eval\eval_grafana-dashboards_use-skill-false_use-agent-true_20261202_003145.log
+2026-12-02 00:31:45 | INFO     | __main__ | Starting evaluation for skill: grafana-dashboards
+2026-12-02 00:31:45 | INFO     | __main__ | Loaded configuration from: E:\MC-2027\analyze_data\out\eval_skills_runs\grafana-dashboards__batch7\no_skill\rep0\config.yaml
+2026-12-02 00:31:45 | INFO     | __main__ | Active batch: batch7
+2026-12-02 00:31:45 | INFO     | __main__ | Skill configuration loaded: Grafana Dashboards
+2026-12-02 00:31:45 | INFO     | __main__ | Looking for container: benchmark_claude_batch7_grafana-dashboards_use-skill-false_use-agent-true_claude-haiku-5-5
+2026-12-02 00:31:45 | INFO     | src.orchestrator.docker_manager | Docker client initialized successfully
+2026-12-02 00:31:45 | INFO     | benchmark | =================== Container Connection ===================
+2026-12-02 00:31:45 | INFO     | __main__ | Connecting to container: benchmark_claude_batch7_grafana-dashboards_use-skill-false_use-agent-true_claude-haiku-5-5
+2026-12-02 00:31:45 | INFO     | src.orchestrator.docker_manager | Found container: benchmark_claude_batch7_grafana-dashboards_use-skill-false_use-agent-true_claude-haiku-5-5 (status: exited)
+2026-12-02 00:31:45 | INFO     | src.orchestrator.docker_manager | Attached to container: benchmark_claude_batch7_grafana-dashboards_use-skill-false_use-agent-true_claude-haiku-5-5
+2026-12-02 00:31:45 | INFO     | __main__ | Container status: exited
+2026-12-02 00:31:45 | INFO     | __main__ | Container is not running, restarting...
+2026-12-02 00:31:45 | INFO     | src.orchestrator.docker_manager | Container restarted: f256dbc85609
+2026-12-02 00:31:45 | INFO     | __main__ | Container restarted successfully
+2026-12-02 00:31:45 | INFO     | __main__ | Using repo directory: /workspace/grafana
+2026-12-02 00:31:45 | INFO     | __main__ | _copy_local_test_files: Found 2 evaluation configs
+2026-12-02 00:31:45 | INFO     | __main__ | Using local tests directory: tests\batch7
+2026-12-02 00:31:45 | INFO     | __main__ | Regex match for test file in 'python -m pytest /workspace/tests/test_grafana_dashboards.py -v --tb=short': /workspace/tests/test_grafana_dashboards.py
+2026-12-02 00:31:45 | INFO     | __main__ | Checking local test file: E:\MC-2027\swe-skills-bench\tests\batch7\test_grafana_dashboards.py (exists: True)
+2026-12-02 00:31:45 | INFO     | __main__ | Copying test file to container: E:\MC-2027\swe-skills-bench\tests\batch7\test_grafana_dashboards.py -> /tmp/benchmark_tests/test_grafana_dashboards.py
+2026-12-02 00:31:45 | INFO     | __main__ | mkdir result: exit_code=0
+2026-12-02 00:31:45 | INFO     | __main__ | Verify copy: -rw-rw-rw- 1 root root 6324 Nov 27 15:19 /tmp/benchmark_tests/test_grafana_dashboards.py
+
+2026-12-02 00:31:45 | INFO     | __main__ | Test file copied successfully: test_grafana_dashboards.py
+2026-12-02 00:31:45 | INFO     | __main__ | Dependency utils copied: E:\MC-2027\swe-skills-bench\tests\batch7\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py
+2026-12-02 00:31:45 | INFO     | __main__ | Updated test command: python -m pytest /tmp/benchmark_tests/test_grafana_dashboards.py -v --tb=short
+2026-12-02 00:31:45 | INFO     | __main__ | Checking/installing pytest...
+2026-12-02 00:31:45 | INFO     | __main__ | pytest already installed: pytest 9.0.2
+2026-12-02 00:31:45 | INFO     | benchmark | ======================== Evaluation ========================
+2026-12-02 00:31:45 | INFO     | __main__ | Starting evaluation...
+2026-12-02 00:31:45 | INFO     | __main__ | Evaluating with working_dir: /workspace/grafana
+2026-12-02 00:31:45 | INFO     | src.evaluator.base_evaluator | Starting evaluation
+2026-12-02 00:31:45 | INFO     | src.evaluator.base_evaluator | Loaded evaluation configs from: environment (count=2)
+2026-12-02 00:31:45 | INFO     | src.evaluator.base_evaluator | Running evaluation: L1 - build_check
+2026-12-02 00:31:45 | INFO     | src.evaluator.build_checker | Running build check
+2026-12-02 00:32:02 | INFO     | src.evaluator.base_evaluator | Evaluation result: failed (score: 0.00)
+2026-12-02 00:32:02 | INFO     | src.evaluator.base_evaluator | Running evaluation: L2 - unit_test
+2026-12-02 00:32:02 | INFO     | src.evaluator.unit_test_runner | Running unit tests
+2026-12-02 00:32:02 | INFO     | src.evaluator.unit_test_runner | Test command: python -m pytest /tmp/benchmark_tests/test_grafana_dashboards.py -v --tb=short
+2026-12-02 00:32:02 | INFO     | src.evaluator.unit_test_runner | Working directory: /workspace/grafana
+2026-12-02 00:32:02 | INFO     | src.evaluator.unit_test_runner | Test file check: /tmp/benchmark_tests/test_grafana_dashboards.py
+2026-12-02 00:32:02 | INFO     | src.evaluator.unit_test_runner | Check result (exit=0): -rw-rw-rw- 1 root root 6324 Nov 27 15:19 /tmp/benchmark_tests/test_grafana_dashboards.py
+
+2026-12-02 00:32:02 | INFO     | src.evaluator.unit_test_runner | Executing test command: cd /tmp/benchmark_tests && unset PYTHONPATH && SWE_REPO_DIR=/workspace/grafana python -m pytest /tmp/benchmark_tests/test_grafana_dashboards.py -v --tb=short -rs
+2026-12-02 00:32:28 | INFO     | src.evaluator.unit_test_runner | Raw test output saved to: C:\Users\otten\AppData\Local\Temp\tmpd0uaia6x_test_output.txt
+2026-12-02 00:32:28 | INFO     | src.evaluator.base_evaluator | Evaluation result: failed (score: 0.87)
+2026-12-02 00:32:28 | INFO     | src.evaluator.base_evaluator | Evaluation completed: failed
+2026-12-02 00:32:28 | INFO     | __main__ | Evaluation completed: {
+  "overall_status": "failed",
+  "overall_score": 0.435,
+  "total_evaluations": 2,
+  "passed": 0,
+  "failed": 2,
+  "level_scores": {
+    "L1": {
+      "average_score": 0.0,
+      "pass_rate": 0.0
+    },
+    "L2": {
+      "average_score": 0.87,
+      "pass_rate": 0.0
+    }
+  },
+  "details": [
+    {
+      "level": "L1",
+      "method": "build_check",
+      "status": "failed",
+      "score": 0.0,
+      "message": "Build failed with exit code 1",
+      "details": {
+        "command": "go build ./...",
+        "exit_code": 1,
+        "expected_exit_code": 0,
+        "error_summary": "go: downloading github.com/urfave/cli/v3 v3.6.2\r\ngo: downloading github.com/yudai/gojsondiff v1.0.0\r\ngo: downloading github.com/madflojo/testcerts v1.4.0\r\ngo: downloading pgregory.net/rapid v1.2.0\r\ngo: downloading github.com/DATA-DOG/go-sqlmock v1.5.2\r",
+        "full_output": "go: downloading github.com/urfave/cli/v3 v3.6.2\r\ngo: downloading github.com/yudai/gojsondiff v1.0.0\r\ngo: downloading github.com/madflojo/testcerts v1.4.0\r\ngo: downloading pgregory.net/rapid v1.2.0\r\ngo: downloading github.com/DATA-DOG/go-sqlmock v1.5.2\r\ngo: downloading github.com/grafana/grafana-openapi-client-go v0.0.0-20231213163343-bd475d63fb79\r\ngo: downloading github.com/grafana/e2e v0.1.1\r\ngo: downloading github.com/grafana/grafana-api-golang-client v0.27.0\r\ngo: downloading github.com/grafana/nanogit/gittest v0.10.2\r\ngo: downloading github.com/migueleliasweb/go-github-mock v1.5.0\r\ngo: downloading github.com/google/go-github/v73 v73.0.0\r\ngo: downloading github.com/yudai/golcs v0.0.0-20170316035057-ecda9a501e82\r\ngo: downloading github.com/sergi/go-diff v1.3.2-0.20230802210424-5b0b94c5c0d3\r\ngo: downloading github.com/testcontainers/testcontainers-go v0.40.0\r\ngo: downloading github.com/cpuguy83/dockercfg v0.3.2\r\ngo: downloading github.com/containerd/platforms v0.2.1\r\ngo: downloading github.com/moby/patternmatcher v0.6.0\r\ngo: downloading github.com/magiconair/properties v1.8.10\r\ngo: downloading github.com/shirou/gopsutil/v4 v4.25.6\r\ngo: downloading github.com/moby/term v0.5.0\r\ngo: downloading github.com/moby/go-archive v0.1.0\r\ngo: downloading github.com/morikuni/aec v1.0.0\r\ngo: downloading github.com/containerd/log v0.1.0\r\ngo: downloading github.com/moby/sys/userns v0.1.0\r\ngo: downloading github.com/moby/sys/user v0.4.0\r\ngo: downloading github.com/moby/sys/sequential v0.6.0\r\ngo: downloading github.com/tklauser/go-sysconf v0.3.14\r\ngo: downloading github.com/tklauser/numcpus v0.8.0\r\n# github.com/grafana/grafana/scripts/build/release_publisher\r\nruntime.main_main\u00b7f: function main is undeclared in the main package\r\n"
+      }
+    },
+    {
+      "level": "L2",
+      "method": "unit_test",
+      "status": "failed",
+      "score": 0.8695652173913043,
+      "message": "Tests failed: 20/23 (87.0%), required 100.0%",
+      "details": {
+        "total": 23,
+        "passed": 20,
+        "failed": 3,
+        "skipped": 0,
+        "errors": 0,
+        "failed_tests": [],
+        "skip_error_reasons": [
+          "[Errno 2] No such file or directory: '/workspace/grafana/pkg/api/routing/dashboard_routes.go'"
+        ],
+        "min_pass_rate": 1.0,
+        "actual_pass_rate": 0.87,
+        "test_command": "python -m pytest /tmp/benchmark_tests/test_grafana_dashboards.py -v --tb=short -rs",
+        "duration": 25.60079336166382
+      }
+    }
+  ]
+}
+2026-12-02 00:32:28 | INFO     | benchmark | ========================= Cleanup =========================
+2026-12-02 00:32:28 | INFO     | src.orchestrator.docker_manager | Cleaning up Docker resources...
+2026-12-02 00:32:38 | INFO     | src.orchestrator.docker_manager | Container stopped: f256dbc85609
+2026-12-02 00:32:43 | INFO     | src.orchestrator.docker_manager | Container removed: f256dbc85609
+2026-12-02 00:32:43 | INFO     | src.orchestrator.docker_manager | Cleanup completed
+2026-12-02 00:32:43 | INFO     | __main__ | Cleanup completed (container removed)
+2026-12-02 00:32:43 | INFO     | __main__ | Evaluation report saved to: E:\MC-2027\analyze_data\out\eval_skills_runs\grafana-dashboards__batch7\no_skill\rep0\eval\eval_report_grafana-dashboards_use-agent-true_use-skill-false_20261202_003145.json

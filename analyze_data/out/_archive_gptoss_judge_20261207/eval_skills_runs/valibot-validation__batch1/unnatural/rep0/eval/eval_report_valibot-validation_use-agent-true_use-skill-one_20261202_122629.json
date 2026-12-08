@@ -1,0 +1,72 @@
+{
+  "skill_id": "valibot-validation",
+  "container_name": "benchmark_claude_batch1_valibot-validation_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-02T12:26:29.506745",
+  "end_time": "2026-12-02T12:27:19.196449",
+  "duration_sec": 49.689704,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.933,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.933,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.9333333333333333,
+        "message": "Tests failed: 14/15 (93.3%), required 100.0%",
+        "details": {
+          "total": 15,
+          "passed": 14,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "[role_tags] vitest run failed (rc=1).",
+            "expected false to be true // Object.is equality",
+            "1 == 0",
+            "\\x1b[22m: expected false to be true // Object.is equality\\x1b[39m\\n\\n\\x1b[32m- Expected\\x1b[39m\\n\\x1b[31m+ Received\\x1b[39m\\n\\n\\x1b[32m- true\\x1b[39m\\n\\x1b[31m+ false\\x1b[39m\\n\\n\\x1b[36m \\x1b[2m❯\\x1b["
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.933,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_valibot_validation.py -v --tb=short -rs",
+          "duration": 38.23570275306702
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-02 12:26:29] Connecting to container: benchmark_claude_batch1_valibot-validation_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-02 12:26:29] Container status: exited",
+    "[2026-12-02 12:26:29] Container is not running, restarting...",
+    "[2026-12-02 12:26:29] Container restarted successfully",
+    "[2026-12-02 12:26:29] Using repo directory: /workspace/valibot",
+    "[2026-12-02 12:26:29] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-02 12:26:29] Using local tests directory: tests\\batch1",
+    "[2026-12-02 12:26:29] Regex match for test file in 'python -m pytest /workspace/tests/test_valibot_validation.py -v --tb=short': /workspace/tests/test_valibot_validation.py",
+    "[2026-12-02 12:26:29] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\test_valibot_validation.py (exists: True)",
+    "[2026-12-02 12:26:29] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\test_valibot_validation.py -> /tmp/benchmark_tests/test_valibot_validation.py",
+    "[2026-12-02 12:26:29] mkdir result: exit_code=0",
+    "[2026-12-02 12:26:29] Verify copy: -rw-rw-rw- 1 root root 17878 Nov 27 15:19 /tmp/benchmark_tests/test_valibot_validation.py\r\n",
+    "[2026-12-02 12:26:29] Test file copied successfully: test_valibot_validation.py",
+    "[2026-12-02 12:26:29] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-02 12:26:29] Updated test command: python -m pytest /tmp/benchmark_tests/test_valibot_validation.py -v --tb=short",
+    "[2026-12-02 12:26:29] Checking/installing pytest...",
+    "[2026-12-02 12:26:29] pytest already installed: pytest 9.2.0",
+    "[2026-12-02 12:26:29] Starting evaluation...",
+    "[2026-12-02 12:26:29] Evaluating with working_dir: /workspace/valibot",
+    "[2026-12-02 12:27:08] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.933,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.933,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.9333333333333333,\n      \"message\": \"Tests failed: 14/15 (93.3%), required 100.0%\",\n      \"details\": {\n        \"total\": 15,\n        \"passed\": 14,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"[role_tags] vitest run failed (rc=1).\",\n          \"expected false to be true // Object.is equality\",\n          \"1 == 0\",\n          \"\\\\x1b[22m: expected false to be true // Object.is equality\\\\x1b[39m\\\\n\\\\n\\\\x1b[32m- Expected\\\\x1b[39m\\\\n\\\\x1b[31m+ Received\\\\x1b[39m\\\\n\\\\n\\\\x1b[32m- true\\\\x1b[39m\\\\n\\\\x1b[31m+ false\\\\x1b[39m\\\\n\\\\n\\\\x1b[36m \\\\x1b[2m\\u276f\\\\x1b[\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.933,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_valibot_validation.py -v --tb=short -rs\",\n        \"duration\": 38.23570275306702\n      }\n    }\n  ]\n}",
+    "[2026-12-02 12:27:19] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

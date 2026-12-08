@@ -1,0 +1,80 @@
+{
+  "skill_id": "prompt-engineering-patterns",
+  "container_name": "benchmark_claude_batch7_prompt-engineering-patterns_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-08T15:17:13.866458",
+  "end_time": "2026-12-08T15:17:25.737320",
+  "duration_sec": 11.870862,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.045,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.045,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.045454545454545456,
+        "message": "Tests failed: 1/22 (4.5%), required 100.0%",
+        "details": {
+          "total": 22,
+          "passed": 1,
+          "failed": 21,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "assert False",
+            "[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/prompts/example_store.py'",
+            "[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/prompts/semantic_few_shot.py'",
+            "[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/prompts/__init__.py'",
+            "Import failed:",
+            "No module named 'langchain'",
+            "'OK' in ''",
+            "No module named \\'langchain\\'\\n').stdout",
+            "cosine_similarity test failed:",
+            "Unit tests failed:",
+            "4 == 0",
+            "No module named"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.045,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_prompt_engineering_patterns.py -v --tb=short -rs",
+          "duration": 0.5791866779327393
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-08 15:17:13] Connecting to container: benchmark_claude_batch7_prompt-engineering-patterns_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-08 15:17:13] Container status: exited",
+    "[2026-12-08 15:17:13] Container is not running, restarting...",
+    "[2026-12-08 15:17:13] Container restarted successfully",
+    "[2026-12-08 15:17:13] Using repo directory: /workspace/langchain",
+    "[2026-12-08 15:17:13] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-08 15:17:13] Using local tests directory: tests\\batch7",
+    "[2026-12-08 15:17:13] Regex match for test file in 'python -m pytest /workspace/tests/test_prompt_engineering_patterns.py -v --tb=short': /workspace/tests/test_prompt_engineering_patterns.py",
+    "[2026-12-08 15:17:13] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch7\\test_prompt_engineering_patterns.py (exists: True)",
+    "[2026-12-08 15:17:13] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch7\\test_prompt_engineering_patterns.py -> /tmp/benchmark_tests/test_prompt_engineering_patterns.py",
+    "[2026-12-08 15:17:14] mkdir result: exit_code=0",
+    "[2026-12-08 15:17:14] Verify copy: -rw-rw-rw- 1 root root 8470 Nov 27 15:19 /tmp/benchmark_tests/test_prompt_engineering_patterns.py\r\n",
+    "[2026-12-08 15:17:14] Test file copied successfully: test_prompt_engineering_patterns.py",
+    "[2026-12-08 15:17:14] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch7\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-08 15:17:14] Updated test command: python -m pytest /tmp/benchmark_tests/test_prompt_engineering_patterns.py -v --tb=short",
+    "[2026-12-08 15:17:14] Checking/installing pytest...",
+    "[2026-12-08 15:17:14] pytest already installed: pytest 9.0.2",
+    "[2026-12-08 15:17:14] Starting evaluation...",
+    "[2026-12-08 15:17:14] Evaluating with working_dir: /workspace/langchain",
+    "[2026-12-08 15:17:14] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.045,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.045,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.045454545454545456,\n      \"message\": \"Tests failed: 1/22 (4.5%), required 100.0%\",\n      \"details\": {\n        \"total\": 22,\n        \"passed\": 1,\n        \"failed\": 21,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"assert False\",\n          \"[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/prompts/example_store.py'\",\n          \"[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/prompts/semantic_few_shot.py'\",\n          \"[Errno 2] No such file or directory: '/workspace/langchain/libs/langchain/langchain/prompts/__init__.py'\",\n          \"Import failed:\",\n          \"No module named 'langchain'\",\n          \"'OK' in ''\",\n          \"No module named \\\\'langchain\\\\'\\\\n').stdout\",\n          \"cosine_similarity test failed:\",\n          \"Unit tests failed:\",\n          \"4 == 0\",\n          \"No module named\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.045,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_prompt_engineering_patterns.py -v --tb=short -rs\",\n        \"duration\": 0.5791866779327393\n      }\n    }\n  ]\n}",
+    "[2026-12-08 15:17:25] Cleanup completed (container removed)"
+  ],
+  "error": null
+}
