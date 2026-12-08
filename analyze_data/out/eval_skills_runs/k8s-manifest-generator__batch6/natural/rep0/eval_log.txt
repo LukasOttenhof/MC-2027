@@ -1,9 +1,9 @@
-[12/02/26 01:25:28] INFO     Logger initialized with level: INFO               
+[12/08/26 13:59:45] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\k8s-m
                              anifest-generator__batch6\natural\rep0\eval\eval_k
                              8s-manifest-generator_use-skill-one_use-agent-true
-                             _20261202_012528.log                              
+                             _20261208_135945.log                              
                     INFO     Starting evaluation for skill:                    
                              k8s-manifest-generator                            
                     INFO     Loaded configuration from:                        
@@ -30,7 +30,7 @@
                              -skill-one_use-agent-true_claude-haiku-5-5        
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 0e60a48a850d                 
+                    INFO     Container restarted: bc1ed1855aa4                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/kustomize        
                     INFO     _copy_local_test_files: Found 2 evaluation configs
@@ -55,7 +55,7 @@
                                                                                
                     INFO     Test file copied successfully:                    
                              test_k8s_manifest_generator.py                    
-[12/02/26 01:25:29] INFO     Dependency utils copied:                          
+                    INFO     Dependency utils copied:                          
                              E:\MC-2027\swe-skills-bench\tests\batch6\_dependen
                              cy_utils.py ->                                    
                              /tmp/benchmark_tests/_dependency_utils.py         
@@ -73,7 +73,7 @@
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/02/26 01:25:39] INFO     Evaluation result: failed (score: 0.00)           
+[12/08/26 13:59:55] INFO     Evaluation result: failed (score: 0.00)           
                     INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
@@ -93,8 +93,8 @@
                              SWE_REPO_DIR=/workspace/kustomize python -m pytest
                              /tmp/benchmark_tests/test_k8s_manifest_generator.p
                              y -v --tb=short -rs                               
-[12/02/26 01:25:40] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpdmuxpoul_test
+[12/08/26 13:59:56] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpzanh8c2b_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: failed                      
@@ -154,7 +154,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_k8s_manifest_generator.p
                              y -v --tb=short -rs",                             
-                                     "duration": 0.32653093338012695           
+                                     "duration": 0.3376438617706299            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -162,15 +162,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 01:25:50] INFO     Container stopped: 0e60a48a850d                   
-                    INFO     Container removed: 0e60a48a850d                   
+[12/08/26 14:00:06] INFO     Container stopped: bc1ed1855aa4                   
+                    INFO     Container removed: bc1ed1855aa4                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\k8s-m
                              anifest-generator__batch6\natural\rep0\eval\eval_r
                              eport_k8s-manifest-generator_use-agent-true_use-sk
-                             ill-one_20261202_012528.json                      
+                             ill-one_20261208_135945.json                      
 
 ============================================================
 EVALUATION RESULT SUMMARY

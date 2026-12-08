@@ -1,9 +1,9 @@
-[12/02/26 00:01:58] INFO     Logger initialized with level: INFO               
+[12/08/26 13:23:26] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-co
                              ncurrency-patterns__batch8\natural\rep0\interact\b
                              enchmark_go-concurrency-patterns_use-skill-one_use
-                             -agent-true_20261202_000158.log                   
+                             -agent-true_20261208_132326.log                   
                     INFO     Starting benchmark for skill:                     
                              go-concurrency-patterns                           
                     INFO     Loaded configuration from:                        
@@ -31,8 +31,8 @@
                     INFO     Creating container:                               
                              benchmark_claude_batch8_go-concurrency-patterns_us
                              e-skill-one_use-agent-true_claude-haiku-5-5       
-                    INFO     Container created: 70a96b74c8af                   
-                    INFO     Container started: 70a96b74c8af                   
+                    INFO     Container created: 51aa6edc17ae                   
+                    INFO     Container started: 51aa6edc17ae                   
                     INFO     Container started successfully                    
                     INFO     Copying Claude config files to container...       
                     INFO     No .credentials.json found; skipping (API key auth
@@ -45,12 +45,12 @@
                     INFO     Chown 'chown dev:dev /workspace/.claudeignore ||  
                              true' exit_code=0                                 
                     INFO     Reserved skill name: installing                   
-                             skills/go-concurrency-patterns as test in the     
+                             skills/go-concurrency-patterns as go in the       
                              container                                         
                     INFO     Copying local skills (mode=one) from              
                              E:\MC-2027\analyze_data\out\eval_skills_runs\skill
-                             s\go-concurrency-patterns__batch8\natural\test to 
-                             /home/dev/.claude/skills/test                     
+                             s\go-concurrency-patterns__batch8\natural\go to   
+                             /home/dev/.claude/skills/go                       
                     INFO     Skills copy completed: 1 files copied, 0 failed   
                     INFO     Chown skills exit_code=0                          
                     INFO     Cloning repository:                               
@@ -61,12 +61,12 @@
                     INFO     Git is available: git version 2.43.0              
                     INFO     Repository will be cloned to: /workspace/consul   
                     INFO     git fetch attempt 1/3 (timeout=1200s)             
-[12/02/26 00:02:04] INFO     Removed repo .claude directories under            
+[12/08/26 13:23:33] INFO     Removed repo .claude directories under            
                              /workspace/consul: exit_code=0 stdout=None        
                     INFO     Repository cloned successfully                    
                     INFO     Running 1 environment setup_command(s) in         
                              /workspace/consul                                 
-[12/02/26 00:02:39] INFO     setup_command exit=0: go mod download             
+[12/08/26 13:24:07] INFO     setup_command exit=0: go mod download             
                     INFO     ======================= Pre-Process               
                              =======================                           
                     INFO     Stage transition: environment_setup -> pre_process
@@ -88,7 +88,7 @@
                              E:\MC-2027\swe-skills-bench\outputs\claude_process
                              \claude\claude-haiku-5-5\batch8\claude_thinking   
                     INFO     Starting claude interaction (ClaudeCodeProxy)...  
-                    INFO     skill_mode=one: prepended /test to task prompt    
+                    INFO     skill_mode=one: prepended /go to task prompt      
                     INFO     Task file written to: /workspace/task.md          
 
 ============================================================
@@ -105,32 +105,31 @@
 ⠦ [0m 35s] 📥 Processing tool result...                                                             
 ⠧ [0m 40s] 📥 Processing tool result...                                                             
 ⠇ [0m 45s] 📥 Processing tool result...                                                             
-⠏ [0m 50s] 💻 Bash: gofmt -l lib/channels/ ; go vet ./lib...                                        
-⠋ [0m 55s] 💻 Bash: gofmt -l lib/channels/ ; go vet ./lib...                                        
+⠏ [0m 50s] 💻 Bash: go build ./lib/channels/ && gofmt -l ...                                        
+⠋ [0m 55s] 💻 Bash: go build ./lib/channels/ && gofmt -l ...                                        
 ⠙ [1m 0s] 📥 Processing tool result...                                                              
-⠹ [1m 5s] 📥 Processing tool result...                                                              
-✅ Claude Code execution finished (elapsed: 67.6s, exit code: 0)
+✅ Claude Code execution finished (elapsed: 61.8s, exit code: 0)
 ============================================================
 
-[12/02/26 00:03:47] INFO     Output log saved to:                              
+[12/08/26 13:25:09] INFO     Output log saved to:                              
                              E:\MC-2027\swe-skills-bench\outputs\claude_process
                              \claude\claude-haiku-5-5\batch8\claude_output\clau
                              de_log_go-concurrency-patterns_use-agent-true_use-
-                             skill-one_20261202_000239.log                     
+                             skill-one_20261208_132407.log                     
                     INFO     Found 1 thinking JSONL file(s) to copy            
                     INFO     Thinking JSONL saved to:                          
                              E:\MC-2027\swe-skills-bench\outputs\claude_process
                              \claude\claude-haiku-5-5\batch8\claude_thinking\cl
                              aude_go-concurrency-patterns_use-agent-true_use-sk
-                             ill-one_20261202_000239.jsonl                     
-                    INFO     Claude Code completed successfully in 67.64s      
+                             ill-one_20261208_132407.jsonl                     
+                    INFO     Claude Code completed successfully in 61.85s      
                     INFO     Output length: 0 chars                            
-                    INFO     Claude Code result: success=True, duration=67.64s 
+                    INFO     Claude Code result: success=True, duration=61.85s 
                     INFO     Stage transition: interaction -> completed        
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Stage transition: completed -> cleanup            
-[12/02/26 00:03:57] INFO     Container stopped: 70a96b74c8af                   
+[12/08/26 13:25:20] INFO     Container stopped: 51aa6edc17ae                   
                     INFO     Container stopped but preserved:                  
                              benchmark_claude_batch8_go-concurrency-patterns_us
                              e-skill-one_use-agent-true_claude-haiku-5-5       
@@ -139,7 +138,7 @@
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-co
                              ncurrency-patterns__batch8\natural\rep0\interact\r
                              eport_go-concurrency-patterns_use-agent-true_use-s
-                             kill-one_20261202_000158.json                     
+                             kill-one_20261208_132326.json                     
 
 ============================================================
 BENCHMARK RESULT SUMMARY
@@ -147,6 +146,6 @@ BENCHMARK RESULT SUMMARY
 Skill: go-concurrency-patterns
 Status: cleanup
 Success: ✓
-Duration: 119.7s
+Duration: 114.3s
 Iterations: 1
 ============================================================

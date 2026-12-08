@@ -1,9 +1,9 @@
-[12/01/26 14:49:56] INFO     Logger initialized with level: INFO               
+[12/08/26 12:05:45] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\axum-
                              web-patterns__batch1\natural\rep0\eval\eval_axum-w
-                             eb-patterns_use-skill-one_use-agent-true_20261201_
-                             144956.log                                        
+                             eb-patterns_use-skill-one_use-agent-true_20261208_
+                             120545.log                                        
                     INFO     Starting evaluation for skill: axum-web-patterns  
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\axum-
@@ -28,7 +28,7 @@
                              l-one_use-agent-true_claude-haiku-5-5             
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/01/26 14:49:57] INFO     Container restarted: 26106668fcab                 
+                    INFO     Container restarted: eb7a3fad40a0                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/shuttle          
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -84,8 +84,8 @@
                              SWE_REPO_DIR=/workspace/shuttle python -m pytest  
                              /tmp/benchmark_tests/test_axum_web_patterns.py -v 
                              --tb=short -rs                                    
-[12/01/26 14:50:01] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmprt6qan5r_test
+[12/08/26 12:05:49] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpm1f2y1tu_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
@@ -121,7 +121,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_axum_web_patterns.py -v 
                              --tb=short -rs",                                  
-                                     "duration": 3.797488212585449             
+                                     "duration": 3.5015947818756104            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -129,15 +129,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/01/26 14:50:11] INFO     Container stopped: 26106668fcab                   
-                    INFO     Container removed: 26106668fcab                   
+[12/08/26 12:05:59] INFO     Container stopped: eb7a3fad40a0                   
+                    INFO     Container removed: eb7a3fad40a0                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\axum-
                              web-patterns__batch1\natural\rep0\eval\eval_report
                              _axum-web-patterns_use-agent-true_use-skill-one_20
-                             261201_144956.json                                
+                             261208_120545.json                                
 
 ============================================================
 EVALUATION RESULT SUMMARY

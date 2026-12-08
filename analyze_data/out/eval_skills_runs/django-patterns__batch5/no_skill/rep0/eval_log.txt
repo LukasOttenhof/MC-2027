@@ -1,9 +1,9 @@
-[12/01/26 23:15:44] INFO     Logger initialized with level: INFO               
+[12/08/26 12:45:51] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\djang
                              o-patterns__batch5\no_skill\rep0\eval\eval_django-
-                             patterns_use-skill-false_use-agent-true_20261201_2
-                             31543.log                                         
+                             patterns_use-skill-false_use-agent-true_20261208_1
+                             24551.log                                         
                     INFO     Starting evaluation for skill: django-patterns    
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\djang
@@ -29,7 +29,7 @@
                              false_use-agent-true_claude-haiku-5-5             
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: c5fd3408a908                 
+                    INFO     Container restarted: 30bdcf89819a                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/saleor           
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -85,7 +85,7 @@
                              /tmp/benchmark_tests/test_django_patterns.py -v   
                              --tb=short -rs                                    
                     INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpjjxlqp_0_test
+                             C:\Users\otten\AppData\Local\Temp\tmp6gbp96lv_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
@@ -121,7 +121,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_django_patterns.py -v   
                              --tb=short -rs",                                  
-                                     "duration": 0.29404616355895996           
+                                     "duration": 0.27525854110717773           
                                    }                                           
                                  }                                             
                                ]                                               
@@ -129,15 +129,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/01/26 23:15:54] INFO     Container stopped: c5fd3408a908                   
-[12/01/26 23:15:58] INFO     Container removed: c5fd3408a908                   
+[12/08/26 12:46:02] INFO     Container stopped: 30bdcf89819a                   
+                    INFO     Container removed: 30bdcf89819a                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\djang
                              o-patterns__batch5\no_skill\rep0\eval\eval_report_
                              django-patterns_use-agent-true_use-skill-false_202
-                             61201_231543.json                                 
+                             61208_124551.json                                 
 
 ============================================================
 EVALUATION RESULT SUMMARY

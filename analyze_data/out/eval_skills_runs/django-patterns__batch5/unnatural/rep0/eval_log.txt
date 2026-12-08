@@ -1,9 +1,9 @@
-[12/01/26 23:24:20] INFO     Logger initialized with level: INFO               
+[12/08/26 12:55:38] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\djang
                              o-patterns__batch5\unnatural\rep0\eval\eval_django
-                             -patterns_use-skill-one_use-agent-true_20261201_23
-                             2420.log                                          
+                             -patterns_use-skill-one_use-agent-true_20261208_12
+                             5538.log                                          
                     INFO     Starting evaluation for skill: django-patterns    
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\djang
@@ -29,7 +29,7 @@
                              one_use-agent-true_claude-haiku-5-5               
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/01/26 23:24:21] INFO     Container restarted: ab2e6cc5b894                 
+                    INFO     Container restarted: b23c0d09cf1c                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/saleor           
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -45,7 +45,7 @@
                              E:\MC-2027\swe-skills-bench\tests\batch5\test_djan
                              go_patterns.py ->                                 
                              /tmp/benchmark_tests/test_django_patterns.py      
-                    INFO     mkdir result: exit_code=0                         
+[12/08/26 12:55:39] INFO     mkdir result: exit_code=0                         
                     INFO     Verify copy: -rw-rw-rw- 1 root root 7272 Nov 27   
                              15:19 /tmp/benchmark_tests/test_django_patterns.py
                                                                                
@@ -85,7 +85,7 @@
                              /tmp/benchmark_tests/test_django_patterns.py -v   
                              --tb=short -rs                                    
                     INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp156vrzua_test
+                             C:\Users\otten\AppData\Local\Temp\tmpnjj4y750_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
@@ -121,7 +121,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_django_patterns.py -v   
                              --tb=short -rs",                                  
-                                     "duration": 0.2707529067993164            
+                                     "duration": 0.3090977668762207            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -129,15 +129,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/01/26 23:24:31] INFO     Container stopped: ab2e6cc5b894                   
-                    INFO     Container removed: ab2e6cc5b894                   
+[12/08/26 12:55:49] INFO     Container stopped: b23c0d09cf1c                   
+                    INFO     Container removed: b23c0d09cf1c                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\djang
                              o-patterns__batch5\unnatural\rep0\eval\eval_report
                              _django-patterns_use-agent-true_use-skill-one_2026
-                             1201_232420.json                                  
+                             1208_125538.json                                  
 
 ============================================================
 EVALUATION RESULT SUMMARY

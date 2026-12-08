@@ -1,8 +1,8 @@
-[12/02/26 03:12:31] INFO     Logger initialized with level: INFO               
+[12/08/26 14:49:08] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mcp-b
                              uilder__batch3\natural\rep0\eval\eval_mcp-builder_
-                             use-skill-one_use-agent-true_20261202_031231.log  
+                             use-skill-one_use-agent-true_20261208_144908.log  
                     INFO     Starting evaluation for skill: mcp-builder        
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mcp-b
@@ -26,7 +26,7 @@
                              use-agent-true_claude-haiku-5-5                   
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 2ec06f928983                 
+                    INFO     Container restarted: 5750324eef8e                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/servers          
                     INFO     _copy_local_test_files: Found 2 evaluation configs
@@ -64,14 +64,14 @@
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/02/26 03:12:32] INFO     Evaluation result: passed (score: 1.00)           
+[12/08/26 14:49:09] INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
                              /tmp/benchmark_tests/test_mcp_builder.py -v       
                              --tb=short                                        
                     INFO     Working directory: /workspace/servers             
-[12/02/26 03:12:33] INFO     Test file check:                                  
+                    INFO     Test file check:                                  
                              /tmp/benchmark_tests/test_mcp_builder.py          
                     INFO     Check result (exit=0): -rw-rw-rw- 1 root root 8647
                              Nov 27 15:19                                      
@@ -82,14 +82,14 @@
                              SWE_REPO_DIR=/workspace/servers python -m pytest  
                              /tmp/benchmark_tests/test_mcp_builder.py -v       
                              --tb=short -rs                                    
-[12/02/26 03:12:37] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpanupzit8_test
+[12/08/26 14:49:16] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpr1_aiyr5_test
                              _output.txt                                       
-                    INFO     Evaluation result: failed (score: 0.82)           
+                    INFO     Evaluation result: failed (score: 0.76)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
                                "overall_status": "failed",                     
-                               "overall_score": 0.912,                         
+                               "overall_score": 0.882,                         
                                "total_evaluations": 2,                         
                                "passed": 1,                                    
                                "failed": 1,                                    
@@ -99,7 +99,7 @@
                                    "pass_rate": 1.0                            
                                  },                                            
                                  "L2": {                                       
-                                   "average_score": 0.824,                     
+                                   "average_score": 0.765,                     
                                    "pass_rate": 0.0                            
                                  }                                             
                                },                                              
@@ -114,31 +114,39 @@
                                      "command": "cd src/markdown-sqlite && npm 
                              run build",                                       
                                      "exit_code": 0,                           
-                                     "duration": 1.0519134998321533            
+                                     "duration": 1.1465425491333008            
                                    }                                           
                                  },                                            
                                  {                                             
                                    "level": "L2",                              
                                    "method": "unit_test",                      
                                    "status": "failed",                         
-                                   "score": 0.8235294117647058,                
-                                   "message": "Tests failed: 14/17 (82.4%),    
+                                   "score": 0.7647058823529411,                
+                                   "message": "Tests failed: 13/17 (76.5%),    
                              required 100.0%",                                 
                                    "details": {                                
                                      "total": 17,                              
-                                     "passed": 14,                             
-                                     "failed": 3,                              
+                                     "passed": 13,                             
+                                     "failed": 4,                              
                                      "skipped": 0,                             
                                      "errors": 0,                              
                                      "failed_tests": [],                       
                                      "skip_error_reasons": [                   
+                                       "inputSchema should include type        
+                             definitions",                                     
+                                       "('\"type\"' in 'import { Ajv, type     
+                             ErrorObject, type ValidateFunction } from         
+                             \"ajv\";\\nimport { ErrorCode, McpError, type Tool
+                             } from                                            
+                             \"@modelcontextprotocol/sdk/types.js\";\\n\\nconst
+                             READ_ONLY = { readOnlyH",                         
                                        "Database should enable FTS5 full-text  
                              search",                                          
                                        "('fts5' in 'import database from       
-                             \"better-sqlite3\";\\nimport type { cursorposition
-                             } from \"./pagination.js\";\\n\\nexport interface 
+                             \"better-sqlite3\";\\n\\nexport interface         
                              documentsummary {\\n  id: string;\\n  title:      
-                             string;\\n  tags: string[];\\n  ",                
+                             string | null;\\n  tags: string | null;\\n        
+                             created_at: string | null;\\n  updated_at: st",   
                                        "Missing MCP error codes. Found: set(), 
                              Required: {'-32602', '-32603'}",                  
                                        "False",                                
@@ -149,11 +157,11 @@
                              '@types/node', 'shx', 'typescript']"              
                                      ],                                        
                                      "min_pass_rate": 1.0,                     
-                                     "actual_pass_rate": 0.824,                
+                                     "actual_pass_rate": 0.765,                
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_mcp_builder.py -v       
                              --tb=short -rs",                                  
-                                     "duration": 4.071303367614746             
+                                     "duration": 6.6519176959991455            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -161,15 +169,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 03:12:47] INFO     Container stopped: 2ec06f928983                   
-                    INFO     Container removed: 2ec06f928983                   
+[12/08/26 14:49:26] INFO     Container stopped: 5750324eef8e                   
+                    INFO     Container removed: 5750324eef8e                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mcp-b
                              uilder__batch3\natural\rep0\eval\eval_report_mcp-b
-                             uilder_use-agent-true_use-skill-one_20261202_03123
-                             1.json                                            
+                             uilder_use-agent-true_use-skill-one_20261208_14490
+                             8.json                                            
 
 ============================================================
 EVALUATION RESULT SUMMARY
@@ -179,7 +187,7 @@ Container: benchmark_claude_batch3_mcp-builder_use-skill-one_use-agent-true_clau
 Success: ✓
 
 Evaluation Scores:
-  Overall Score: 91.20%
+  Overall Score: 88.20%
   ✓ L1 build_check: 100.00%
-  ✗ L2 unit_test: 82.35%
+  ✗ L2 unit_test: 76.47%
 ============================================================

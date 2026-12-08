@@ -1,9 +1,9 @@
-[12/02/26 03:34:21] INFO     Logger initialized with level: INFO               
+[12/08/26 15:03:20] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\polar
                              s-dataframe__batch9\unnatural\rep0\eval\eval_polar
-                             s-dataframe_use-skill-one_use-agent-true_20261202_
-                             033421.log                                        
+                             s-dataframe_use-skill-one_use-agent-true_20261208_
+                             150320.log                                        
                     INFO     Starting evaluation for skill: polars-dataframe   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\polar
@@ -28,7 +28,7 @@
                              -one_use-agent-true_claude-haiku-5-5              
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: eefbad479a56                 
+                    INFO     Container restarted: a6e250d6b1bb                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/polars           
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -59,7 +59,7 @@
                              /tmp/benchmark_tests/test_polars_dataframe.py -v  
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-                    INFO     pytest already installed: pytest 9.0.2            
+[12/08/26 15:03:21] INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -84,8 +84,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_polars_dataframe.py -v  
                              --tb=short -rs                                    
-[12/02/26 03:34:22] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp9mqnegvp_test
+[12/08/26 15:03:22] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpq0u2kf6s_test
                              _output.txt                                       
                     INFO     Evaluation result: failed (score: 0.60)           
                     INFO     Evaluation completed: failed                      
@@ -125,7 +125,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_polars_dataframe.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 1.3826837539672852            
+                                     "duration": 1.5188632011413574            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -133,15 +133,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 03:34:33] INFO     Container stopped: eefbad479a56                   
-                    INFO     Container removed: eefbad479a56                   
+[12/08/26 15:03:32] INFO     Container stopped: a6e250d6b1bb                   
+[12/08/26 15:03:33] INFO     Container removed: a6e250d6b1bb                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\polar
                              s-dataframe__batch9\unnatural\rep0\eval\eval_repor
                              t_polars-dataframe_use-agent-true_use-skill-one_20
-                             261202_033421.json                                
+                             261208_150320.json                                
 
 ============================================================
 EVALUATION RESULT SUMMARY

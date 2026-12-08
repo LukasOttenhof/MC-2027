@@ -1,9 +1,9 @@
-[12/02/26 00:06:34] INFO     Logger initialized with level: INFO               
+[12/08/26 13:28:00] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-co
                              ncurrency-patterns__batch8\unnatural\rep0\eval\eva
                              l_go-concurrency-patterns_use-skill-one_use-agent-
-                             true_20261202_000634.log                          
+                             true_20261208_132800.log                          
                     INFO     Starting evaluation for skill:                    
                              go-concurrency-patterns                           
                     INFO     Loaded configuration from:                        
@@ -31,7 +31,7 @@
                              e-skill-one_use-agent-true_claude-haiku-5-5       
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: b94914bdb7d1                 
+                    INFO     Container restarted: 26d9725ee132                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/consul           
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -64,7 +64,7 @@
                              /tmp/benchmark_tests/test_go_concurrency_patterns.
                              py -v --tb=short                                  
                     INFO     Checking/installing pytest...                     
-[12/02/26 00:06:35] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -91,8 +91,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_go_concurrency_patterns.
                              py -v --tb=short -rs                              
-[12/02/26 00:06:47] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpkempnx70_test
+[12/08/26 13:28:13] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpoh487gre_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
@@ -128,7 +128,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_go_concurrency_patterns.
                              py -v --tb=short -rs",                            
-                                     "duration": 12.624629735946655            
+                                     "duration": 12.671499967575073            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -136,15 +136,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 00:06:58] INFO     Container stopped: b94914bdb7d1                   
-[12/02/26 00:07:00] INFO     Container removed: b94914bdb7d1                   
+[12/08/26 13:28:23] INFO     Container stopped: 26d9725ee132                   
+[12/08/26 13:28:26] INFO     Container removed: 26d9725ee132                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-co
                              ncurrency-patterns__batch8\unnatural\rep0\eval\eva
                              l_report_go-concurrency-patterns_use-agent-true_us
-                             e-skill-one_20261202_000634.json                  
+                             e-skill-one_20261208_132800.json                  
 
 ============================================================
 EVALUATION RESULT SUMMARY

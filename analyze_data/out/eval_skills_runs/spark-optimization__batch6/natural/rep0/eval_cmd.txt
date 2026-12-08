@@ -1,1 +1,0 @@
-c:\Python313\python.exe eval.py -s spark-optimization --config E:\MC-2027\analyze_data\out\eval_skills_runs\spark-optimization__batch6\natural\rep0\config.yaml --skill-mode one -o E:\MC-2027\analyze_data\out\eval_skills_runs\spark-optimization__batch6\natural\rep0\eval --clean-container

@@ -1,8 +1,8 @@
-[12/01/26 23:54:41] INFO     Logger initialized with level: INFO               
+[12/08/26 13:15:58] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-ca
                              che-hot__batch8\no_skill\rep0\eval\eval_go-cache-h
-                             ot_use-skill-false_use-agent-true_20261201_235441.
+                             ot_use-skill-false_use-agent-true_20261208_131558.
                              log                                               
                     INFO     Starting evaluation for skill: go-cache-hot       
                     INFO     Loaded configuration from:                        
@@ -28,7 +28,7 @@
                              se_use-agent-true_claude-haiku-5-5                
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: ebd7863a910c                 
+                    INFO     Container restarted: 2d215b1f7008                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/hot              
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -57,7 +57,7 @@
                              /tmp/benchmark_tests/test_go_cache_hot.py -v      
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-[12/01/26 23:54:42] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -71,7 +71,7 @@
                              /tmp/benchmark_tests/test_go_cache_hot.py -v      
                              --tb=short                                        
                     INFO     Working directory: /workspace/hot                 
-                    INFO     Test file check:                                  
+[12/08/26 13:15:59] INFO     Test file check:                                  
                              /tmp/benchmark_tests/test_go_cache_hot.py         
                     INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
                              28694 Nov 27 15:19                                
@@ -82,8 +82,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_go_cache_hot.py -v      
                              --tb=short -rs                                    
-[12/01/26 23:54:47] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpj_0rsq40_test
+[12/08/26 13:16:04] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpj7l7fu73_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
@@ -119,7 +119,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_go_cache_hot.py -v      
                              --tb=short -rs",                                  
-                                     "duration": 5.600104331970215             
+                                     "duration": 5.657196044921875             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -127,15 +127,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/01/26 23:54:58] INFO     Container stopped: ebd7863a910c                   
-                    INFO     Container removed: ebd7863a910c                   
+[12/08/26 13:16:14] INFO     Container stopped: 2d215b1f7008                   
+[12/08/26 13:16:15] INFO     Container removed: 2d215b1f7008                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-ca
                              che-hot__batch8\no_skill\rep0\eval\eval_report_go-
-                             cache-hot_use-agent-true_use-skill-false_20261201_
-                             235441.json                                       
+                             cache-hot_use-agent-true_use-skill-false_20261208_
+                             131558.json                                       
 
 ============================================================
 EVALUATION RESULT SUMMARY

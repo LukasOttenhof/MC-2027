@@ -1,9 +1,9 @@
-[12/01/26 14:53:21] INFO     Logger initialized with level: INFO               
+[12/08/26 12:09:15] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\bats-
                              shell-testing__batch7\no_skill\rep0\eval\eval_bats
                              -shell-testing_use-skill-false_use-agent-true_2026
-                             1201_145321.log                                   
+                             1208_120915.log                                   
                     INFO     Starting evaluation for skill: bats-shell-testing 
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\bats-
@@ -28,7 +28,7 @@
                              ll-false_use-agent-true_claude-haiku-5-5          
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 01494905867e                 
+                    INFO     Container restarted: 2d8ad763d500                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/bats-core        
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -44,7 +44,7 @@
                              E:\MC-2027\swe-skills-bench\tests\batch7\test_bats
                              _shell_testing.py ->                              
                              /tmp/benchmark_tests/test_bats_shell_testing.py   
-[12/01/26 14:53:22] INFO     mkdir result: exit_code=0                         
+                    INFO     mkdir result: exit_code=0                         
                     INFO     Verify copy: -rw-rw-rw- 1 root root 15925 Nov 27  
                              15:19                                             
                              /tmp/benchmark_tests/test_bats_shell_testing.py   
@@ -84,8 +84,8 @@
                              SWE_REPO_DIR=/workspace/bats-core python -m pytest
                              /tmp/benchmark_tests/test_bats_shell_testing.py -v
                              --tb=short -rs                                    
-[12/01/26 14:53:23] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpb799aw12_test
+[12/08/26 12:09:16] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpf32hg59h_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
@@ -121,7 +121,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_bats_shell_testing.py -v
                              --tb=short -rs",                                  
-                                     "duration": 0.775923490524292             
+                                     "duration": 0.8261237144470215            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -129,15 +129,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/01/26 14:53:33] INFO     Container stopped: 01494905867e                   
-                    INFO     Container removed: 01494905867e                   
+[12/08/26 12:09:26] INFO     Container stopped: 2d8ad763d500                   
+                    INFO     Container removed: 2d8ad763d500                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\bats-
                              shell-testing__batch7\no_skill\rep0\eval\eval_repo
                              rt_bats-shell-testing_use-agent-true_use-skill-fal
-                             se_20261201_145321.json                           
+                             se_20261208_120915.json                           
 
 ============================================================
 EVALUATION RESULT SUMMARY

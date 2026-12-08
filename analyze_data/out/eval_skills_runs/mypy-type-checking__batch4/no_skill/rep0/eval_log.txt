@@ -1,9 +1,9 @@
-[12/02/26 03:19:33] INFO     Logger initialized with level: INFO               
+[12/08/26 14:55:36] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mypy-
                              type-checking__batch4\no_skill\rep0\eval\eval_mypy
                              -type-checking_use-skill-false_use-agent-true_2026
-                             1202_031933.log                                   
+                             1208_145536.log                                   
                     INFO     Starting evaluation for skill: mypy-type-checking 
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mypy-
@@ -28,7 +28,7 @@
                              ll-false_use-agent-true_claude-haiku-5-5          
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 6d6548ea8ec5                 
+                    INFO     Container restarted: cb61c9b48bcd                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/black            
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -84,66 +84,44 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_mypy_type_checking.py -v
                              --tb=short -rs                                    
-[12/02/26 03:19:35] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpvdazn0j0_test
+[12/08/26 14:55:38] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmphpkqa5v3_test
                              _output.txt                                       
-                    INFO     Evaluation result: failed (score: 0.79)           
-                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
-                               "overall_status": "failed",                     
-                               "overall_score": 0.789,                         
+                               "overall_status": "passed",                     
+                               "overall_score": 1.0,                           
                                "total_evaluations": 1,                         
-                               "passed": 0,                                    
-                               "failed": 1,                                    
+                               "passed": 1,                                    
+                               "failed": 0,                                    
                                "level_scores": {                               
                                  "L2": {                                       
-                                   "average_score": 0.789,                     
-                                   "pass_rate": 0.0                            
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
                                  }                                             
                                },                                              
                                "details": [                                    
                                  {                                             
                                    "level": "L2",                              
                                    "method": "unit_test",                      
-                                   "status": "failed",                         
-                                   "score": 0.7894736842105263,                
-                                   "message": "Tests failed: 15/19 (78.9%),    
-                             required 100.0%",                                 
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Tests passed: 19/19 (100.0%)",  
                                    "details": {                                
                                      "total": 19,                              
-                                     "passed": 15,                             
-                                     "failed": 4,                              
+                                     "passed": 19,                             
+                                     "failed": 0,                              
                                      "skipped": 0,                             
                                      "errors": 0,                              
                                      "failed_tests": [],                       
-                                     "skip_error_reasons": [                   
-                                       "canonical import path failed",         
-                                       "No module named 'click'",              
-                                       "1 == 0",                               
-                                       "No module named                        
-                             \\'click\\'\\n').returncode",                     
-                                       "mypy reported errors on the new        
-                             module",                                          
-                                       "pytest failed",                        
-                                       "while importing test module            
-                             '/workspace/black/tests/test_numeric_kind.py'.",  
-                                       ", NumericKind, classify_numeric",      
-                                       "No module named 'black'",              
-                                       "2 == 0",                               
-                                       "No module named                        
-                             'black'\\n=========================== short test  
-                             summary info ============================\\nERROR 
-                             tests/test_numeric_kind.py\\n!!!!!!!!!!!!!!!!!!!! 
-                             Interrupted: 1 error during collection",          
-                                       "collection failed",                    
-                                       "No module named"                       
-                                     ],                                        
+                                     "skip_error_reasons": [],                 
                                      "min_pass_rate": 1.0,                     
-                                     "actual_pass_rate": 0.789,                
+                                     "actual_pass_rate": 1.0,                  
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_mypy_type_checking.py -v
                              --tb=short -rs",                                  
-                                     "duration": 1.2889339923858643            
+                                     "duration": 1.279571533203125             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -151,15 +129,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 03:19:45] INFO     Container stopped: 6d6548ea8ec5                   
-                    INFO     Container removed: 6d6548ea8ec5                   
+[12/08/26 14:55:48] INFO     Container stopped: cb61c9b48bcd                   
+                    INFO     Container removed: cb61c9b48bcd                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mypy-
                              type-checking__batch4\no_skill\rep0\eval\eval_repo
                              rt_mypy-type-checking_use-agent-true_use-skill-fal
-                             se_20261202_031933.json                           
+                             se_20261208_145536.json                           
 
 ============================================================
 EVALUATION RESULT SUMMARY
@@ -169,6 +147,6 @@ Container: benchmark_claude_batch4_mypy-type-checking_use-skill-false_use-agent-
 Success: ✓
 
 Evaluation Scores:
-  Overall Score: 78.90%
-  ✗ L2 unit_test: 78.95%
+  Overall Score: 100.00%
+  ✓ L2 unit_test: 100.00%
 ============================================================

@@ -1,8 +1,8 @@
-[12/02/26 03:18:05] INFO     Logger initialized with level: INFO               
+[12/08/26 14:54:18] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mcp-b
                              uilder__batch3\unnatural\rep0\eval\eval_mcp-builde
-                             r_use-skill-one_use-agent-true_20261202_031805.log
+                             r_use-skill-one_use-agent-true_20261208_145418.log
                     INFO     Starting evaluation for skill: mcp-builder        
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mcp-b
@@ -26,7 +26,7 @@
                              use-agent-true_claude-haiku-5-5                   
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/02/26 03:18:06] INFO     Container restarted: 1e52e3a132df                 
+                    INFO     Container restarted: b24465488c94                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/servers          
                     INFO     _copy_local_test_files: Found 2 evaluation configs
@@ -64,7 +64,7 @@
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/02/26 03:18:07] INFO     Evaluation result: passed (score: 1.00)           
+[12/08/26 14:54:20] INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
@@ -82,8 +82,8 @@
                              SWE_REPO_DIR=/workspace/servers python -m pytest  
                              /tmp/benchmark_tests/test_mcp_builder.py -v       
                              --tb=short -rs                                    
-[12/02/26 03:18:13] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp1zkikyna_test
+[12/08/26 14:54:26] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpunn80lvn_test
                              _output.txt                                       
                     INFO     Evaluation result: failed (score: 0.82)           
                     INFO     Evaluation completed: failed                      
@@ -114,7 +114,7 @@
                                      "command": "cd src/markdown-sqlite && npm 
                              run build",                                       
                                      "exit_code": 0,                           
-                                     "duration": 1.080012559890747             
+                                     "duration": 1.0982780456542969            
                                    }                                           
                                  },                                            
                                  {                                             
@@ -135,13 +135,13 @@
                                        "inputSchema should include type        
                              definitions",                                     
                                        "('\"type\"' in 'import { Ajv, type     
-                             ErrorObject } from \"ajv\";\\nimport { ErrorCode, 
-                             McpError, type Tool } from                        
+                             ErrorObject, type ValidateFunction } from         
+                             \"ajv\";\\nimport { ErrorCode, McpError, type Tool
+                             } from                                            
                              \"@modelcontextprotocol/sdk/types.js\";\\n\\nexpor
-                             t const SECTION_TYPES = [\"header\",              
-                             \"paragraph\",",                                  
+                             t const TOOL_NAMES = [\"s",                       
                                        "Missing MCP error codes. Found: set(), 
-                             Required: {'-32603', '-32602'}",                  
+                             Required: {'-32602', '-32603'}",                  
                                        "False",                                
                                        "package.json should include MCP SDK    
                              dependency. Found deps:                           
@@ -154,7 +154,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_mcp_builder.py -v       
                              --tb=short -rs",                                  
-                                     "duration": 6.201978445053101             
+                                     "duration": 6.385016441345215             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -162,15 +162,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 03:18:23] INFO     Container stopped: 1e52e3a132df                   
-[12/02/26 03:18:24] INFO     Container removed: 1e52e3a132df                   
+[12/08/26 14:54:36] INFO     Container stopped: b24465488c94                   
+                    INFO     Container removed: b24465488c94                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mcp-b
                              uilder__batch3\unnatural\rep0\eval\eval_report_mcp
-                             -builder_use-agent-true_use-skill-one_20261202_031
-                             805.json                                          
+                             -builder_use-agent-true_use-skill-one_20261208_145
+                             418.json                                          
 
 ============================================================
 EVALUATION RESULT SUMMARY

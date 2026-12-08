@@ -1,9 +1,9 @@
-[12/01/26 23:34:52] INFO     Logger initialized with level: INFO               
+[12/08/26 13:06:52] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasti
                              fy-patterns__batch8\natural\rep0\eval\eval_fastify
-                             -patterns_use-skill-one_use-agent-true_20261201_23
-                             3452.log                                          
+                             -patterns_use-skill-one_use-agent-true_20261208_13
+                             0652.log                                          
                     INFO     Starting evaluation for skill: fastify-patterns   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasti
@@ -28,7 +28,7 @@
                              -one_use-agent-true_claude-haiku-5-5              
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 73f1a2a6772f                 
+                    INFO     Container restarted: 0c8a45beaaa4                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/fastify          
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -84,8 +84,8 @@
                              SWE_REPO_DIR=/workspace/fastify python -m pytest  
                              /tmp/benchmark_tests/test_fastify_patterns.py -v  
                              --tb=short -rs                                    
-[12/01/26 23:34:54] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpey33srxq_test
+[12/08/26 13:06:54] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpmc1k2tv3_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
@@ -121,7 +121,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_fastify_patterns.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 2.01369309425354              
+                                     "duration": 1.9699270725250244            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -129,15 +129,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/01/26 23:35:04] INFO     Container stopped: 73f1a2a6772f                   
-[12/01/26 23:35:05] INFO     Container removed: 73f1a2a6772f                   
+[12/08/26 13:07:05] INFO     Container stopped: 0c8a45beaaa4                   
+                    INFO     Container removed: 0c8a45beaaa4                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasti
                              fy-patterns__batch8\natural\rep0\eval\eval_report_
                              fastify-patterns_use-agent-true_use-skill-one_2026
-                             1201_233452.json                                  
+                             1208_130652.json                                  
 
 ============================================================
 EVALUATION RESULT SUMMARY

@@ -1,9 +1,9 @@
-[12/02/26 03:58:12] INFO     Logger initialized with level: INFO               
+[12/08/26 15:30:44] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\pydic
                              om-dicom-parsing__batch10\unnatural\rep0\eval\eval
                              _pydicom-dicom-parsing_use-skill-one_use-agent-tru
-                             e_20261202_035812.log                             
+                             e_20261208_153044.log                             
                     INFO     Starting evaluation for skill:                    
                              pydicom-dicom-parsing                             
                     INFO     Loaded configuration from:                        
@@ -30,7 +30,7 @@
                              -skill-one_use-agent-true_claude-haiku-5-5        
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 65d3a1d95b0e                 
+                    INFO     Container restarted: bb8d388b5ab4                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/pydicom          
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -86,8 +86,8 @@
                              SWE_REPO_DIR=/workspace/pydicom python -m pytest  
                              /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
                              -v --tb=short -rs                                 
-[12/02/26 03:58:15] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpazporjtc_test
+[12/08/26 15:30:47] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmptb5supms_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
@@ -123,7 +123,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
                              -v --tb=short -rs",                               
-                                     "duration": 2.4435458183288574            
+                                     "duration": 2.778832197189331             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -131,15 +131,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 03:58:25] INFO     Container stopped: 65d3a1d95b0e                   
-                    INFO     Container removed: 65d3a1d95b0e                   
+[12/08/26 15:30:57] INFO     Container stopped: bb8d388b5ab4                   
+                    INFO     Container removed: bb8d388b5ab4                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\pydic
                              om-dicom-parsing__batch10\unnatural\rep0\eval\eval
                              _report_pydicom-dicom-parsing_use-agent-true_use-s
-                             kill-one_20261202_035812.json                     
+                             kill-one_20261208_153044.json                     
 
 ============================================================
 EVALUATION RESULT SUMMARY

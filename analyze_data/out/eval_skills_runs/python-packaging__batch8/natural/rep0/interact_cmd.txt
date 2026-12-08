@@ -1,1 +1,0 @@
-c:\Python313\python.exe main.py run -s python-packaging --config E:\MC-2027\analyze_data\out\eval_skills_runs\python-packaging__batch8\natural\rep0\config.yaml --skill-mode one -o E:\MC-2027\analyze_data\out\eval_skills_runs\python-packaging__batch8\natural\rep0\interact

@@ -1,1 +1,0 @@
-c:\Python313\python.exe eval.py -s pillow-image-processing --config E:\MC-2027\analyze_data\out\eval_skills_runs\pillow-image-processing__batch4\no_skill\rep0\config.yaml --skill-mode none -o E:\MC-2027\analyze_data\out\eval_skills_runs\pillow-image-processing__batch4\no_skill\rep0\eval --clean-container

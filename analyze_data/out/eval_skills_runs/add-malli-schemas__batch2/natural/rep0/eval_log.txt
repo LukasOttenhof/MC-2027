@@ -1,9 +1,9 @@
-[12/01/26 14:20:56] INFO     Logger initialized with level: INFO               
+[12/08/26 10:20:03] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-m
                              alli-schemas__batch2\natural\rep0\eval\eval_add-ma
-                             lli-schemas_use-skill-one_use-agent-true_20261201_
-                             142056.log                                        
+                             lli-schemas_use-skill-one_use-agent-true_20261208_
+                             102003.log                                        
                     INFO     Starting evaluation for skill: add-malli-schemas  
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-m
@@ -29,7 +29,7 @@
                              l-one_use-agent-true_claude-haiku-5-5             
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 1c70815d24db                 
+                    INFO     Container restarted: 2a3a5b80339d                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/metabase         
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -60,7 +60,7 @@
                              /tmp/benchmark_tests/test_add_malli_schemas.py -v 
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-[12/01/26 14:20:57] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -85,8 +85,8 @@
                              SWE_REPO_DIR=/workspace/metabase python -m pytest 
                              /tmp/benchmark_tests/test_add_malli_schemas.py -v 
                              --tb=short -rs                                    
-                    INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpjnmi7xfx_test
+[12/08/26 10:20:04] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmpmnqcvebz_test
                              _output.txt                                       
                     INFO     Evaluation result: failed (score: 0.00)           
                     INFO     Evaluation completed: failed                      
@@ -136,7 +136,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_add_malli_schemas.py -v 
                              --tb=short -rs",                                  
-                                     "duration": 0.3262028694152832            
+                                     "duration": 0.3054029941558838            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -144,15 +144,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/01/26 14:21:07] INFO     Container stopped: 1c70815d24db                   
-[12/01/26 14:21:08] INFO     Container removed: 1c70815d24db                   
+[12/08/26 10:20:14] INFO     Container stopped: 2a3a5b80339d                   
+                    INFO     Container removed: 2a3a5b80339d                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-m
                              alli-schemas__batch2\natural\rep0\eval\eval_report
                              _add-malli-schemas_use-agent-true_use-skill-one_20
-                             261201_142056.json                                
+                             261208_102003.json                                
 
 ============================================================
 EVALUATION RESULT SUMMARY

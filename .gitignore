@@ -1,2 +1,3 @@
 .env
 analyze_data/out/first_version_cache/
+tmp/

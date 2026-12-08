@@ -1,8 +1,8 @@
-[12/02/26 00:19:40] INFO     Logger initialized with level: INFO               
+[12/08/26 13:31:34] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-mo
                              nads-mo__batch7\unnatural\rep0\eval\eval_go-monads
-                             -mo_use-skill-one_use-agent-true_20261202_001940.l
+                             -mo_use-skill-one_use-agent-true_20261208_133134.l
                              og                                                
                     INFO     Starting evaluation for skill: go-monads-mo       
                     INFO     Loaded configuration from:                        
@@ -27,7 +27,7 @@
                              _use-agent-true_claude-haiku-5-5                  
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 36bdca828c40                 
+                    INFO     Container restarted: b280abfedc72                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/mo               
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -56,7 +56,7 @@
                              /tmp/benchmark_tests/test_go_monads_mo.py -v      
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-[12/02/26 00:19:41] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -81,8 +81,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_go_monads_mo.py -v      
                              --tb=short -rs                                    
-[12/02/26 00:19:59] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpgcea04rx_test
+[12/08/26 13:31:53] INFO     Raw test output saved to:                         
+                             C:\Users\otten\AppData\Local\Temp\tmp4n9d5uml_test
                              _output.txt                                       
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
@@ -118,7 +118,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_go_monads_mo.py -v      
                              --tb=short -rs",                                  
-                                     "duration": 18.504213571548462            
+                                     "duration": 18.75344705581665             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -126,15 +126,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/02/26 00:20:09] INFO     Container stopped: 36bdca828c40                   
-[12/02/26 00:20:10] INFO     Container removed: 36bdca828c40                   
+[12/08/26 13:32:03] INFO     Container stopped: b280abfedc72                   
+                    INFO     Container removed: b280abfedc72                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-mo
                              nads-mo__batch7\unnatural\rep0\eval\eval_report_go
-                             -monads-mo_use-agent-true_use-skill-one_20261202_0
-                             01940.json                                        
+                             -monads-mo_use-agent-true_use-skill-one_20261208_1
+                             33134.json                                        
 
 ============================================================
 EVALUATION RESULT SUMMARY
