@@ -1,4 +1,0 @@
-series,series_v2,slope_v2,p_holm_v2,slope_v3,p_holm_v3,change,definition_change
-lexical_gap,lexical_gap,-0.0209385071272705,3.01293370068542e-08,-0.0112279410689879,0.00326505732184338,same direction and significance,same definition; filtered sample
-cloning,cloning,-0.047096584996062,0.606500728087808,-0.0511774199058699,0.575742668990334,same direction and significance,same definition; filtered sample
-semantic,semantic,0.00924498878526495,2.007772307906757e-60,-0.00284211152502892,2.566470045229404e-42,direction reversed,v2 = max cosine; v3 = mean cosine; filtered sample

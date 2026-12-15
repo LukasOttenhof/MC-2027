@@ -1,3 +1,5 @@
 .env
-analyze_data/out/first_version_cache/
 tmp/
+data/
+hf_cache/
+analyze_data/out/eval_skills_runs/_home/

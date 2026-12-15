@@ -1,4 +1,0 @@
-series,attempt,term,estimate,se,z,p,method,n,n_repos,converged,singular,note
-lexical_gap,default,c_month,-0.0112279410689879,0.00356439010540974,-3.15003148840163,0.00163252866092169,"lme4::lmer (1|repo), REML",29599,6050,True,False,
-cloning,default,c_month,-0.0511774199058699,0.0914512656543752,-0.559614123868842,0.575742668990334,"lme4::glmer binomial (1|repo), default optimizer; slope on log-odds scale",29599,6050,True,False,
-semantic,default,c_month,-0.00284211152502892,0.000207265406706121,-13.7124258707519,8.55490015076468e-43,"lme4::lmer (1|repo), REML",29599,6050,True,False,

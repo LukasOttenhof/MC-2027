@@ -1,0 +1,22 @@
+# Python packages for the notebooks and scripts in analyze_data/ (versions used for the paper; Python 3.13.1, Windows 11).
+# KenLM is NOT installed here: it runs in WSL, see "Setup" in readme.md.
+pandas==3.0.6
+numpy==2.5.3
+scipy==1.18.1
+statsmodels==0.15.0
+scikit-learn==1.7.1
+pyarrow==25.0.1
+matplotlib==3.10.6
+seaborn==0.13.2
+tqdm==4.70.1
+python-dotenv==1.2.1
+PyYAML==6.0.3
+lingua-language-detector==2.2.0   # language filter (naturalness.ipynb)
+rapidfuzz==3.12.1                 # token edit distance for near-duplicate removal (naturalness.ipynb)
+datasketch==2.0.0                 # MinHash LSH for near-copy spread (RQ1.ipynb)
+openai==1.108.2                   # OpenAI-compatible client for gpt-oss-120b labelling (label_skill_types.ipynb)
+sentence-transformers==5.3.0      # BAAI/bge-m3 embeddings (RQ2.ipynb)
+transformers==4.57.6
+torch==2.10.0                     # the paper used a CUDA 13.0 nightly build (2.10.0.dev20251006+cu130); any CUDA build works
+ipykernel==6.30.1
+notebook==7.4.5

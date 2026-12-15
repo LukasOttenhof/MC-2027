@@ -1,3 +1,0 @@
-check,actual,result
-"agent-authored n >= 1,000","17,581",PASS
-<= 80% of skills have only 1 commit,51.7%,PASS
