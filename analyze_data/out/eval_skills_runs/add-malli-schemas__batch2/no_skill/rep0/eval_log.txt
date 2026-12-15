@@ -1,9 +1,9 @@
-[12/08/26 10:18:55] INFO     Logger initialized with level: INFO               
+[12/08/26 21:43:28] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-m
                              alli-schemas__batch2\no_skill\rep0\eval\eval_add-m
                              alli-schemas_use-skill-false_use-agent-true_202612
-                             08_101855.log                                     
+                             08_214328.log                                     
                     INFO     Starting evaluation for skill: add-malli-schemas  
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-m
@@ -29,7 +29,7 @@
                              l-false_use-agent-true_claude-haiku-5-5           
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: f3a50fca0c20                 
+                    INFO     Container restarted: c71ff28b0707                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/metabase         
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -60,7 +60,7 @@
                              /tmp/benchmark_tests/test_add_malli_schemas.py -v 
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-[12/08/26 10:18:56] INFO     pytest already installed: pytest 9.0.2            
+[12/08/26 21:43:29] INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -86,19 +86,18 @@
                              /tmp/benchmark_tests/test_add_malli_schemas.py -v 
                              --tb=short -rs                                    
                     INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpkl_6u3lt_test
-                             _output.txt                                       
-                    INFO     Evaluation result: failed (score: 0.62)           
+                             E:\MC-2027\tmp\tmpajp_4l7j_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.00)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
                                "overall_status": "failed",                     
-                               "overall_score": 0.615,                         
+                               "overall_score": 0.0,                           
                                "total_evaluations": 1,                         
                                "passed": 0,                                    
                                "failed": 1,                                    
                                "level_scores": {                               
                                  "L2": {                                       
-                                   "average_score": 0.615,                     
+                                   "average_score": 0.0,                       
                                    "pass_rate": 0.0                            
                                  }                                             
                                },                                              
@@ -107,30 +106,36 @@
                                    "level": "L2",                              
                                    "method": "unit_test",                      
                                    "status": "failed",                         
-                                   "score": 0.6153846153846154,                
-                                   "message": "Tests failed: 8/13 (61.5%),     
+                                   "score": 0.0,                               
+                                   "message": "Tests failed: 0/13 (0.0%),      
                              required 100.0%",                                 
                                    "details": {                                
                                      "total": 13,                              
-                                     "passed": 8,                              
-                                     "failed": 5,                              
+                                     "passed": 0,                              
+                                     "failed": 13,                             
                                      "skipped": 0,                             
                                      "errors": 0,                              
                                      "failed_tests": [],                       
                                      "skip_error_reasons": [                   
+                                       "alert.clj schema not found at          
+                             /workspace/metabase/src/metabase/api/schema/alert.
+                             clj",                                             
+                                       "False",                                
                                        "alert.clj API not found at             
                              /workspace/metabase/src/metabase/api/alert.clj",  
-                                       "False",                                
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/metabase/src/metabase/api/schema/alert
+                             .clj'",                                           
                                        "[Errno 2] No such file or directory:   
                              '/workspace/metabase/src/metabase/api/alert.clj'",
                                        "not found"                             
                                      ],                                        
                                      "min_pass_rate": 1.0,                     
-                                     "actual_pass_rate": 0.615,                
+                                     "actual_pass_rate": 0.0,                  
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_add_malli_schemas.py -v 
                              --tb=short -rs",                                  
-                                     "duration": 0.33239221572875977           
+                                     "duration": 0.3719034194946289            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -138,15 +143,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 10:19:06] INFO     Container stopped: f3a50fca0c20                   
-[12/08/26 10:19:07] INFO     Container removed: f3a50fca0c20                   
+[12/08/26 21:43:39] INFO     Container stopped: c71ff28b0707                   
+[12/08/26 21:43:40] INFO     Container removed: c71ff28b0707                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-m
                              alli-schemas__batch2\no_skill\rep0\eval\eval_repor
                              t_add-malli-schemas_use-agent-true_use-skill-false
-                             _20261208_101855.json                             
+                             _20261208_214328.json                             
 
 ============================================================
 EVALUATION RESULT SUMMARY
@@ -156,6 +161,6 @@ Container: benchmark_claude_batch2_add-malli-schemas_use-skill-false_use-agent-t
 Success: ✓
 
 Evaluation Scores:
-  Overall Score: 61.50%
-  ✗ L2 unit_test: 61.54%
+  Overall Score: 0.00%
+  ✗ L2 unit_test: 0.00%
 ============================================================

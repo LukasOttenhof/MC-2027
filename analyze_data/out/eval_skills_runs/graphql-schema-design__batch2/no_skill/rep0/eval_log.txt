@@ -1,9 +1,9 @@
-[12/08/26 13:35:48] INFO     Logger initialized with level: INFO               
+[12/09/26 00:32:51] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\graph
                              ql-schema-design__batch2\no_skill\rep0\eval\eval_g
                              raphql-schema-design_use-skill-false_use-agent-tru
-                             e_20261208_133548.log                             
+                             e_20261209_003251.log                             
                     INFO     Starting evaluation for skill:                    
                              graphql-schema-design                             
                     INFO     Loaded configuration from:                        
@@ -29,7 +29,7 @@
                              skill-false_use-agent-true_claude-haiku-5-5       
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/08/26 13:35:49] INFO     Container restarted: 0383cd06c107                 
+                    INFO     Container restarted: cecc7af94788                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/apollo-server    
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -60,7 +60,7 @@
                              /tmp/benchmark_tests/test_graphql_schema_design.py
                              -v --tb=short                                     
                     INFO     Checking/installing pytest...                     
-                    INFO     pytest already installed: pytest 9.2.0            
+[12/09/26 00:32:52] INFO     pytest already installed: pytest 9.2.0            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -87,9 +87,8 @@
                              pytest                                            
                              /tmp/benchmark_tests/test_graphql_schema_design.py
                              -v --tb=short -rs                                 
-[12/08/26 13:36:14] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpyn7kzcha_test
-                             _output.txt                                       
+[12/09/26 00:33:16] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmpvbx9shru_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.33)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -136,7 +135,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_graphql_schema_design.py
                              -v --tb=short -rs",                               
-                                     "duration": 24.977352380752563            
+                                     "duration": 24.69273042678833             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -144,15 +143,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 13:36:24] INFO     Container stopped: 0383cd06c107                   
-[12/08/26 13:36:25] INFO     Container removed: 0383cd06c107                   
+[12/09/26 00:33:27] INFO     Container stopped: cecc7af94788                   
+[12/09/26 00:33:28] INFO     Container removed: cecc7af94788                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\graph
                              ql-schema-design__batch2\no_skill\rep0\eval\eval_r
                              eport_graphql-schema-design_use-agent-true_use-ski
-                             ll-false_20261208_133548.json                     
+                             ll-false_20261209_003251.json                     
 
 ============================================================
 EVALUATION RESULT SUMMARY

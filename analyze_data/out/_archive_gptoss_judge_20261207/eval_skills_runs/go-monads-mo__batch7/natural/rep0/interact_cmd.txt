@@ -1,1 +1,0 @@
-c:\Python313\python.exe main.py run -s go-monads-mo --config E:\MC-2027\analyze_data\out\eval_skills_runs\go-monads-mo__batch7\natural\rep0\config.yaml --skill-mode one -o E:\MC-2027\analyze_data\out\eval_skills_runs\go-monads-mo__batch7\natural\rep0\interact

@@ -1,9 +1,9 @@
-[12/08/26 13:45:51] INFO     Logger initialized with level: INFO               
+[12/09/26 00:41:49] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\junit
                              5-testing__batch8\no_skill\rep0\interact\benchmark
                              _junit5-testing_use-skill-false_use-agent-true_202
-                             61208_134551.log                                  
+                             61209_004149.log                                  
                     INFO     Starting benchmark for skill: junit5-testing      
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\junit
@@ -26,14 +26,14 @@
                     INFO     Creating container:                               
                              benchmark_claude_batch8_junit5-testing_use-skill-f
                              alse_use-agent-true_claude-haiku-5-5              
-                    INFO     Container created: 82ff42165f48                   
-                    INFO     Container started: 82ff42165f48                   
+                    INFO     Container created: 76b2bba42d4e                   
+                    INFO     Container started: 76b2bba42d4e                   
                     INFO     Container started successfully                    
                     INFO     Copying Claude config files to container...       
                     INFO     No .credentials.json found; skipping (API key auth
                              will be used)                                     
                     INFO     Adjusting ownership of Claude files to dev:dev    
-                    INFO     Chown 'chown -R dev:dev /home/dev/.claude || true'
+[12/09/26 00:41:50] INFO     Chown 'chown -R dev:dev /home/dev/.claude || true'
                              exit_code=0                                       
                     INFO     Chown 'chown dev:dev /home/dev/.claude.json ||    
                              true' exit_code=0                                 
@@ -49,7 +49,7 @@
                     INFO     Git is available: git version 2.43.0              
                     INFO     Repository will be cloned to: /workspace/junit5   
                     INFO     git fetch attempt 1/3 (timeout=1200s)             
-[12/08/26 13:45:54] INFO     Removed repo .claude directories under            
+[12/09/26 00:41:53] INFO     Removed repo .claude directories under            
                              /workspace/junit5: exit_code=0 stdout=None        
                     INFO     Repository cloned successfully                    
                     INFO     ======================= Pre-Process               
@@ -88,54 +88,33 @@
 ⠴ [0m 30s] 📥 Processing tool result...                                                             
 ⠦ [0m 35s] 📥 Processing tool result...                                                             
 ⠧ [0m 40s] 📥 Processing tool result...                                                             
-⠇ [0m 45s] 📥 Processing tool result...                                                             
-⠏ [0m 50s] 📥 Processing tool result...                                                             
-⠋ [0m 55s] 💻 Bash: ./gradlew :platform-tests:test --test...                                        
-⠙ [1m 0s] 💻 Bash: ./gradlew :platform-tests:test --test...                                         
-⠹ [1m 6s] 📥 Processing tool result...                                                              
-⠸ [1m 11s] 📥 Processing tool result...                                                             
-⠼ [1m 16s] 📥 Processing tool result...                                                             
-⠴ [1m 21s] 📥 Processing tool result...                                                             
-⠦ [1m 26s] 📥 Processing tool result...                                                             
-⠧ [1m 31s] 📥 Processing tool result...                                                             
-⠇ [1m 36s] 📥 Processing tool result...                                                             
-⠏ [1m 41s] 📥 Processing tool result...                                                             
-⠋ [1m 46s] 📥 Processing tool result...                                                             
-⠙ [1m 51s] 📥 Processing tool result...                                                             
-⠹ [1m 56s] 💻 Bash: ./gradlew --no-daemon --init-script /...                                        
-⠸ [2m 1s] 📥 Processing tool result...                                                              
-⠼ [2m 6s] 📥 Processing tool result...                                                              
-⠴ [2m 12s] 📥 Processing tool result...                                                             
-⠦ [2m 17s] 📥 Processing tool result...                                                             
-⠧ [2m 22s] 📥 Processing tool result...                                                             
-⠇ [2m 27s] 📥 Processing tool result...                                                             
-⠏ [2m 32s] 💻 Bash: rm -rf /tmp/build && mkdir -p /tmp/bu...                                        
-⠋ [2m 37s] 💻 Bash: rm -rf /tmp/build /tmp/src && mkdir -...                                        
-⠙ [2m 42s] 📥 Processing tool result...                                                             
-⠹ [2m 47s] 📥 Processing tool result...                                                             
-⠸ [2m 52s] 📥 Processing tool result...                                                             
-✅ Claude Code execution finished (elapsed: 177.8s, exit code: 0)
+⠇ [0m 45s] 💻 Bash: ./gradlew :platform-tests:test --test...                                        
+⠏ [0m 50s] 💻 Bash: ./gradlew :platform-tests:test --test...                                        
+⠋ [0m 55s] 📥 Processing tool result...                                                             
+⠙ [1m 0s] 📥 Processing tool result...                                                              
+⠹ [1m 5s] 📥 Processing tool result...                                                              
+✅ Claude Code execution finished (elapsed: 69.3s, exit code: 0)
 ============================================================
 
-[12/08/26 13:48:52] INFO     Output log saved to:                              
+[12/09/26 00:43:02] INFO     Output log saved to:                              
                              E:\MC-2027\swe-skills-bench\outputs\claude_process
                              \claude\claude-haiku-5-5\batch8\claude_output\clau
                              de_log_junit5-testing_use-agent-true_use-skill-fal
-                             se_20261208_134554.log                            
+                             se_20261209_004153.log                            
                     INFO     Found 1 thinking JSONL file(s) to copy            
                     INFO     Thinking JSONL saved to:                          
                              E:\MC-2027\swe-skills-bench\outputs\claude_process
                              \claude\claude-haiku-5-5\batch8\claude_thinking\cl
                              aude_junit5-testing_use-agent-true_use-skill-false
-                             _20261208_134554.jsonl                            
-                    INFO     Claude Code completed successfully in 177.77s     
+                             _20261209_004153.jsonl                            
+                    INFO     Claude Code completed successfully in 69.33s      
                     INFO     Output length: 0 chars                            
-                    INFO     Claude Code result: success=True, duration=177.77s
+                    INFO     Claude Code result: success=True, duration=69.33s 
                     INFO     Stage transition: interaction -> completed        
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Stage transition: completed -> cleanup            
-[12/08/26 13:49:02] INFO     Container stopped: 82ff42165f48                   
+[12/09/26 00:43:12] INFO     Container stopped: 76b2bba42d4e                   
                     INFO     Container stopped but preserved:                  
                              benchmark_claude_batch8_junit5-testing_use-skill-f
                              alse_use-agent-true_claude-haiku-5-5              
@@ -144,7 +123,7 @@
                              E:\MC-2027\analyze_data\out\eval_skills_runs\junit
                              5-testing__batch8\no_skill\rep0\interact\report_ju
                              nit5-testing_use-agent-true_use-skill-false_202612
-                             08_134551.json                                    
+                             09_004149.json                                    
 
 ============================================================
 BENCHMARK RESULT SUMMARY
@@ -152,6 +131,6 @@ BENCHMARK RESULT SUMMARY
 Skill: junit5-testing
 Status: cleanup
 Success: ✓
-Duration: 191.5s
+Duration: 83.1s
 Iterations: 1
 ============================================================

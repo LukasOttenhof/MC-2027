@@ -1,0 +1,159 @@
+[12/09/26 06:45:11] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\xlsx_
+                             _batch3\natural\rep0\eval\eval_xlsx_use-skill-one_
+                             use-agent-true_20261209_064511.log                
+                    INFO     Starting evaluation for skill: xlsx               
+                    INFO     Loaded configuration from:                        
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\xlsx_
+                             _batch3\natural\rep0\config.yaml                  
+                    INFO     Active batch: batch3                              
+                    INFO     Skill configuration loaded: Excel & Spreadsheet   
+                             Automation                                        
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch3_xlsx_use-skill-one_use-age
+                             nt-true_claude-haiku-5-5                          
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch3_xlsx_use-skill-one_use-age
+                             nt-true_claude-haiku-5-5                          
+                    INFO     Found container:                                  
+                             benchmark_claude_batch3_xlsx_use-skill-one_use-age
+                             nt-true_claude-haiku-5-5 (status: exited)         
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch3_xlsx_use-skill-one_use-age
+                             nt-true_claude-haiku-5-5                          
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 68fc9514d323                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/openpyxl         
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch3         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_xlsx.py -v --tb=short':     
+                             /workspace/tests/test_xlsx.py                     
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch3\test_xlsx
+                             .py (exists: True)                                
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch3\test_xlsx
+                             .py -> /tmp/benchmark_tests/test_xlsx.py          
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 13270 Nov 27  
+                             15:19 /tmp/benchmark_tests/test_xlsx.py           
+                                                                               
+                    INFO     Test file copied successfully: test_xlsx.py       
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch3\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_xlsx.py -v --tb=short   
+                    INFO     Checking/installing pytest...                     
+[12/09/26 06:45:12] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/openpyxl  
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_xlsx.py -v --tb=short   
+                    INFO     Working directory: /workspace/openpyxl            
+                    INFO     Test file check: /tmp/benchmark_tests/test_xlsx.py
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             13270 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_xlsx.py                 
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/openpyxl python -m pytest 
+                             /tmp/benchmark_tests/test_xlsx.py -v --tb=short   
+                             -rs                                               
+[12/09/26 06:45:16] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmpw6f_g7cp_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.64)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.643,                         
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.643,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.6428571428571429,                
+                                   "message": "Tests failed: 9/14 (64.3%),     
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 14,                              
+                                     "passed": 9,                              
+                                     "failed": 5,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "Script failed:",                       
+                                       "1 == 0",                               
+                                       "cannot import name \\'Mapping\\' from  
+                             \\'collections\\'                                 
+                             (/usr/lib/python3.12/collections/__init__.py)\\n')
+                             .returncode",                                     
+                                       "Sheet validation failed:",             
+                                       "'PASS' in ''",                         
+                                       "cannot import name \\'Mapping\\' from  
+                             \\'collections\\'                                 
+                             (/usr/lib/python3.12/collections/__init__.py)\\n')
+                             .stdout",                                         
+                                       "Formula check failed:",                
+                                       "Conditional formatting check failed:", 
+                                       "Chart check failed:"                   
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.643,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_xlsx.py -v --tb=short   
+                             -rs",                                             
+                                     "duration": 3.990868091583252             
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/09/26 06:45:26] INFO     Container stopped: 68fc9514d323                   
+                    INFO     Container removed: 68fc9514d323                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             E:\MC-2027\analyze_data\out\eval_skills_runs\xlsx_
+                             _batch3\natural\rep0\eval\eval_report_xlsx_use-age
+                             nt-true_use-skill-one_20261209_064511.json        
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: xlsx
+Container: benchmark_claude_batch3_xlsx_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 64.30%
+  ✗ L2 unit_test: 64.29%
+============================================================

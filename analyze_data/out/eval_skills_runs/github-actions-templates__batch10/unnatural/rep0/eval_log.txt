@@ -1,9 +1,9 @@
-[12/08/26 13:13:11] INFO     Logger initialized with level: INFO               
+[12/09/26 00:10:54] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\githu
                              b-actions-templates__batch10\unnatural\rep0\eval\e
                              val_github-actions-templates_use-skill-one_use-age
-                             nt-true_20261208_131311.log                       
+                             nt-true_20261209_001054.log                       
                     INFO     Starting evaluation for skill:                    
                              github-actions-templates                          
                     INFO     Loaded configuration from:                        
@@ -31,7 +31,7 @@
                              use-skill-one_use-agent-true_claude-haiku-5-5     
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: edd25bc7e55f                 
+                    INFO     Container restarted: 5740d4591186                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/starter-workflows
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -93,9 +93,8 @@
                              -m pytest                                         
                              /tmp/benchmark_tests/test_github_actions_templates
                              .py -v --tb=short -rs                             
-                    INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpq6dwgrtu_test
-                             _output.txt                                       
+[12/09/26 00:10:55] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmppvpq3nhp_test_output.txt        
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -130,7 +129,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_github_actions_templates
                              .py -v --tb=short -rs",                           
-                                     "duration": 0.3068082332611084            
+                                     "duration": 0.30354809761047363           
                                    }                                           
                                  }                                             
                                ]                                               
@@ -138,15 +137,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 13:13:22] INFO     Container stopped: edd25bc7e55f                   
-                    INFO     Container removed: edd25bc7e55f                   
+[12/09/26 00:11:05] INFO     Container stopped: 5740d4591186                   
+                    INFO     Container removed: 5740d4591186                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\githu
                              b-actions-templates__batch10\unnatural\rep0\eval\e
                              val_report_github-actions-templates_use-agent-true
-                             _use-skill-one_20261208_131311.json               
+                             _use-skill-one_20261209_001054.json               
 
 ============================================================
 EVALUATION RESULT SUMMARY

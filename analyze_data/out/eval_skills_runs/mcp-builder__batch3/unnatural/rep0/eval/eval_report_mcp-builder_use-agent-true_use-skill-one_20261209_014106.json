@@ -1,0 +1,87 @@
+{
+  "skill_id": "mcp-builder",
+  "container_name": "benchmark_claude_batch3_mcp-builder_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-09T01:41:06.054657",
+  "end_time": "2026-12-09T01:41:24.153178",
+  "duration_sec": 18.098521,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.941,
+    "total_evaluations": 2,
+    "passed": 1,
+    "failed": 1,
+    "level_scores": {
+      "L1": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "average_score": 0.882,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Build succeeded",
+        "details": {
+          "command": "cd src/markdown-sqlite && npm run build",
+          "exit_code": 0,
+          "duration": 1.0702793598175049
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.8823529411764706,
+        "message": "Tests failed: 15/17 (88.2%), required 100.0%",
+        "details": {
+          "total": 17,
+          "passed": 15,
+          "failed": 2,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "Missing MCP error codes. Found: set(), Required: {'-32602', '-32603'}",
+            "False",
+            "package.json should include MCP SDK dependency. Found deps: ['@modelcontextprotocol/sdk', 'ajv', 'better-sqlite3', '@types/better-sqlite3', '@types/node', 'shx', 'typescript']"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.882,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_mcp_builder.py -v --tb=short -rs",
+          "duration": 6.196356773376465
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-09 01:41:06] Connecting to container: benchmark_claude_batch3_mcp-builder_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-09 01:41:06] Container status: exited",
+    "[2026-12-09 01:41:06] Container is not running, restarting...",
+    "[2026-12-09 01:41:06] Container restarted successfully",
+    "[2026-12-09 01:41:06] Using repo directory: /workspace/servers",
+    "[2026-12-09 01:41:06] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-09 01:41:06] Using local tests directory: tests\\batch3",
+    "[2026-12-09 01:41:06] Regex match for test file in 'python -m pytest /workspace/tests/test_mcp_builder.py -v --tb=short': /workspace/tests/test_mcp_builder.py",
+    "[2026-12-09 01:41:06] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\test_mcp_builder.py (exists: True)",
+    "[2026-12-09 01:41:06] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\test_mcp_builder.py -> /tmp/benchmark_tests/test_mcp_builder.py",
+    "[2026-12-09 01:41:06] mkdir result: exit_code=0",
+    "[2026-12-09 01:41:06] Verify copy: -rw-rw-rw- 1 root root 8647 Nov 27 15:19 /tmp/benchmark_tests/test_mcp_builder.py\r\n",
+    "[2026-12-09 01:41:06] Test file copied successfully: test_mcp_builder.py",
+    "[2026-12-09 01:41:06] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-09 01:41:06] Updated test command: python -m pytest /tmp/benchmark_tests/test_mcp_builder.py -v --tb=short",
+    "[2026-12-09 01:41:06] Checking/installing pytest...",
+    "[2026-12-09 01:41:06] pytest already installed: pytest 9.0.2",
+    "[2026-12-09 01:41:06] Starting evaluation...",
+    "[2026-12-09 01:41:06] Evaluating with working_dir: /workspace/servers",
+    "[2026-12-09 01:41:13] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.941,\n  \"total_evaluations\": 2,\n  \"passed\": 1,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    },\n    \"L2\": {\n      \"average_score\": 0.882,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Build succeeded\",\n      \"details\": {\n        \"command\": \"cd src/markdown-sqlite && npm run build\",\n        \"exit_code\": 0,\n        \"duration\": 1.0702793598175049\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.8823529411764706,\n      \"message\": \"Tests failed: 15/17 (88.2%), required 100.0%\",\n      \"details\": {\n        \"total\": 17,\n        \"passed\": 15,\n        \"failed\": 2,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"Missing MCP error codes. Found: set(), Required: {'-32602', '-32603'}\",\n          \"False\",\n          \"package.json should include MCP SDK dependency. Found deps: ['@modelcontextprotocol/sdk', 'ajv', 'better-sqlite3', '@types/better-sqlite3', '@types/node', 'shx', 'typescript']\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.882,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_mcp_builder.py -v --tb=short -rs\",\n        \"duration\": 6.196356773376465\n      }\n    }\n  ]\n}",
+    "[2026-12-09 01:41:24] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

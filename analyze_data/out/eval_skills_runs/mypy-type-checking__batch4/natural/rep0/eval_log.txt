@@ -1,9 +1,9 @@
-[12/08/26 14:57:36] INFO     Logger initialized with level: INFO               
+[12/09/26 01:44:27] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mypy-
                              type-checking__batch4\natural\rep0\eval\eval_mypy-
                              type-checking_use-skill-one_use-agent-true_2026120
-                             8_145736.log                                      
+                             9_014427.log                                      
                     INFO     Starting evaluation for skill: mypy-type-checking 
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mypy-
@@ -28,7 +28,7 @@
                              ll-one_use-agent-true_claude-haiku-5-5            
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 85ad99b30f2b                 
+                    INFO     Container restarted: bf978c5dd81d                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/black            
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -44,7 +44,7 @@
                              E:\MC-2027\swe-skills-bench\tests\batch4\test_mypy
                              _type_checking.py ->                              
                              /tmp/benchmark_tests/test_mypy_type_checking.py   
-[12/08/26 14:57:37] INFO     mkdir result: exit_code=0                         
+                    INFO     mkdir result: exit_code=0                         
                     INFO     Verify copy: -rw-rw-rw- 1 root root 19721 Nov 27  
                              15:19                                             
                              /tmp/benchmark_tests/test_mypy_type_checking.py   
@@ -84,9 +84,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_mypy_type_checking.py -v
                              --tb=short -rs                                    
-[12/08/26 14:57:38] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp7mndcayp_test
-                             _output.txt                                       
+[12/09/26 01:44:29] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmppla7r_52_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.79)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -143,7 +142,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_mypy_type_checking.py -v
                              --tb=short -rs",                                  
-                                     "duration": 1.3658525943756104            
+                                     "duration": 1.3713927268981934            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -151,15 +150,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 14:57:48] INFO     Container stopped: 85ad99b30f2b                   
-                    INFO     Container removed: 85ad99b30f2b                   
+[12/09/26 01:44:39] INFO     Container stopped: bf978c5dd81d                   
+                    INFO     Container removed: bf978c5dd81d                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\mypy-
                              type-checking__batch4\natural\rep0\eval\eval_repor
                              t_mypy-type-checking_use-agent-true_use-skill-one_
-                             20261208_145736.json                              
+                             20261209_014427.json                              
 
 ============================================================
 EVALUATION RESULT SUMMARY

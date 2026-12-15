@@ -1,9 +1,9 @@
-[12/08/26 13:01:37] INFO     Logger initialized with level: INFO               
+[12/09/26 00:00:26] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasta
                              pi-patterns__batch10\unnatural\rep0\interact\bench
                              mark_fastapi-patterns_use-skill-one_use-agent-true
-                             _20261208_130137.log                              
+                             _20261209_000026.log                              
                     INFO     Starting benchmark for skill: fastapi-patterns    
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasta
@@ -27,8 +27,8 @@
                     INFO     Creating container:                               
                              benchmark_claude_batch10_fastapi-patterns_use-skil
                              l-one_use-agent-true_claude-haiku-5-5             
-                    INFO     Container created: f0d4f7d0505a                   
-                    INFO     Container started: f0d4f7d0505a                   
+                    INFO     Container created: cf7aee2ec65d                   
+                    INFO     Container started: cf7aee2ec65d                   
                     INFO     Container started successfully                    
                     INFO     Copying Claude config files to container...       
                     INFO     No .credentials.json found; skipping (API key auth
@@ -47,25 +47,25 @@
                              E:\MC-2027\analyze_data\out\eval_skills_runs\skill
                              s\fastapi-patterns__batch10\unnatural\rest-api to 
                              /home/dev/.claude/skills/rest-api                 
-                    INFO     Skills copy completed: 1 files copied, 0 failed   
+[12/09/26 00:00:27] INFO     Skills copy completed: 1 files copied, 0 failed   
                     INFO     Chown skills exit_code=0                          
                     INFO     Cloning repository:                               
                              https://github.com/fastapi/full-stack-fastapi-temp
                              late                                              
                     INFO     Checking/installing Git                           
-[12/08/26 13:01:38] INFO     which git exit code: 0                            
+                    INFO     which git exit code: 0                            
                     INFO     git --version exit code: 0                        
                     INFO     Git is available: git version 2.43.0              
                     INFO     Repository will be cloned to:                     
                              /workspace/full-stack-fastapi-template            
                     INFO     git fetch attempt 1/3 (timeout=1200s)             
-[12/08/26 13:01:39] INFO     Removed repo .claude directories under            
+[12/09/26 00:00:28] INFO     Removed repo .claude directories under            
                              /workspace/full-stack-fastapi-template:           
                              exit_code=0 stdout=None                           
                     INFO     Repository cloned successfully                    
                     INFO     Running 1 environment setup_command(s) in         
                              /workspace/full-stack-fastapi-template            
-[12/08/26 13:01:48] INFO     setup_command exit=0: pip install "fastapi" httpx 
+[12/09/26 00:00:39] INFO     setup_command exit=0: pip install "fastapi" httpx 
                              sqlmodel --break-system-packages                  
                     INFO     ======================= Pre-Process               
                              =======================                           
@@ -100,51 +100,42 @@
 ⠙ [0m 10s] 📥 Processing tool result...                                                             
 ⠹ [0m 15s] 📥 Processing tool result...                                                             
 ⠸ [0m 20s] 📥 Processing tool result...                                                             
-⠼ [0m 25s] 💻 Bash: grep -E 'POSTGRES|DATABASE' ../.env ....                                        
-⠴ [0m 30s] 💻 Bash: grep -E 'POSTGRES|DATABASE' ../.env ....                                        
-⠦ [0m 35s] 💻 Bash: grep -E 'POSTGRES|DATABASE' ../.env ....                                        
-⠧ [0m 40s] 💻 Bash: grep -E 'POSTGRES|DATABASE' ../.env ....                                        
-⠇ [0m 45s] 💻 Bash: ls /tmp/fsvenv/bin | head -30; which ...                                        
+⠼ [0m 25s] 📥 Processing tool result...                                                             
+⠴ [0m 30s] 📥 Processing tool result...                                                             
+⠦ [0m 35s] 📥 Processing tool result...                                                             
+⠧ [0m 40s] 📥 Processing tool result...                                                             
+⠇ [0m 45s] 📥 Processing tool result...                                                             
 ⠏ [0m 50s] 📥 Processing tool result...                                                             
-⠋ [0m 55s] 💻 Bash: grep -n -A12 'dependency-groups\|opti...                                        
+⠋ [0m 55s] 📥 Processing tool result...                                                             
 ⠙ [1m 0s] 📥 Processing tool result...                                                              
 ⠹ [1m 5s] 📥 Processing tool result...                                                              
-⠸ [1m 11s] 📥 Processing tool result...                                                             
+⠸ [1m 10s] 📥 Processing tool result...                                                             
 ⠼ [1m 16s] 📥 Processing tool result...                                                             
 ⠴ [1m 21s] 📥 Processing tool result...                                                             
 ⠦ [1m 26s] 📥 Processing tool result...                                                             
 ⠧ [1m 31s] 📥 Processing tool result...                                                             
-⠇ [1m 36s] 💻 Bash: timeout 280 /tmp/fsvenv/bin/pip insta...                                        
-⠏ [1m 41s] 💻 Bash: B=/tmp/fsvenv/lib/python3.12/site-pac...                                        
-⠋ [1m 46s] 💻 Bash: B=/tmp/fsvenv/lib/python3.12/site-pac...                                        
-⠙ [1m 51s] 💻 Bash: timeout 200 /tmp/fsvenv/bin/alembic u...                                        
-⠹ [1m 56s] 💻 Bash: timeout 200 /tmp/fsvenv/bin/python -c...                                        
-⠸ [2m 1s] 📥 Processing tool result...                                                              
-⠼ [2m 7s] 💻 Bash: timeout 500 /tmp/fsvenv/bin/pytest -q...                                         
-⠴ [2m 12s] 📥 Processing tool result...                                                             
-⠦ [2m 17s] 📥 Processing tool result...                                                             
-✅ Claude Code execution finished (elapsed: 138.3s, exit code: 0)
+✅ Claude Code execution finished (elapsed: 92.2s, exit code: 0)
 ============================================================
 
-[12/08/26 13:04:07] INFO     Output log saved to:                              
+[12/09/26 00:02:11] INFO     Output log saved to:                              
                              E:\MC-2027\swe-skills-bench\outputs\claude_process
                              \claude\claude-haiku-5-5\batch10\claude_output\cla
                              ude_log_fastapi-patterns_use-agent-true_use-skill-
-                             one_20261208_130148.log                           
+                             one_20261209_000039.log                           
                     INFO     Found 1 thinking JSONL file(s) to copy            
                     INFO     Thinking JSONL saved to:                          
                              E:\MC-2027\swe-skills-bench\outputs\claude_process
                              \claude\claude-haiku-5-5\batch10\claude_thinking\c
                              laude_fastapi-patterns_use-agent-true_use-skill-on
-                             e_20261208_130148.jsonl                           
-                    INFO     Claude Code completed successfully in 138.32s     
+                             e_20261209_000039.jsonl                           
+                    INFO     Claude Code completed successfully in 92.16s      
                     INFO     Output length: 0 chars                            
-                    INFO     Claude Code result: success=True, duration=138.32s
+                    INFO     Claude Code result: success=True, duration=92.16s 
                     INFO     Stage transition: interaction -> completed        
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Stage transition: completed -> cleanup            
-[12/08/26 13:04:17] INFO     Container stopped: f0d4f7d0505a                   
+[12/09/26 00:02:21] INFO     Container stopped: cf7aee2ec65d                   
                     INFO     Container stopped but preserved:                  
                              benchmark_claude_batch10_fastapi-patterns_use-skil
                              l-one_use-agent-true_claude-haiku-5-5             
@@ -153,7 +144,7 @@
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasta
                              pi-patterns__batch10\unnatural\rep0\interact\repor
                              t_fastapi-patterns_use-agent-true_use-skill-one_20
-                             261208_130137.json                                
+                             261209_000026.json                                
 
 ============================================================
 BENCHMARK RESULT SUMMARY
@@ -161,6 +152,6 @@ BENCHMARK RESULT SUMMARY
 Skill: fastapi-patterns
 Status: cleanup
 Success: ✓
-Duration: 160.0s
+Duration: 115.3s
 Iterations: 1
 ============================================================

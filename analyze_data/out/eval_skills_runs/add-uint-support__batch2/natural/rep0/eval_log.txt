@@ -1,9 +1,9 @@
-[12/08/26 11:38:55] INFO     Logger initialized with level: INFO               
+[12/08/26 22:13:10] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-u
                              int-support__batch2\natural\rep0\eval\eval_add-uin
-                             t-support_use-skill-one_use-agent-true_20261208_11
-                             3855.log                                          
+                             t-support_use-skill-one_use-agent-true_20261208_22
+                             1310.log                                          
                     INFO     Starting evaluation for skill: add-uint-support   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-u
@@ -28,7 +28,7 @@
                              -one_use-agent-true_claude-haiku-5-5              
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 125ca2101868                 
+[12/08/26 22:13:11] INFO     Container restarted: 148c2532e501                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace                  
                     INFO     _copy_local_test_files: Found 2 evaluation configs
@@ -59,7 +59,7 @@
                              /tmp/benchmark_tests/test_add_uint_support.py -v  
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-[12/08/26 11:38:56] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -69,7 +69,7 @@
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/08/26 11:40:48] INFO     Evaluation result: passed (score: 1.00)           
+[12/08/26 22:20:45] INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
@@ -87,9 +87,8 @@
                              -m pytest                                         
                              /tmp/benchmark_tests/test_add_uint_support.py -v  
                              --tb=short -rs                                    
-[12/08/26 11:40:49] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp05ekee3s_test
-                             _output.txt                                       
+[12/08/26 22:20:47] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmptz2m_rdp_test_output.txt        
                     INFO     Evaluation result: passed (score: 0.74)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -119,7 +118,7 @@
                                      "command": "cd pytorch && MAX_JOBS=4      
                              USE_CUDA=0 python setup.py develop",              
                                      "exit_code": 0,                           
-                                     "duration": 111.9372546672821             
+                                     "duration": 454.28687381744385            
                                    }                                           
                                  },                                            
                                  {                                             
@@ -166,7 +165,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_add_uint_support.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 1.8281242847442627            
+                                     "duration": 1.6550278663635254            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -174,15 +173,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 11:41:00] INFO     Container stopped: 125ca2101868                   
-[12/08/26 11:41:01] INFO     Container removed: 125ca2101868                   
+[12/08/26 22:20:57] INFO     Container stopped: 148c2532e501                   
+[12/08/26 22:20:58] INFO     Container removed: 148c2532e501                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-u
                              int-support__batch2\natural\rep0\eval\eval_report_
                              add-uint-support_use-agent-true_use-skill-one_2026
-                             1208_113855.json                                  
+                             1208_221310.json                                  
 
 ============================================================
 EVALUATION RESULT SUMMARY

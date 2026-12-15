@@ -1,9 +1,9 @@
-[12/08/26 12:41:28] INFO     Logger initialized with level: INFO               
+[12/08/26 23:17:12] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\distr
                              ibuted-tracing__batch5\unnatural\rep0\eval\eval_di
                              stributed-tracing_use-skill-one_use-agent-true_202
-                             61208_124128.log                                  
+                             61208_231712.log                                  
                     INFO     Starting evaluation for skill: distributed-tracing
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\distr
@@ -29,7 +29,7 @@
                              ill-one_use-agent-true_claude-haiku-5-5           
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: b4fd763cf2cb                 
+                    INFO     Container restarted: 3611a14ec211                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory:                             
                              /workspace/opentelemetry-collector                
@@ -46,7 +46,7 @@
                              E:\MC-2027\swe-skills-bench\tests\batch5\test_dist
                              ributed_tracing.py ->                             
                              /tmp/benchmark_tests/test_distributed_tracing.py  
-                    INFO     mkdir result: exit_code=0                         
+[12/08/26 23:17:13] INFO     mkdir result: exit_code=0                         
                     INFO     Verify copy: -rw-rw-rw- 1 root root 6716 Nov 27   
                              15:19                                             
                              /tmp/benchmark_tests/test_distributed_tracing.py  
@@ -72,7 +72,7 @@
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/08/26 12:41:30] INFO     Evaluation result: passed (score: 1.00)           
+[12/08/26 23:17:15] INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
@@ -93,8 +93,7 @@
                              /tmp/benchmark_tests/test_distributed_tracing.py  
                              -v --tb=short -rs                                 
                     INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpqeuuykvc_test
-                             _output.txt                                       
+                             E:\MC-2027\tmp\tmpz13p6j6i_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.90)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -123,7 +122,7 @@
                                    "details": {                                
                                      "command": "go build ./...",              
                                      "exit_code": 0,                           
-                                     "duration": 1.8138327598571777            
+                                     "duration": 1.8654563426971436            
                                    }                                           
                                  },                                            
                                  {                                             
@@ -161,7 +160,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_distributed_tracing.py  
                              -v --tb=short -rs",                               
-                                     "duration": 0.37131166458129883           
+                                     "duration": 0.3753197193145752            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -169,15 +168,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 12:41:40] INFO     Container stopped: b4fd763cf2cb                   
-[12/08/26 12:41:41] INFO     Container removed: b4fd763cf2cb                   
+[12/08/26 23:17:25] INFO     Container stopped: 3611a14ec211                   
+[12/08/26 23:17:26] INFO     Container removed: 3611a14ec211                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\distr
                              ibuted-tracing__batch5\unnatural\rep0\eval\eval_re
                              port_distributed-tracing_use-agent-true_use-skill-
-                             one_20261208_124128.json                          
+                             one_20261208_231712.json                          
 
 ============================================================
 EVALUATION RESULT SUMMARY

@@ -1,8 +1,5 @@
 {
   "restrictions": {
-    "allow_connector_file_downloads": {
-      "allowed": false
-    },
     "allow_computer_use": {
       "allowed": true
     },

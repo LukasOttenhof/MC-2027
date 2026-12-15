@@ -1,9 +1,9 @@
-[12/08/26 11:58:23] INFO     Logger initialized with level: INFO               
+[12/08/26 22:41:02] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\async
                              io-patterns__batch2\natural\rep0\eval\eval_asyncio
-                             -patterns_use-skill-one_use-agent-true_20261208_11
-                             5823.log                                          
+                             -patterns_use-skill-one_use-agent-true_20261208_22
+                             4102.log                                          
                     INFO     Starting evaluation for skill: asyncio-patterns   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\async
@@ -28,7 +28,7 @@
                              -one_use-agent-true_claude-haiku-5-5              
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 40aaade07d82                 
+                    INFO     Container restarted: 981dc56e6292                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/aiohttp          
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -59,7 +59,7 @@
                              /tmp/benchmark_tests/test_asyncio_patterns.py -v  
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-[12/08/26 11:58:24] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -84,9 +84,8 @@
                              SWE_REPO_DIR=/workspace/aiohttp python -m pytest  
                              /tmp/benchmark_tests/test_asyncio_patterns.py -v  
                              --tb=short -rs                                    
-[12/08/26 11:58:25] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpi3m8d26r_test
-                             _output.txt                                       
+[12/08/26 22:41:03] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmpaky91scf_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.14)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -134,7 +133,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_asyncio_patterns.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 0.9272863864898682            
+                                     "duration": 0.9541003704071045            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -142,15 +141,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 11:58:35] INFO     Container stopped: 40aaade07d82                   
-                    INFO     Container removed: 40aaade07d82                   
+[12/08/26 22:41:13] INFO     Container stopped: 981dc56e6292                   
+                    INFO     Container removed: 981dc56e6292                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\async
                              io-patterns__batch2\natural\rep0\eval\eval_report_
                              asyncio-patterns_use-agent-true_use-skill-one_2026
-                             1208_115823.json                                  
+                             1208_224102.json                                  
 
 ============================================================
 EVALUATION RESULT SUMMARY

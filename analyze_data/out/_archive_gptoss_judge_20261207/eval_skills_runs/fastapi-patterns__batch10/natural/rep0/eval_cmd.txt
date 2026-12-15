@@ -1,1 +1,0 @@
-c:\Python313\python.exe eval.py -s fastapi-patterns --config E:\MC-2027\analyze_data\out\eval_skills_runs\fastapi-patterns__batch10\natural\rep0\config.yaml --skill-mode one -o E:\MC-2027\analyze_data\out\eval_skills_runs\fastapi-patterns__batch10\natural\rep0\eval --clean-container

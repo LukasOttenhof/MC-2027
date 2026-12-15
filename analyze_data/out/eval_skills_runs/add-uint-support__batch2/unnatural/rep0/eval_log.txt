@@ -1,9 +1,9 @@
-[12/08/26 11:47:36] INFO     Logger initialized with level: INFO               
+[12/08/26 22:28:01] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-u
                              int-support__batch2\unnatural\rep0\eval\eval_add-u
                              int-support_use-skill-one_use-agent-true_20261208_
-                             114736.log                                        
+                             222801.log                                        
                     INFO     Starting evaluation for skill: add-uint-support   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-u
@@ -28,7 +28,7 @@
                              -one_use-agent-true_claude-haiku-5-5              
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/08/26 11:47:37] INFO     Container restarted: 9e8ef708e8f0                 
+                    INFO     Container restarted: e24036b02d0c                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace                  
                     INFO     _copy_local_test_files: Found 2 evaluation configs
@@ -69,7 +69,7 @@
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/08/26 11:54:31] INFO     Evaluation result: passed (score: 1.00)           
+[12/08/26 22:35:53] INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
@@ -87,9 +87,8 @@
                              -m pytest                                         
                              /tmp/benchmark_tests/test_add_uint_support.py -v  
                              --tb=short -rs                                    
-[12/08/26 11:54:33] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpf0wnnbsi_test
-                             _output.txt                                       
+[12/08/26 22:35:54] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmpmmwdu8a4_test_output.txt        
                     INFO     Evaluation result: passed (score: 0.74)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -119,7 +118,7 @@
                                      "command": "cd pytorch && MAX_JOBS=4      
                              USE_CUDA=0 python setup.py develop",              
                                      "exit_code": 0,                           
-                                     "duration": 414.6063823699951             
+                                     "duration": 471.4523677825928             
                                    }                                           
                                  },                                            
                                  {                                             
@@ -166,7 +165,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_add_uint_support.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 1.8046882152557373            
+                                     "duration": 1.626577615737915             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -174,15 +173,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 11:54:44] INFO     Container stopped: 9e8ef708e8f0                   
-                    INFO     Container removed: 9e8ef708e8f0                   
+[12/08/26 22:36:05] INFO     Container stopped: e24036b02d0c                   
+                    INFO     Container removed: e24036b02d0c                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-u
                              int-support__batch2\unnatural\rep0\eval\eval_repor
                              t_add-uint-support_use-agent-true_use-skill-one_20
-                             261208_114736.json                                
+                             261208_222801.json                                
 
 ============================================================
 EVALUATION RESULT SUMMARY

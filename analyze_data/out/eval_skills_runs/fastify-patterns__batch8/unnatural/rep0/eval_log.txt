@@ -1,9 +1,9 @@
-[12/08/26 13:08:05] INFO     Logger initialized with level: INFO               
+[12/09/26 00:06:05] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasti
                              fy-patterns__batch8\unnatural\rep0\eval\eval_fasti
-                             fy-patterns_use-skill-one_use-agent-true_20261208_
-                             130805.log                                        
+                             fy-patterns_use-skill-one_use-agent-true_20261209_
+                             000605.log                                        
                     INFO     Starting evaluation for skill: fastify-patterns   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasti
@@ -28,7 +28,7 @@
                              -one_use-agent-true_claude-haiku-5-5              
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 54063bb31a89                 
+                    INFO     Container restarted: e36f0f067199                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/fastify          
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -84,9 +84,8 @@
                              SWE_REPO_DIR=/workspace/fastify python -m pytest  
                              /tmp/benchmark_tests/test_fastify_patterns.py -v  
                              --tb=short -rs                                    
-[12/08/26 13:08:07] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpng3ufvao_test
-                             _output.txt                                       
+[12/09/26 00:06:07] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmpavagxl14_test_output.txt        
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -121,7 +120,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_fastify_patterns.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 2.044733762741089             
+                                     "duration": 1.9755849838256836            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -129,15 +128,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 13:08:18] INFO     Container stopped: 54063bb31a89                   
-                    INFO     Container removed: 54063bb31a89                   
+[12/09/26 00:06:17] INFO     Container stopped: e36f0f067199                   
+[12/09/26 00:06:18] INFO     Container removed: e36f0f067199                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasti
                              fy-patterns__batch8\unnatural\rep0\eval\eval_repor
                              t_fastify-patterns_use-agent-true_use-skill-one_20
-                             261208_130805.json                                
+                             261209_000605.json                                
 
 ============================================================
 EVALUATION RESULT SUMMARY

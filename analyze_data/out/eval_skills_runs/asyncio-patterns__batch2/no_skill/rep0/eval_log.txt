@@ -1,9 +1,9 @@
-[12/08/26 11:56:27] INFO     Logger initialized with level: INFO               
-                    INFO     Log file:                                         
+[12/08/26 22:38:27] INFO     Logger initialized with level: INFO               
+[12/08/26 22:38:28] INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\async
                              io-patterns__batch2\no_skill\rep0\eval\eval_asynci
                              o-patterns_use-skill-false_use-agent-true_20261208
-                             _115627.log                                       
+                             _223827.log                                       
                     INFO     Starting evaluation for skill: asyncio-patterns   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\async
@@ -28,7 +28,7 @@
                              -false_use-agent-true_claude-haiku-5-5            
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/08/26 11:56:28] INFO     Container restarted: 192ace0da0f0                 
+                    INFO     Container restarted: ad17206ac02a                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/aiohttp          
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -84,9 +84,8 @@
                              SWE_REPO_DIR=/workspace/aiohttp python -m pytest  
                              /tmp/benchmark_tests/test_asyncio_patterns.py -v  
                              --tb=short -rs                                    
-[12/08/26 11:56:29] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpbc_8qy4d_test
-                             _output.txt                                       
+[12/08/26 22:38:29] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmpghwonj6i_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.14)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -134,7 +133,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_asyncio_patterns.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 1.0140509605407715            
+                                     "duration": 0.9489402770996094            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -142,15 +141,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 11:56:39] INFO     Container stopped: 192ace0da0f0                   
-                    INFO     Container removed: 192ace0da0f0                   
+[12/08/26 22:38:39] INFO     Container stopped: ad17206ac02a                   
+                    INFO     Container removed: ad17206ac02a                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\async
                              io-patterns__batch2\no_skill\rep0\eval\eval_report
                              _asyncio-patterns_use-agent-true_use-skill-false_2
-                             0261208_115627.json                               
+                             0261208_223827.json                               
 
 ============================================================
 EVALUATION RESULT SUMMARY

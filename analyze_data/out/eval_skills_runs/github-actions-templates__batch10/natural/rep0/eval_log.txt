@@ -1,9 +1,9 @@
-[12/08/26 13:11:50] INFO     Logger initialized with level: INFO               
+[12/09/26 00:09:13] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\githu
                              b-actions-templates__batch10\natural\rep0\eval\eva
                              l_github-actions-templates_use-skill-one_use-agent
-                             -true_20261208_131150.log                         
+                             -true_20261209_000913.log                         
                     INFO     Starting evaluation for skill:                    
                              github-actions-templates                          
                     INFO     Loaded configuration from:                        
@@ -31,7 +31,7 @@
                              use-skill-one_use-agent-true_claude-haiku-5-5     
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: dae3876bddf4                 
+[12/09/26 00:09:14] INFO     Container restarted: 1b414a0d1282                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/starter-workflows
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -49,7 +49,7 @@
                              /tmp/benchmark_tests/test_github_actions_templates
                              .py                                               
                     INFO     mkdir result: exit_code=0                         
-[12/08/26 13:11:51] INFO     Verify copy: -rw-rw-rw- 1 root root 9227 Nov 27   
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 9227 Nov 27   
                              15:19                                             
                              /tmp/benchmark_tests/test_github_actions_templates
                              .py                                               
@@ -94,8 +94,7 @@
                              /tmp/benchmark_tests/test_github_actions_templates
                              .py -v --tb=short -rs                             
                     INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpw3gu60oe_test
-                             _output.txt                                       
+                             E:\MC-2027\tmp\tmpv92uluan_test_output.txt        
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -130,7 +129,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_github_actions_templates
                              .py -v --tb=short -rs",                           
-                                     "duration": 0.32197117805480957           
+                                     "duration": 0.2997126579284668            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -138,15 +137,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 13:12:01] INFO     Container stopped: dae3876bddf4                   
-                    INFO     Container removed: dae3876bddf4                   
+[12/09/26 00:09:24] INFO     Container stopped: 1b414a0d1282                   
+                    INFO     Container removed: 1b414a0d1282                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\githu
                              b-actions-templates__batch10\natural\rep0\eval\eva
                              l_report_github-actions-templates_use-agent-true_u
-                             se-skill-one_20261208_131150.json                 
+                             se-skill-one_20261209_000913.json                 
 
 ============================================================
 EVALUATION RESULT SUMMARY

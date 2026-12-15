@@ -1,9 +1,9 @@
-[12/08/26 15:17:13] INFO     Logger initialized with level: INFO               
+[12/09/26 02:02:54] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\promp
                              t-engineering-patterns__batch7\no_skill\rep0\eval\
                              eval_prompt-engineering-patterns_use-skill-false_u
-                             se-agent-true_20261208_151713.log                 
+                             se-agent-true_20261209_020254.log                 
                     INFO     Starting evaluation for skill:                    
                              prompt-engineering-patterns                       
                     INFO     Loaded configuration from:                        
@@ -31,7 +31,7 @@
                              s_use-skill-false_use-agent-true_claude-haiku-5-5 
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 459cbb3c31de                 
+                    INFO     Container restarted: ce6ce6735dc2                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/langchain        
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -49,7 +49,7 @@
                              pt_engineering_patterns.py ->                     
                              /tmp/benchmark_tests/test_prompt_engineering_patte
                              rns.py                                            
-[12/08/26 15:17:14] INFO     mkdir result: exit_code=0                         
+                    INFO     mkdir result: exit_code=0                         
                     INFO     Verify copy: -rw-rw-rw- 1 root root 8470 Nov 27   
                              15:19                                             
                              /tmp/benchmark_tests/test_prompt_engineering_patte
@@ -92,9 +92,8 @@
                              SWE_REPO_DIR=/workspace/langchain python -m pytest
                              /tmp/benchmark_tests/test_prompt_engineering_patte
                              rns.py -v --tb=short -rs                          
-                    INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp9az5qcnw_test
-                             _output.txt                                       
+[12/09/26 02:02:55] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmp22o2_yz7_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.05)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -150,7 +149,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_prompt_engineering_patte
                              rns.py -v --tb=short -rs",                        
-                                     "duration": 0.5791866779327393            
+                                     "duration": 0.568854808807373             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -158,15 +157,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 15:17:25] INFO     Container stopped: 459cbb3c31de                   
-                    INFO     Container removed: 459cbb3c31de                   
+[12/09/26 02:03:05] INFO     Container stopped: ce6ce6735dc2                   
+                    INFO     Container removed: ce6ce6735dc2                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\promp
                              t-engineering-patterns__batch7\no_skill\rep0\eval\
                              eval_report_prompt-engineering-patterns_use-agent-
-                             true_use-skill-false_20261208_151713.json         
+                             true_use-skill-false_20261209_020254.json         
 
 ============================================================
 EVALUATION RESULT SUMMARY

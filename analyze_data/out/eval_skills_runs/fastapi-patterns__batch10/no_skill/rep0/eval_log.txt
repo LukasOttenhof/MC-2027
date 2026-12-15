@@ -1,9 +1,9 @@
-[12/08/26 12:58:21] INFO     Logger initialized with level: INFO               
+[12/08/26 23:57:20] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasta
                              pi-patterns__batch10\no_skill\rep0\eval\eval_fasta
                              pi-patterns_use-skill-false_use-agent-true_2026120
-                             8_125821.log                                      
+                             8_235720.log                                      
                     INFO     Starting evaluation for skill: fastapi-patterns   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasta
@@ -28,7 +28,7 @@
                              l-false_use-agent-true_claude-haiku-5-5           
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 9b9c86256f46                 
+                    INFO     Container restarted: bacf74460706                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory:                             
                              /workspace/full-stack-fastapi-template            
@@ -66,7 +66,7 @@
                     INFO     Starting evaluation...                            
                     INFO     Evaluating with working_dir:                      
                              /workspace/full-stack-fastapi-template            
-[12/08/26 12:58:22] INFO     Starting evaluation                               
+                    INFO     Starting evaluation                               
                     INFO     Loaded evaluation configs from: environment       
                              (count=1)                                         
                     INFO     Running evaluation: L2 - unit_test                
@@ -88,9 +88,8 @@
                              e python -m pytest                                
                              /tmp/benchmark_tests/test_fastapi_patterns.py -v  
                              --tb=short -rs                                    
-[12/08/26 12:58:26] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpnxqa4xpi_test
-                             _output.txt                                       
+[12/08/26 23:57:25] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmprv9tsh3m_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.13)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -130,7 +129,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_fastapi_patterns.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 4.841481447219849             
+                                     "duration": 4.756414413452148             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -138,15 +137,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 12:58:37] INFO     Container stopped: 9b9c86256f46                   
-                    INFO     Container removed: 9b9c86256f46                   
+[12/08/26 23:57:35] INFO     Container stopped: bacf74460706                   
+[12/08/26 23:57:36] INFO     Container removed: bacf74460706                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasta
                              pi-patterns__batch10\no_skill\rep0\eval\eval_repor
                              t_fastapi-patterns_use-agent-true_use-skill-false_
-                             20261208_125821.json                              
+                             20261208_235720.json                              
 
 ============================================================
 EVALUATION RESULT SUMMARY

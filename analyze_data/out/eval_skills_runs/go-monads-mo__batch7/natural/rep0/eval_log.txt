@@ -1,8 +1,8 @@
-[12/08/26 13:30:18] INFO     Logger initialized with level: INFO               
+[12/09/26 00:27:32] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-mo
                              nads-mo__batch7\natural\rep0\eval\eval_go-monads-m
-                             o_use-skill-one_use-agent-true_20261208_133018.log
+                             o_use-skill-one_use-agent-true_20261209_002732.log
                     INFO     Starting evaluation for skill: go-monads-mo       
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-mo
@@ -26,7 +26,7 @@
                              _use-agent-true_claude-haiku-5-5                  
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/08/26 13:30:19] INFO     Container restarted: 038a29cca748                 
+                    INFO     Container restarted: 93ef2d25fc3b                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/mo               
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -80,9 +80,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_go_monads_mo.py -v      
                              --tb=short -rs                                    
-[12/08/26 13:30:38] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp7ytc98fs_test
-                             _output.txt                                       
+[12/09/26 00:27:51] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmp3t6z3fhc_test_output.txt        
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -117,7 +116,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_go_monads_mo.py -v      
                              --tb=short -rs",                                  
-                                     "duration": 18.846809148788452            
+                                     "duration": 18.644500494003296            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -125,15 +124,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 13:30:48] INFO     Container stopped: 038a29cca748                   
-                    INFO     Container removed: 038a29cca748                   
+[12/09/26 00:28:01] INFO     Container stopped: 93ef2d25fc3b                   
+                    INFO     Container removed: 93ef2d25fc3b                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-mo
                              nads-mo__batch7\natural\rep0\eval\eval_report_go-m
-                             onads-mo_use-agent-true_use-skill-one_20261208_133
-                             018.json                                          
+                             onads-mo_use-agent-true_use-skill-one_20261209_002
+                             732.json                                          
 
 ============================================================
 EVALUATION RESULT SUMMARY

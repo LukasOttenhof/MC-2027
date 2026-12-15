@@ -1,0 +1,78 @@
+{
+  "skill_id": "trpc-patterns",
+  "container_name": "benchmark_claude_batch1_trpc-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-09T05:58:37.921873",
+  "end_time": "2026-12-09T05:59:02.840024",
+  "duration_sec": 24.918151,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.5,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.5,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.5,
+        "message": "Tests failed: 6/12 (50.0%), required 100.0%",
+        "details": {
+          "total": 12,
+          "passed": 6,
+          "failed": 6,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "acceptance suite must have >= 12 passing cases, saw 1.",
+            "1 >= 12",
+            "independent driver 'indep_unauth' failed.",
+            "Class constructor MembershipStore cannot be invoked without 'new'",
+            "1 == 0",
+            "\\x1b[22m: Class constructor MembershipStore cannot be invoked without 'new'\\x1b[39m\\n\\x1b[36m \\x1b[2m❯\\x1b[22m makeStore server/__indep_helpers.ts:\\x1b[2m24:24\\x1b[22m\\x1b[39m\\n    \\x1b[90m 22| \\x1b[3",
+            "independent driver 'indep_validation' failed.",
+            "independent driver 'indep_valid_role' failed.",
+            "independent driver 'indep_public' failed.",
+            "independent driver 'indep_isolation' failed."
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.5,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_trpc_patterns.py -v --tb=short -rs",
+          "duration": 9.831217527389526
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-09 05:58:37] Connecting to container: benchmark_claude_batch1_trpc-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-09 05:58:37] Container status: exited",
+    "[2026-12-09 05:58:37] Container is not running, restarting...",
+    "[2026-12-09 05:58:38] Container restarted successfully",
+    "[2026-12-09 05:58:38] Using repo directory: /workspace/trpc",
+    "[2026-12-09 05:58:38] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-09 05:58:38] Using local tests directory: tests\\batch1",
+    "[2026-12-09 05:58:38] Regex match for test file in 'python -m pytest /workspace/tests/test_trpc_patterns.py -v --tb=short': /workspace/tests/test_trpc_patterns.py",
+    "[2026-12-09 05:58:38] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\test_trpc_patterns.py (exists: True)",
+    "[2026-12-09 05:58:38] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\test_trpc_patterns.py -> /tmp/benchmark_tests/test_trpc_patterns.py",
+    "[2026-12-09 05:58:38] mkdir result: exit_code=0",
+    "[2026-12-09 05:58:38] Verify copy: -rw-rw-rw- 1 root root 26926 Nov 27 15:19 /tmp/benchmark_tests/test_trpc_patterns.py\r\n",
+    "[2026-12-09 05:58:38] Test file copied successfully: test_trpc_patterns.py",
+    "[2026-12-09 05:58:38] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch1\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-09 05:58:38] Updated test command: python -m pytest /tmp/benchmark_tests/test_trpc_patterns.py -v --tb=short",
+    "[2026-12-09 05:58:38] Checking/installing pytest...",
+    "[2026-12-09 05:58:38] pytest already installed: pytest 9.2.0",
+    "[2026-12-09 05:58:38] Starting evaluation...",
+    "[2026-12-09 05:58:38] Evaluating with working_dir: /workspace/trpc",
+    "[2026-12-09 05:58:48] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.5,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.5,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.5,\n      \"message\": \"Tests failed: 6/12 (50.0%), required 100.0%\",\n      \"details\": {\n        \"total\": 12,\n        \"passed\": 6,\n        \"failed\": 6,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"acceptance suite must have >= 12 passing cases, saw 1.\",\n          \"1 >= 12\",\n          \"independent driver 'indep_unauth' failed.\",\n          \"Class constructor MembershipStore cannot be invoked without 'new'\",\n          \"1 == 0\",\n          \"\\\\x1b[22m: Class constructor MembershipStore cannot be invoked without 'new'\\\\x1b[39m\\\\n\\\\x1b[36m \\\\x1b[2m\\u276f\\\\x1b[22m makeStore server/__indep_helpers.ts:\\\\x1b[2m24:24\\\\x1b[22m\\\\x1b[39m\\\\n    \\\\x1b[90m 22| \\\\x1b[3\",\n          \"independent driver 'indep_validation' failed.\",\n          \"independent driver 'indep_valid_role' failed.\",\n          \"independent driver 'indep_public' failed.\",\n          \"independent driver 'indep_isolation' failed.\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.5,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_trpc_patterns.py -v --tb=short -rs\",\n        \"duration\": 9.831217527389526\n      }\n    }\n  ]\n}",
+    "[2026-12-09 05:59:02] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

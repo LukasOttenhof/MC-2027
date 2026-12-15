@@ -1,8 +1,8 @@
-[12/08/26 13:52:49] INFO     Logger initialized with level: INFO               
+[12/09/26 00:50:18] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\junit
                              5-testing__batch8\natural\rep0\eval\eval_junit5-te
-                             sting_use-skill-one_use-agent-true_20261208_135249
+                             sting_use-skill-one_use-agent-true_20261209_005018
                              .log                                              
                     INFO     Starting evaluation for skill: junit5-testing     
                     INFO     Loaded configuration from:                        
@@ -28,7 +28,7 @@
                              ne_use-agent-true_claude-haiku-5-5                
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 3e7dd6b777a7                 
+                    INFO     Container restarted: 6a87eb195bc5                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/junit5           
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -63,7 +63,7 @@
                              ========================                          
                     INFO     Starting evaluation...                            
                     INFO     Evaluating with working_dir: /workspace/junit5    
-                    INFO     Starting evaluation                               
+[12/09/26 00:50:19] INFO     Starting evaluation                               
                     INFO     Loaded evaluation configs from: environment       
                              (count=1)                                         
                     INFO     Running evaluation: L2 - unit_test                
@@ -83,9 +83,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_junit5_testing.py -v    
                              --tb=short -rs                                    
-[12/08/26 13:52:52] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpnflqw4a3_test
-                             _output.txt                                       
+[12/09/26 00:50:22] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmpracrw5lv_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.50)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -116,14 +115,13 @@
                                      "errors": 0,                              
                                      "failed_tests": [],                       
                                      "skip_error_reasons": [                   
-                                       "agent suite must assert                
-                             PreconditionViolationException for the            
-                             precondition cases",                              
-                                       "'PreconditionViolationException' in    
-                             '/*\\n * Copyright 2015-2026 the original author  
-                             or authors.\\n *\\n * All rights reserved. This   
-                             program and the accompanying materials are\\n *   
-                             made available under th",                         
+                                       "agent suite must use assertThrows to   
+                             verify precondition failures",                    
+                                       "'assertThrows' in '/*\\n * Copyright   
+                             2015-2026 the original author or authors.\\n *\\n 
+                             * All rights reserved. This program and the       
+                             accompanying materials are\\n * made available    
+                             under the terms of the Ecl",                      
                                        "no JUnit XML report produced for       
                              StringPadLeftTests.",                             
                                        "{}",                                   
@@ -141,7 +139,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_junit5_testing.py -v    
                              --tb=short -rs",                                  
-                                     "duration": 3.1280276775360107            
+                                     "duration": 3.219829559326172             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -149,15 +147,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 13:53:02] INFO     Container stopped: 3e7dd6b777a7                   
-                    INFO     Container removed: 3e7dd6b777a7                   
-[12/08/26 13:53:03] INFO     Cleanup completed                                 
+[12/09/26 00:50:32] INFO     Container stopped: 6a87eb195bc5                   
+[12/09/26 00:50:33] INFO     Container removed: 6a87eb195bc5                   
+                    INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\junit
                              5-testing__batch8\natural\rep0\eval\eval_report_ju
-                             nit5-testing_use-agent-true_use-skill-one_20261208
-                             _135249.json                                      
+                             nit5-testing_use-agent-true_use-skill-one_20261209
+                             _005018.json                                      
 
 ============================================================
 EVALUATION RESULT SUMMARY

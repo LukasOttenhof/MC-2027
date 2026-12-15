@@ -1,9 +1,9 @@
-[12/08/26 10:20:03] INFO     Logger initialized with level: INFO               
+[12/08/26 21:44:47] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-m
                              alli-schemas__batch2\natural\rep0\eval\eval_add-ma
                              lli-schemas_use-skill-one_use-agent-true_20261208_
-                             102003.log                                        
+                             214447.log                                        
                     INFO     Starting evaluation for skill: add-malli-schemas  
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-m
@@ -29,7 +29,7 @@
                              l-one_use-agent-true_claude-haiku-5-5             
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 2a3a5b80339d                 
+                    INFO     Container restarted: 7a031864cf84                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/metabase         
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -85,9 +85,8 @@
                              SWE_REPO_DIR=/workspace/metabase python -m pytest 
                              /tmp/benchmark_tests/test_add_malli_schemas.py -v 
                              --tb=short -rs                                    
-[12/08/26 10:20:04] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpmnqcvebz_test
-                             _output.txt                                       
+                    INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmpgqf3kfzh_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.00)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -136,7 +135,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_add_malli_schemas.py -v 
                              --tb=short -rs",                                  
-                                     "duration": 0.3054029941558838            
+                                     "duration": 0.32533812522888184           
                                    }                                           
                                  }                                             
                                ]                                               
@@ -144,15 +143,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 10:20:14] INFO     Container stopped: 2a3a5b80339d                   
-                    INFO     Container removed: 2a3a5b80339d                   
+[12/08/26 21:44:57] INFO     Container stopped: 7a031864cf84                   
+[12/08/26 21:44:58] INFO     Container removed: 7a031864cf84                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-m
                              alli-schemas__batch2\natural\rep0\eval\eval_report
                              _add-malli-schemas_use-agent-true_use-skill-one_20
-                             261208_102003.json                                
+                             261208_214447.json                                
 
 ============================================================
 EVALUATION RESULT SUMMARY

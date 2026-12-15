@@ -1,0 +1,83 @@
+{
+  "skill_id": "terraform-testing",
+  "container_name": "benchmark_claude_batch5_terraform-testing_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-09T05:48:27.646780",
+  "end_time": "2026-12-09T05:48:38.543046",
+  "duration_sec": 10.896266,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.0,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.0,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.0,
+        "message": "Tests failed: 0/14 (0.0%), required 100.0%",
+        "details": {
+          "total": 14,
+          "passed": 0,
+          "failed": 0,
+          "skipped": 14,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "test_terraform_testing.py:191: terraform/opentofu binary not found",
+            "test_terraform_testing.py:197: terraform/opentofu binary not found",
+            "test_terraform_testing.py:203: terraform/opentofu binary not found",
+            "test_terraform_testing.py:222: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:248: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:269: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:298: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:322: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:351: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:389: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:428: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:458: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:484: terraform/opentofu binary not found in container",
+            "test_terraform_testing.py:513: terraform/opentofu binary not found in container",
+            "[  7%]"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.0,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_terraform_testing.py -v --tb=short -rs",
+          "duration": 0.2646043300628662
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-09 05:48:27] Connecting to container: benchmark_claude_batch5_terraform-testing_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-09 05:48:27] Container status: exited",
+    "[2026-12-09 05:48:27] Container is not running, restarting...",
+    "[2026-12-09 05:48:27] Container restarted successfully",
+    "[2026-12-09 05:48:27] Using repo directory: /workspace/terraform-aws-vpc",
+    "[2026-12-09 05:48:27] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-09 05:48:27] Using local tests directory: tests\\batch5",
+    "[2026-12-09 05:48:27] Regex match for test file in 'python -m pytest /workspace/tests/test_terraform_testing.py -v --tb=short': /workspace/tests/test_terraform_testing.py",
+    "[2026-12-09 05:48:27] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_terraform_testing.py (exists: True)",
+    "[2026-12-09 05:48:27] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_terraform_testing.py -> /tmp/benchmark_tests/test_terraform_testing.py",
+    "[2026-12-09 05:48:27] mkdir result: exit_code=0",
+    "[2026-12-09 05:48:27] Verify copy: -rw-rw-rw- 1 root root 20625 Nov 27 15:19 /tmp/benchmark_tests/test_terraform_testing.py\r\n",
+    "[2026-12-09 05:48:27] Test file copied successfully: test_terraform_testing.py",
+    "[2026-12-09 05:48:27] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-09 05:48:27] Updated test command: python -m pytest /tmp/benchmark_tests/test_terraform_testing.py -v --tb=short",
+    "[2026-12-09 05:48:27] Checking/installing pytest...",
+    "[2026-12-09 05:48:27] pytest already installed: pytest 9.0.2",
+    "[2026-12-09 05:48:27] Starting evaluation...",
+    "[2026-12-09 05:48:27] Evaluating with working_dir: /workspace/terraform-aws-vpc",
+    "[2026-12-09 05:48:28] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.0,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.0,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.0,\n      \"message\": \"Tests failed: 0/14 (0.0%), required 100.0%\",\n      \"details\": {\n        \"total\": 14,\n        \"passed\": 0,\n        \"failed\": 0,\n        \"skipped\": 14,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"test_terraform_testing.py:191: terraform/opentofu binary not found\",\n          \"test_terraform_testing.py:197: terraform/opentofu binary not found\",\n          \"test_terraform_testing.py:203: terraform/opentofu binary not found\",\n          \"test_terraform_testing.py:222: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:248: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:269: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:298: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:322: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:351: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:389: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:428: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:458: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:484: terraform/opentofu binary not found in container\",\n          \"test_terraform_testing.py:513: terraform/opentofu binary not found in container\",\n          \"[  7%]\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.0,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_terraform_testing.py -v --tb=short -rs\",\n        \"duration\": 0.2646043300628662\n      }\n    }\n  ]\n}",
+    "[2026-12-09 05:48:38] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

@@ -7,8 +7,8 @@ cross-entropy (CE, bits per token; **higher = less natural**) of each skill's **
 |---|---|
 | `collect_data/collect_readme.ipynb` | READMEs of the sample repos (`collect_data/readme_files/`) |
 | `analyze_data/naturalness.ipynb` | first-version mining; CE of READMEs, current skills, first versions (`out/naturalness_*.csv`) |
-| `analyze_data/rq1.ipynb` | agent vs human, README baseline, spread, skill type (`out/rq1_*.csv`) |
-| `analyze_data/rq2.ipynb` | naturalness and editing (`out/rq2_*.csv`) |
+| `analyze_data/naturalness_correlation_spread.ipynb` | agent vs human, README baseline, spread, skill type (`out/rq1_*.csv`) |
+| `analyze_data/naturalness_correlation_edits.ipynb` | naturalness and editing (`out/rq2_*.csv`) |
 
 ## Sample
 
@@ -206,7 +206,7 @@ The least natural quartile is edited slightly less often without controls. The d
 
 ## Between vs within category
 
-`rq1.ipynb`, last cells; outputs `out/rq1_between_within_*.csv`, `out/fig_between_within_near.png`, `out/fig_between_within_exact.png`.
+`naturalness_correlation_spread.ipynb`, last cells; outputs `out/rq1_between_within_*.csv`, `out/fig_between_within_near.png`, `out/fig_between_within_exact.png`.
 
 - **Sample:** all 32,793 skills of the spread sample.
   - The 4,060 skills outside the old v3 sample were labelled with the same prompt, model (gpt-oss-120b) and cache: cell 9 of `label_skill_types.ipynb`. All 4,060 answers were valid.

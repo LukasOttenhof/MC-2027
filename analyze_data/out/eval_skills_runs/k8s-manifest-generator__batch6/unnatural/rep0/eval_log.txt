@@ -1,9 +1,9 @@
-[12/08/26 14:01:52] INFO     Logger initialized with level: INFO               
+[12/09/26 00:58:08] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\k8s-m
                              anifest-generator__batch6\unnatural\rep0\eval\eval
                              _k8s-manifest-generator_use-skill-one_use-agent-tr
-                             ue_20261208_140152.log                            
+                             ue_20261209_005808.log                            
                     INFO     Starting evaluation for skill:                    
                              k8s-manifest-generator                            
                     INFO     Loaded configuration from:                        
@@ -31,7 +31,7 @@
                              -skill-one_use-agent-true_claude-haiku-5-5        
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 225e0a1acf39                 
+                    INFO     Container restarted: ba9ff1c70162                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/kustomize        
                     INFO     _copy_local_test_files: Found 2 evaluation configs
@@ -74,7 +74,7 @@
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/08/26 14:02:03] INFO     Evaluation result: failed (score: 0.00)           
+[12/09/26 00:58:18] INFO     Evaluation result: failed (score: 0.00)           
                     INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
@@ -95,8 +95,7 @@
                              /tmp/benchmark_tests/test_k8s_manifest_generator.p
                              y -v --tb=short -rs                               
                     INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpe98i1e45_test
-                             _output.txt                                       
+                             E:\MC-2027\tmp\tmpd4lek9ea_test_output.txt        
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -155,7 +154,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_k8s_manifest_generator.p
                              y -v --tb=short -rs",                             
-                                     "duration": 0.3107943534851074            
+                                     "duration": 0.3950519561767578            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -163,15 +162,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 14:02:13] INFO     Container stopped: 225e0a1acf39                   
-[12/08/26 14:02:14] INFO     Container removed: 225e0a1acf39                   
+[12/09/26 00:58:29] INFO     Container stopped: ba9ff1c70162                   
+                    INFO     Container removed: ba9ff1c70162                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\k8s-m
                              anifest-generator__batch6\unnatural\rep0\eval\eval
                              _report_k8s-manifest-generator_use-agent-true_use-
-                             skill-one_20261208_140152.json                    
+                             skill-one_20261209_005808.json                    
 
 ============================================================
 EVALUATION RESULT SUMMARY

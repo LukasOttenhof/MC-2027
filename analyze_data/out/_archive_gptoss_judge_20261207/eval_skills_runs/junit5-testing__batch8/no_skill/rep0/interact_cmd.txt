@@ -1,1 +1,0 @@
-c:\Python313\python.exe main.py run -s junit5-testing --config E:\MC-2027\analyze_data\out\eval_skills_runs\junit5-testing__batch8\no_skill\rep0\config.yaml --skill-mode none -o E:\MC-2027\analyze_data\out\eval_skills_runs\junit5-testing__batch8\no_skill\rep0\interact

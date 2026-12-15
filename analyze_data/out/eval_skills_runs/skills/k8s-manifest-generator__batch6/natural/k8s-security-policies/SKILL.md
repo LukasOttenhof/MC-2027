@@ -1,15 +1,6 @@
 ---
 name: k8s-security-policies
 description: Implement Kubernetes security policies including NetworkPolicy, PodSecurityPolicy, and RBAC for production-grade security. Use when securing Kubernetes clusters, implementing network isolation, or enforcing pod security standards.
-version: 1.0.0
-model: sonnet
-invoked_by: [devops]
-tools: [Read, Write, Edit, Bash, Glob, Grep]
-verified: false
-lastVerifiedAt: 2026-02-19T05:29:09.098Z
-source: builtin
-trust_score: 100
-provenance_sha: 74167dc2bb6175e6
 ---
 
 # Kubernetes Security Policies
@@ -146,9 +137,9 @@ metadata:
   name: pod-reader
   namespace: production
 rules:
-  - apiGroups: ['']
-    resources: ['pods']
-    verbs: ['get', 'watch', 'list']
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["get", "watch", "list"]
 ```
 
 ### ClusterRole (Cluster-wide)
@@ -159,9 +150,9 @@ kind: ClusterRole
 metadata:
   name: secret-reader
 rules:
-  - apiGroups: ['']
-    resources: ['secrets']
-    verbs: ['get', 'watch', 'list']
+  - apiGroups: [""]
+    resources: ["secrets"]
+    verbs: ["get", "watch", "list"]
 ```
 
 ### RoleBinding
@@ -259,10 +250,10 @@ metadata:
 spec:
   match:
     kinds:
-      - apiGroups: ['apps']
-        kinds: ['Deployment']
+      - apiGroups: ["apps"]
+        kinds: ["Deployment"]
   parameters:
-    labels: ['app', 'environment']
+    labels: ["app", "environment"]
 ```
 
 ## Service Mesh Security (Istio)
@@ -296,7 +287,7 @@ spec:
   rules:
     - from:
         - source:
-            principals: ['cluster.local/ns/production/sa/frontend']
+            principals: ["cluster.local/ns/production/sa/frontend"]
 ```
 
 ## Best Practices
@@ -359,19 +350,3 @@ kubectl auth can-i '*' '*' --as system:serviceaccount:default:my-sa
 
 - `k8s-manifest-generator` - For creating secure manifests
 - `gitops-workflow` - For automated policy deployment
-
-## Memory Protocol (MANDATORY)
-
-**Before starting:**
-
-```bash
-cat C:\dev\projects\agent-studio\.claude\context\memory\learnings.md
-```
-
-**After completing:**
-
-- New pattern -> `C:\dev\projects\agent-studio\.claude\context\memory\learnings.md`
-- Issue found -> `C:\dev\projects\agent-studio\.claude\context\memory\issues.md`
-- Decision made -> `C:\dev\projects\agent-studio\.claude\context\memory\decisions.md`
-
-> ASSUME INTERRUPTION: If it's not in memory, it didn't happen.

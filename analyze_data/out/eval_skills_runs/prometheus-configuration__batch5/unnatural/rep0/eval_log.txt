@@ -1,9 +1,9 @@
-[12/08/26 15:12:09] INFO     Logger initialized with level: INFO               
+[12/09/26 01:56:40] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\prome
                              theus-configuration__batch5\unnatural\rep0\eval\ev
                              al_prometheus-configuration_use-skill-one_use-agen
-                             t-true_20261208_151209.log                        
+                             t-true_20261209_015640.log                        
                     INFO     Starting evaluation for skill:                    
                              prometheus-configuration                          
                     INFO     Loaded configuration from:                        
@@ -31,7 +31,7 @@
                              se-skill-one_use-agent-true_claude-haiku-5-5      
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: b1bb0d143b93                 
+                    INFO     Container restarted: 8045d0cc6046                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/prometheus       
                     INFO     _copy_local_test_files: Found 2 evaluation configs
@@ -69,12 +69,12 @@
                              ========================                          
                     INFO     Starting evaluation...                            
                     INFO     Evaluating with working_dir: /workspace/prometheus
-                    INFO     Starting evaluation                               
+[12/09/26 01:56:41] INFO     Starting evaluation                               
                     INFO     Loaded evaluation configs from: environment       
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/08/26 15:12:52] INFO     Evaluation result: passed (score: 1.00)           
+[12/09/26 01:58:06] INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
@@ -95,9 +95,8 @@
                              pytest                                            
                              /tmp/benchmark_tests/test_prometheus_configuration
                              .py -v --tb=short -rs                             
-[12/08/26 15:12:53] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpkvbhbfbg_test
-                             _output.txt                                       
+                    INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmp0ls2afr__test_output.txt        
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -126,7 +125,7 @@
                                    "details": {                                
                                      "command": "go build ./...",              
                                      "exit_code": 0,                           
-                                     "duration": 42.853026390075684            
+                                     "duration": 85.34797406196594             
                                    }                                           
                                  },                                            
                                  {                                             
@@ -148,7 +147,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_prometheus_configuration
                              .py -v --tb=short -rs",                           
-                                     "duration": 0.34815216064453125           
+                                     "duration": 0.3438854217529297            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -156,15 +155,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 15:13:03] INFO     Container stopped: b1bb0d143b93                   
-[12/08/26 15:13:04] INFO     Container removed: b1bb0d143b93                   
+[12/09/26 01:58:17] INFO     Container stopped: 8045d0cc6046                   
+[12/09/26 01:58:18] INFO     Container removed: 8045d0cc6046                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\prome
                              theus-configuration__batch5\unnatural\rep0\eval\ev
                              al_report_prometheus-configuration_use-agent-true_
-                             use-skill-one_20261208_151209.json                
+                             use-skill-one_20261209_015640.json                
 
 ============================================================
 EVALUATION RESULT SUMMARY

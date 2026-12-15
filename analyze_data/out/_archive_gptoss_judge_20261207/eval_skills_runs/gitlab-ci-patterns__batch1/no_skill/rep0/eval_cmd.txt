@@ -1,1 +1,0 @@
-c:\Python313\python.exe eval.py -s gitlab-ci-patterns --config E:\MC-2027\analyze_data\out\eval_skills_runs\gitlab-ci-patterns__batch1\no_skill\rep0\config.yaml --skill-mode none -o E:\MC-2027\analyze_data\out\eval_skills_runs\gitlab-ci-patterns__batch1\no_skill\rep0\eval --clean-container

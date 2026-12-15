@@ -1,9 +1,9 @@
-[12/08/26 15:07:38] INFO     Logger initialized with level: INFO               
+[12/09/26 01:53:51] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\prome
                              theus-configuration__batch5\natural\rep0\eval\eval
                              _prometheus-configuration_use-skill-one_use-agent-
-                             true_20261208_150738.log                          
+                             true_20261209_015351.log                          
                     INFO     Starting evaluation for skill:                    
                              prometheus-configuration                          
                     INFO     Loaded configuration from:                        
@@ -31,7 +31,7 @@
                              se-skill-one_use-agent-true_claude-haiku-5-5      
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/08/26 15:07:39] INFO     Container restarted: 75c480f70adc                 
+                    INFO     Container restarted: 7d4c28e0cd08                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/prometheus       
                     INFO     _copy_local_test_files: Found 2 evaluation configs
@@ -48,7 +48,7 @@
                              etheus_configuration.py ->                        
                              /tmp/benchmark_tests/test_prometheus_configuration
                              .py                                               
-                    INFO     mkdir result: exit_code=0                         
+[12/09/26 01:53:52] INFO     mkdir result: exit_code=0                         
                     INFO     Verify copy: -rw-rw-rw- 1 root root 10448 Nov 27  
                              15:19                                             
                              /tmp/benchmark_tests/test_prometheus_configuration
@@ -74,8 +74,8 @@
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/08/26 15:09:13] INFO     Evaluation result: passed (score: 1.00)           
-[12/08/26 15:09:14] INFO     Running evaluation: L2 - unit_test                
+[12/09/26 01:55:18] INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
                              /tmp/benchmark_tests/test_prometheus_configuration
@@ -95,9 +95,8 @@
                              pytest                                            
                              /tmp/benchmark_tests/test_prometheus_configuration
                              .py -v --tb=short -rs                             
-                    INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp620eeks1_test
-                             _output.txt                                       
+[12/09/26 01:55:19] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmpvfyeazhn_test_output.txt        
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -126,7 +125,7 @@
                                    "details": {                                
                                      "command": "go build ./...",              
                                      "exit_code": 0,                           
-                                     "duration": 94.65570282936096             
+                                     "duration": 86.3811502456665              
                                    }                                           
                                  },                                            
                                  {                                             
@@ -148,7 +147,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_prometheus_configuration
                              .py -v --tb=short -rs",                           
-                                     "duration": 0.361680269241333             
+                                     "duration": 0.37186241149902344           
                                    }                                           
                                  }                                             
                                ]                                               
@@ -156,15 +155,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 15:09:24] INFO     Container stopped: 75c480f70adc                   
-[12/08/26 15:09:26] INFO     Container removed: 75c480f70adc                   
+[12/09/26 01:55:29] INFO     Container stopped: 7d4c28e0cd08                   
+[12/09/26 01:55:31] INFO     Container removed: 7d4c28e0cd08                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\prome
                              theus-configuration__batch5\natural\rep0\eval\eval
                              _report_prometheus-configuration_use-agent-true_us
-                             e-skill-one_20261208_150738.json                  
+                             e-skill-one_20261209_015351.json                  
 
 ============================================================
 EVALUATION RESULT SUMMARY

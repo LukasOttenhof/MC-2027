@@ -1,9 +1,9 @@
-[12/08/26 10:50:03] INFO     Logger initialized with level: INFO               
+[12/08/26 21:57:11] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-u
                              int-support__batch2\no_skill\rep0\eval\eval_add-ui
                              nt-support_use-skill-false_use-agent-true_20261208
-                             _105003.log                                       
+                             _215711.log                                       
                     INFO     Starting evaluation for skill: add-uint-support   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-u
@@ -28,7 +28,7 @@
                              -false_use-agent-true_claude-haiku-5-5            
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: be2357b02caf                 
+                    INFO     Container restarted: e78d71b6b505                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace                  
                     INFO     _copy_local_test_files: Found 2 evaluation configs
@@ -45,7 +45,7 @@
                              uint_support.py ->                                
                              /tmp/benchmark_tests/test_add_uint_support.py     
                     INFO     mkdir result: exit_code=0                         
-                    INFO     Verify copy: -rw-rw-rw- 1 root root 13611 Nov 27  
+[12/08/26 21:57:12] INFO     Verify copy: -rw-rw-rw- 1 root root 13611 Nov 27  
                              15:19                                             
                              /tmp/benchmark_tests/test_add_uint_support.py     
                                                                                
@@ -59,7 +59,7 @@
                              /tmp/benchmark_tests/test_add_uint_support.py -v  
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-[12/08/26 10:50:04] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -69,7 +69,7 @@
                              (count=2)                                         
                     INFO     Running evaluation: L1 - build_check              
                     INFO     Running build check                               
-[12/08/26 11:02:03] INFO     Evaluation result: passed (score: 1.00)           
+[12/08/26 22:05:13] INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Running evaluation: L2 - unit_test                
                     INFO     Running unit tests                                
                     INFO     Test command: python -m pytest                    
@@ -87,9 +87,8 @@
                              -m pytest                                         
                              /tmp/benchmark_tests/test_add_uint_support.py -v  
                              --tb=short -rs                                    
-[12/08/26 11:02:07] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpjrnfdlp8_test
-                             _output.txt                                       
+[12/08/26 22:05:15] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmps3xoo82a_test_output.txt        
                     INFO     Evaluation result: passed (score: 0.74)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -119,7 +118,7 @@
                                      "command": "cd pytorch && MAX_JOBS=4      
                              USE_CUDA=0 python setup.py develop",              
                                      "exit_code": 0,                           
-                                     "duration": 719.5734808444977             
+                                     "duration": 481.0774314403534             
                                    }                                           
                                  },                                            
                                  {                                             
@@ -166,7 +165,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_add_uint_support.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 3.3113787174224854            
+                                     "duration": 1.6805779933929443            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -174,15 +173,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 11:02:19] INFO     Container stopped: be2357b02caf                   
-[12/08/26 11:02:20] INFO     Container removed: be2357b02caf                   
+[12/08/26 22:05:25] INFO     Container stopped: e78d71b6b505                   
+[12/08/26 22:05:26] INFO     Container removed: e78d71b6b505                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\add-u
                              int-support__batch2\no_skill\rep0\eval\eval_report
                              _add-uint-support_use-agent-true_use-skill-false_2
-                             0261208_105003.json                               
+                             0261208_215711.json                               
 
 ============================================================
 EVALUATION RESULT SUMMARY

@@ -1,8 +1,8 @@
-[12/08/26 13:20:53] INFO     Logger initialized with level: INFO               
+[12/09/26 00:18:19] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-ca
                              che-hot__batch8\unnatural\rep0\eval\eval_go-cache-
-                             hot_use-skill-one_use-agent-true_20261208_132053.l
+                             hot_use-skill-one_use-agent-true_20261209_001819.l
                              og                                                
                     INFO     Starting evaluation for skill: go-cache-hot       
                     INFO     Loaded configuration from:                        
@@ -27,7 +27,7 @@
                              _use-agent-true_claude-haiku-5-5                  
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: ecdee4712da8                 
+[12/09/26 00:18:20] INFO     Container restarted: 43655675fa83                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/hot              
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -81,9 +81,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_go_cache_hot.py -v      
                              --tb=short -rs                                    
-[12/08/26 13:20:59] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpqnp9mdwi_test
-                             _output.txt                                       
+[12/09/26 00:18:25] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmp4ea_dsos_test_output.txt        
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -118,7 +117,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_go_cache_hot.py -v      
                              --tb=short -rs",                                  
-                                     "duration": 5.611105442047119             
+                                     "duration": 5.432642936706543             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -126,15 +125,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 13:21:09] INFO     Container stopped: ecdee4712da8                   
-                    INFO     Container removed: ecdee4712da8                   
+[12/09/26 00:18:35] INFO     Container stopped: 43655675fa83                   
+[12/09/26 00:18:36] INFO     Container removed: 43655675fa83                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\go-ca
                              che-hot__batch8\unnatural\rep0\eval\eval_report_go
-                             -cache-hot_use-agent-true_use-skill-one_20261208_1
-                             32053.json                                        
+                             -cache-hot_use-agent-true_use-skill-one_20261209_0
+                             01819.json                                        
 
 ============================================================
 EVALUATION RESULT SUMMARY

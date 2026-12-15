@@ -1,9 +1,9 @@
-[12/08/26 15:27:03] INFO     Logger initialized with level: INFO               
+[12/09/26 02:12:40] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\promp
                              t-engineering-patterns__batch7\unnatural\rep0\eval
                              \eval_prompt-engineering-patterns_use-skill-one_us
-                             e-agent-true_20261208_152703.log                  
+                             e-agent-true_20261209_021240.log                  
                     INFO     Starting evaluation for skill:                    
                              prompt-engineering-patterns                       
                     INFO     Loaded configuration from:                        
@@ -31,7 +31,7 @@
                              s_use-skill-one_use-agent-true_claude-haiku-5-5   
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 10f24ab94c35                 
+                    INFO     Container restarted: ccd9357ba1f4                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/langchain        
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -65,7 +65,7 @@
                              /tmp/benchmark_tests/test_prompt_engineering_patte
                              rns.py -v --tb=short                              
                     INFO     Checking/installing pytest...                     
-[12/08/26 15:27:04] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -92,20 +92,19 @@
                              SWE_REPO_DIR=/workspace/langchain python -m pytest
                              /tmp/benchmark_tests/test_prompt_engineering_patte
                              rns.py -v --tb=short -rs                          
-                    INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp404q2efl_test
-                             _output.txt                                       
-                    INFO     Evaluation result: failed (score: 0.00)           
+[12/09/26 02:12:41] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmppszutomy_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.05)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
                                "overall_status": "failed",                     
-                               "overall_score": 0.0,                           
+                               "overall_score": 0.045,                         
                                "total_evaluations": 1,                         
                                "passed": 0,                                    
                                "failed": 1,                                    
                                "level_scores": {                               
                                  "L2": {                                       
-                                   "average_score": 0.0,                       
+                                   "average_score": 0.045,                     
                                    "pass_rate": 0.0                            
                                  }                                             
                                },                                              
@@ -114,13 +113,13 @@
                                    "level": "L2",                              
                                    "method": "unit_test",                      
                                    "status": "failed",                         
-                                   "score": 0.0,                               
-                                   "message": "Tests failed: 0/22 (0.0%),      
+                                   "score": 0.045454545454545456,              
+                                   "message": "Tests failed: 1/22 (4.5%),      
                              required 100.0%",                                 
                                    "details": {                                
                                      "total": 22,                              
-                                     "passed": 0,                              
-                                     "failed": 22,                             
+                                     "passed": 1,                              
+                                     "failed": 21,                             
                                      "skipped": 0,                             
                                      "errors": 0,                              
                                      "failed_tests": [],                       
@@ -143,15 +142,14 @@
                                        "cosine_similarity test failed:",       
                                        "Unit tests failed:",                   
                                        "4 == 0",                               
-                                       "No module named",                      
-                                       "not found"                             
+                                       "No module named"                       
                                      ],                                        
                                      "min_pass_rate": 1.0,                     
-                                     "actual_pass_rate": 0.0,                  
+                                     "actual_pass_rate": 0.045,                
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_prompt_engineering_patte
                              rns.py -v --tb=short -rs",                        
-                                     "duration": 0.8004348278045654            
+                                     "duration": 0.574026346206665             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -159,15 +157,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 15:27:15] INFO     Container stopped: 10f24ab94c35                   
-                    INFO     Container removed: 10f24ab94c35                   
+[12/09/26 02:12:51] INFO     Container stopped: ccd9357ba1f4                   
+[12/09/26 02:12:52] INFO     Container removed: ccd9357ba1f4                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\promp
                              t-engineering-patterns__batch7\unnatural\rep0\eval
                              \eval_report_prompt-engineering-patterns_use-agent
-                             -true_use-skill-one_20261208_152703.json          
+                             -true_use-skill-one_20261209_021240.json          
 
 ============================================================
 EVALUATION RESULT SUMMARY
@@ -177,6 +175,6 @@ Container: benchmark_claude_batch7_prompt-engineering-patterns_use-skill-one_use
 Success: ✓
 
 Evaluation Scores:
-  Overall Score: 0.00%
-  ✗ L2 unit_test: 0.00%
+  Overall Score: 4.50%
+  ✗ L2 unit_test: 4.55%
 ============================================================

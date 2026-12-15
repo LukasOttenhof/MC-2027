@@ -1,0 +1,91 @@
+{
+  "skill_id": "creating-financial-models",
+  "container_name": "benchmark_claude_batch5_creating-financial-models_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-08T23:00:52.792053",
+  "end_time": "2026-12-08T23:01:04.041088",
+  "duration_sec": 11.249035,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.433,
+    "total_evaluations": 2,
+    "passed": 0,
+    "failed": 2,
+    "level_scores": {
+      "L1": {
+        "average_score": 0.0,
+        "pass_rate": 0.0
+      },
+      "L2": {
+        "average_score": 0.867,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "failed",
+        "score": 0.0,
+        "message": "Build failed with exit code 1",
+        "details": {
+          "command": "cmake -DCMAKE_BUILD_TYPE=Release -B build && cmake --build build --target quantlib-test-suite",
+          "exit_code": 1,
+          "expected_exit_code": 0,
+          "error_summary": "-- The CXX compiler identification is GNU 13.3.0\r\n-- Detecting CXX compiler ABI info\r\n-- Detecting CXX compiler ABI info - done\r\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\r\n-- Detecting CXX compile features\r",
+          "full_output": "-- The CXX compiler identification is GNU 13.3.0\r\n-- Detecting CXX compiler ABI info\r\n-- Detecting CXX compiler ABI info - done\r\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\r\n-- Detecting CXX compile features\r\n-- Detecting CXX compile features - done\r\n\u001b[31mCMake Error at /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake:230 (message):\r\n  Could NOT find Boost (missing: Boost_INCLUDE_DIR) (Required is at least\r\n  version \"1.58.0\")\r\nCall Stack (most recent call first):\r\n  /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake:600 (_FPHSA_FAILURE_MESSAGE)\r\n  /usr/share/cmake-3.28/Modules/FindBoost.cmake:2393 (find_package_handle_standard_args)\r\n  CMakeLists.txt:164 (find_package)\r\n\r\n\u001b[0m\r\n-- Configuring incomplete, errors occurred!\r\n"
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.8666666666666667,
+        "message": "Tests failed: 13/15 (86.7%), required 100.0%",
+        "details": {
+          "total": 15,
+          "passed": 13,
+          "failed": 1,
+          "skipped": 1,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "test_creating_financial_models.py:141: Cannot import dcf_config, QuantLib may not be available",
+            "Sensitivity missing WACC lower bound (6%)",
+            "('0.06' in 'import math\\nfrom dataclasses import dataclass\\n\\nfrom dcf_config import GROWTH_RANGE, WACC_RANGE, DCFConfig\\nfrom dcf_valuation import value_enterprise\\n\\n\\n@dataclass(frozen=True)\\nclass",
+            "[ 86%]",
+            "[1] test_creating_financial_models.py:141: Cannot import dcf_config, QuantLib may not be available"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.867,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_creating_financial_models.py -v --tb=short -rs",
+          "duration": 0.30119872093200684
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-08 23:00:52] Connecting to container: benchmark_claude_batch5_creating-financial-models_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-08 23:00:52] Container status: exited",
+    "[2026-12-08 23:00:52] Container is not running, restarting...",
+    "[2026-12-08 23:00:52] Container restarted successfully",
+    "[2026-12-08 23:00:52] Using repo directory: /workspace/QuantLib",
+    "[2026-12-08 23:00:52] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-08 23:00:52] Using local tests directory: tests\\batch5",
+    "[2026-12-08 23:00:52] Regex match for test file in 'python -m pytest /workspace/tests/test_creating_financial_models.py -v --tb=short': /workspace/tests/test_creating_financial_models.py",
+    "[2026-12-08 23:00:52] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_creating_financial_models.py (exists: True)",
+    "[2026-12-08 23:00:52] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_creating_financial_models.py -> /tmp/benchmark_tests/test_creating_financial_models.py",
+    "[2026-12-08 23:00:52] mkdir result: exit_code=0",
+    "[2026-12-08 23:00:53] Verify copy: -rw-rw-rw- 1 root root 7217 Nov 27 15:19 /tmp/benchmark_tests/test_creating_financial_models.py\r\n",
+    "[2026-12-08 23:00:53] Test file copied successfully: test_creating_financial_models.py",
+    "[2026-12-08 23:00:53] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-08 23:00:53] Updated test command: python -m pytest /tmp/benchmark_tests/test_creating_financial_models.py -v --tb=short",
+    "[2026-12-08 23:00:53] Checking/installing pytest...",
+    "[2026-12-08 23:00:53] pytest already installed: pytest 9.0.2",
+    "[2026-12-08 23:00:53] Starting evaluation...",
+    "[2026-12-08 23:00:53] Evaluating with working_dir: /workspace/QuantLib",
+    "[2026-12-08 23:00:53] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.433,\n  \"total_evaluations\": 2,\n  \"passed\": 0,\n  \"failed\": 2,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 0.0,\n      \"pass_rate\": 0.0\n    },\n    \"L2\": {\n      \"average_score\": 0.867,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"failed\",\n      \"score\": 0.0,\n      \"message\": \"Build failed with exit code 1\",\n      \"details\": {\n        \"command\": \"cmake -DCMAKE_BUILD_TYPE=Release -B build && cmake --build build --target quantlib-test-suite\",\n        \"exit_code\": 1,\n        \"expected_exit_code\": 0,\n        \"error_summary\": \"-- The CXX compiler identification is GNU 13.3.0\\r\\n-- Detecting CXX compiler ABI info\\r\\n-- Detecting CXX compiler ABI info - done\\r\\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\\r\\n-- Detecting CXX compile features\\r\",\n        \"full_output\": \"-- The CXX compiler identification is GNU 13.3.0\\r\\n-- Detecting CXX compiler ABI info\\r\\n-- Detecting CXX compiler ABI info - done\\r\\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\\r\\n-- Detecting CXX compile features\\r\\n-- Detecting CXX compile features - done\\r\\n\\u001b[31mCMake Error at /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake:230 (message):\\r\\n  Could NOT find Boost (missing: Boost_INCLUDE_DIR) (Required is at least\\r\\n  version \\\"1.58.0\\\")\\r\\nCall Stack (most recent call first):\\r\\n  /usr/share/cmake-3.28/Modules/FindPackageHandleStandardArgs.cmake:600 (_FPHSA_FAILURE_MESSAGE)\\r\\n  /usr/share/cmake-3.28/Modules/FindBoost.cmake:2393 (find_package_handle_standard_args)\\r\\n  CMakeLists.txt:164 (find_package)\\r\\n\\r\\n\\u001b[0m\\r\\n-- Configuring incomplete, errors occurred!\\r\\n\"\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.8666666666666667,\n      \"message\": \"Tests failed: 13/15 (86.7%), required 100.0%\",\n      \"details\": {\n        \"total\": 15,\n        \"passed\": 13,\n        \"failed\": 1,\n        \"skipped\": 1,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"test_creating_financial_models.py:141: Cannot import dcf_config, QuantLib may not be available\",\n          \"Sensitivity missing WACC lower bound (6%)\",\n          \"('0.06' in 'import math\\\\nfrom dataclasses import dataclass\\\\n\\\\nfrom dcf_config import GROWTH_RANGE, WACC_RANGE, DCFConfig\\\\nfrom dcf_valuation import value_enterprise\\\\n\\\\n\\\\n@dataclass(frozen=True)\\\\nclass\",\n          \"[ 86%]\",\n          \"[1] test_creating_financial_models.py:141: Cannot import dcf_config, QuantLib may not be available\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.867,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_creating_financial_models.py -v --tb=short -rs\",\n        \"duration\": 0.30119872093200684\n      }\n    }\n  ]\n}",
+    "[2026-12-08 23:01:04] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

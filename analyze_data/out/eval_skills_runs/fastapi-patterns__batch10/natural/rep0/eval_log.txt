@@ -1,9 +1,9 @@
-[12/08/26 13:01:21] INFO     Logger initialized with level: INFO               
+[12/09/26 00:00:10] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasta
                              pi-patterns__batch10\natural\rep0\eval\eval_fastap
-                             i-patterns_use-skill-one_use-agent-true_20261208_1
-                             30121.log                                         
+                             i-patterns_use-skill-one_use-agent-true_20261209_0
+                             00010.log                                         
                     INFO     Starting evaluation for skill: fastapi-patterns   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasta
@@ -28,7 +28,7 @@
                              l-one_use-agent-true_claude-haiku-5-5             
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 601af2fa5e91                 
+                    INFO     Container restarted: 14d6562b78d3                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory:                             
                              /workspace/full-stack-fastapi-template            
@@ -88,9 +88,8 @@
                              e python -m pytest                                
                              /tmp/benchmark_tests/test_fastapi_patterns.py -v  
                              --tb=short -rs                                    
-[12/08/26 13:01:26] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpf0lc4peh_test
-                             _output.txt                                       
+[12/09/26 00:00:15] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmp7p6tf0xo_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.13)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -130,7 +129,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_fastapi_patterns.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 4.785089731216431             
+                                     "duration": 4.844609498977661             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -138,15 +137,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 13:01:36] INFO     Container stopped: 601af2fa5e91                   
-                    INFO     Container removed: 601af2fa5e91                   
+[12/09/26 00:00:25] INFO     Container stopped: 14d6562b78d3                   
+[12/09/26 00:00:26] INFO     Container removed: 14d6562b78d3                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\fasta
                              pi-patterns__batch10\natural\rep0\eval\eval_report
                              _fastapi-patterns_use-agent-true_use-skill-one_202
-                             61208_130121.json                                 
+                             61209_000010.json                                 
 
 ============================================================
 EVALUATION RESULT SUMMARY

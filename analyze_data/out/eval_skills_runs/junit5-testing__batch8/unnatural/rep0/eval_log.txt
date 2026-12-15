@@ -1,9 +1,9 @@
-[12/08/26 13:56:15] INFO     Logger initialized with level: INFO               
+[12/09/26 00:53:13] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\junit
                              5-testing__batch8\unnatural\rep0\eval\eval_junit5-
-                             testing_use-skill-one_use-agent-true_20261208_1356
-                             15.log                                            
+                             testing_use-skill-one_use-agent-true_20261209_0053
+                             13.log                                            
                     INFO     Starting evaluation for skill: junit5-testing     
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\junit
@@ -28,7 +28,7 @@
                              ne_use-agent-true_claude-haiku-5-5                
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 18327401874d                 
+                    INFO     Container restarted: 440ec68de8d2                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/junit5           
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -58,7 +58,7 @@
                              /tmp/benchmark_tests/test_junit5_testing.py -v    
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-[12/08/26 13:56:16] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
@@ -83,9 +83,8 @@
                              python -m pytest                                  
                              /tmp/benchmark_tests/test_junit5_testing.py -v    
                              --tb=short -rs                                    
-[12/08/26 13:56:19] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp_ywkb79j_test
-                             _output.txt                                       
+[12/09/26 00:53:16] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmp9d3qxkdx_test_output.txt        
                     INFO     Evaluation result: failed (score: 0.50)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
@@ -140,7 +139,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_junit5_testing.py -v    
                              --tb=short -rs",                                  
-                                     "duration": 2.883437395095825             
+                                     "duration": 2.9782304763793945            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -148,15 +147,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 13:56:29] INFO     Container stopped: 18327401874d                   
-                    INFO     Container removed: 18327401874d                   
+[12/09/26 00:53:27] INFO     Container stopped: 440ec68de8d2                   
+                    INFO     Container removed: 440ec68de8d2                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\junit
                              5-testing__batch8\unnatural\rep0\eval\eval_report_
                              junit5-testing_use-agent-true_use-skill-one_202612
-                             08_135615.json                                    
+                             09_005313.json                                    
 
 ============================================================
 EVALUATION RESULT SUMMARY

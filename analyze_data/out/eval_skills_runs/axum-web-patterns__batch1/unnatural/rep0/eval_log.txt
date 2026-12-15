@@ -1,9 +1,9 @@
-[12/08/26 12:08:07] INFO     Logger initialized with level: INFO               
+[12/08/26 22:50:50] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\axum-
                              web-patterns__batch1\unnatural\rep0\eval\eval_axum
                              -web-patterns_use-skill-one_use-agent-true_2026120
-                             8_120807.log                                      
+                             8_225050.log                                      
                     INFO     Starting evaluation for skill: axum-web-patterns  
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\axum-
@@ -28,7 +28,7 @@
                              l-one_use-agent-true_claude-haiku-5-5             
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: b3aa82130b05                 
+                    INFO     Container restarted: bca7ad832fd1                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/shuttle          
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -64,7 +64,7 @@
                              ========================                          
                     INFO     Starting evaluation...                            
                     INFO     Evaluating with working_dir: /workspace/shuttle   
-[12/08/26 12:08:08] INFO     Starting evaluation                               
+                    INFO     Starting evaluation                               
                     INFO     Loaded evaluation configs from: environment       
                              (count=1)                                         
                     INFO     Running evaluation: L2 - unit_test                
@@ -84,9 +84,8 @@
                              SWE_REPO_DIR=/workspace/shuttle python -m pytest  
                              /tmp/benchmark_tests/test_axum_web_patterns.py -v 
                              --tb=short -rs                                    
-[12/08/26 12:08:10] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpq1aiqi0u_test
-                             _output.txt                                       
+[12/08/26 22:50:54] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmprsft2_bm_test_output.txt        
                     INFO     Evaluation result: passed (score: 1.00)           
                     INFO     Evaluation completed: passed                      
                     INFO     Evaluation completed: {                           
@@ -121,7 +120,7 @@
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_axum_web_patterns.py -v 
                              --tb=short -rs",                                  
-                                     "duration": 2.3406715393066406            
+                                     "duration": 3.214611291885376             
                                    }                                           
                                  }                                             
                                ]                                               
@@ -129,15 +128,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 12:08:20] INFO     Container stopped: b3aa82130b05                   
-                    INFO     Container removed: b3aa82130b05                   
+[12/08/26 22:51:04] INFO     Container stopped: bca7ad832fd1                   
+                    INFO     Container removed: bca7ad832fd1                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\axum-
                              web-patterns__batch1\unnatural\rep0\eval\eval_repo
                              rt_axum-web-patterns_use-agent-true_use-skill-one_
-                             20261208_120807.json                              
+                             20261208_225050.json                              
 
 ============================================================
 EVALUATION RESULT SUMMARY

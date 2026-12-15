@@ -1,9 +1,9 @@
-[12/08/26 14:16:38] INFO     Logger initialized with level: INFO               
+[12/09/26 01:10:34] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\langs
                              mith-fetch__batch10\unnatural\rep0\eval\eval_langs
-                             mith-fetch_use-skill-one_use-agent-true_20261208_1
-                             41638.log                                         
+                             mith-fetch_use-skill-one_use-agent-true_20261209_0
+                             11034.log                                         
                     INFO     Starting evaluation for skill: langsmith-fetch    
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\langs
@@ -28,7 +28,7 @@
                              -one_use-agent-true_claude-haiku-5-5              
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-[12/08/26 14:16:39] INFO     Container restarted: 6584fd530231                 
+                    INFO     Container restarted: d80c4a8ba0f8                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/langchain        
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -45,7 +45,7 @@
                              gsmith_fetch.py ->                                
                              /tmp/benchmark_tests/test_langsmith_fetch.py      
                     INFO     mkdir result: exit_code=0                         
-                    INFO     Verify copy: -rw-rw-rw- 1 root root 7953 Nov 27   
+[12/09/26 01:10:35] INFO     Verify copy: -rw-rw-rw- 1 root root 7953 Nov 27   
                              15:19 /tmp/benchmark_tests/test_langsmith_fetch.py
                                                                                
                     INFO     Test file copied successfully:                    
@@ -84,19 +84,18 @@
                              /tmp/benchmark_tests/test_langsmith_fetch.py -v   
                              --tb=short -rs                                    
                     INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmpzx5oh665_test
-                             _output.txt                                       
-                    INFO     Evaluation result: failed (score: 0.04)           
+                             E:\MC-2027\tmp\tmpcup66bhl_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.12)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
                                "overall_status": "failed",                     
-                               "overall_score": 0.042,                         
+                               "overall_score": 0.125,                         
                                "total_evaluations": 1,                         
                                "passed": 0,                                    
                                "failed": 1,                                    
                                "level_scores": {                               
                                  "L2": {                                       
-                                   "average_score": 0.042,                     
+                                   "average_score": 0.125,                     
                                    "pass_rate": 0.0                            
                                  }                                             
                                },                                              
@@ -105,13 +104,13 @@
                                    "level": "L2",                              
                                    "method": "unit_test",                      
                                    "status": "failed",                         
-                                   "score": 0.041666666666666664,              
-                                   "message": "Tests failed: 1/24 (4.2%),      
+                                   "score": 0.125,                             
+                                   "message": "Tests failed: 3/24 (12.5%),     
                              required 100.0%",                                 
                                    "details": {                                
                                      "total": 24,                              
-                                     "passed": 1,                              
-                                     "failed": 23,                             
+                                     "passed": 3,                              
+                                     "failed": 21,                             
                                      "skipped": 0,                             
                                      "errors": 0,                              
                                      "failed_tests": [],                       
@@ -119,28 +118,20 @@
                                        "langsmith_fetch.py not found",         
                                        "False",                                
                                        "langsmith_fetch_cli.py not found",     
-                                       "test_langsmith_fetch.py not found",    
                                        "[Errno 2] No such file or directory:   
                              '/workspace/langchain/libs/langchain/langchain/too
                              ls/langsmith_fetch.py'",                          
                                        "[Errno 2] No such file or directory:   
                              '/workspace/langchain/libs/langchain/langchain/too
                              ls/langsmith_fetch_cli.py'",                      
-                                       "pyproject.toml does not register       
-                             langsmith-fetch script",                          
-                                       "'langsmith-fetch' in '\\nrequires =    
-                             [\"hatchling\"]\\nbuild-backend =                 
-                             \"hatchling.build\"\\n\\n\\nname =                
-                             \"langchain-classic\"\\ndescription = \"Building  
-                             applications with LLMs through compo",            
                                        "not found"                             
                                      ],                                        
                                      "min_pass_rate": 1.0,                     
-                                     "actual_pass_rate": 0.042,                
+                                     "actual_pass_rate": 0.125,                
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_langsmith_fetch.py -v   
                              --tb=short -rs",                                  
-                                     "duration": 0.5736980438232422            
+                                     "duration": 0.3560619354248047            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -148,15 +139,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 14:16:50] INFO     Container stopped: 6584fd530231                   
-                    INFO     Container removed: 6584fd530231                   
+[12/09/26 01:10:45] INFO     Container stopped: d80c4a8ba0f8                   
+[12/09/26 01:10:46] INFO     Container removed: d80c4a8ba0f8                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\langs
                              mith-fetch__batch10\unnatural\rep0\eval\eval_repor
                              t_langsmith-fetch_use-agent-true_use-skill-one_202
-                             61208_141638.json                                 
+                             61209_011034.json                                 
 
 ============================================================
 EVALUATION RESULT SUMMARY
@@ -166,6 +157,6 @@ Container: benchmark_claude_batch10_langsmith-fetch_use-skill-one_use-agent-true
 Success: ✓
 
 Evaluation Scores:
-  Overall Score: 4.20%
-  ✗ L2 unit_test: 4.17%
+  Overall Score: 12.50%
+  ✗ L2 unit_test: 12.50%
 ============================================================

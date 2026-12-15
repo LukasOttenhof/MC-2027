@@ -1,9 +1,9 @@
-[12/08/26 12:01:05] INFO     Logger initialized with level: INFO               
+[12/08/26 22:43:39] INFO     Logger initialized with level: INFO               
                     INFO     Log file:                                         
                              E:\MC-2027\analyze_data\out\eval_skills_runs\async
                              io-patterns__batch2\unnatural\rep0\eval\eval_async
                              io-patterns_use-skill-one_use-agent-true_20261208_
-                             120105.log                                        
+                             224339.log                                        
                     INFO     Starting evaluation for skill: asyncio-patterns   
                     INFO     Loaded configuration from:                        
                              E:\MC-2027\analyze_data\out\eval_skills_runs\async
@@ -28,7 +28,7 @@
                              -one_use-agent-true_claude-haiku-5-5              
                     INFO     Container status: exited                          
                     INFO     Container is not running, restarting...           
-                    INFO     Container restarted: 7be6d684d698                 
+                    INFO     Container restarted: 65701655f349                 
                     INFO     Container restarted successfully                  
                     INFO     Using repo directory: /workspace/aiohttp          
                     INFO     _copy_local_test_files: Found 1 evaluation configs
@@ -59,12 +59,12 @@
                              /tmp/benchmark_tests/test_asyncio_patterns.py -v  
                              --tb=short                                        
                     INFO     Checking/installing pytest...                     
-                    INFO     pytest already installed: pytest 9.0.2            
+[12/08/26 22:43:40] INFO     pytest already installed: pytest 9.0.2            
                     INFO     ======================== Evaluation               
                              ========================                          
                     INFO     Starting evaluation...                            
                     INFO     Evaluating with working_dir: /workspace/aiohttp   
-[12/08/26 12:01:06] INFO     Starting evaluation                               
+                    INFO     Starting evaluation                               
                     INFO     Loaded evaluation configs from: environment       
                              (count=1)                                         
                     INFO     Running evaluation: L2 - unit_test                
@@ -84,20 +84,19 @@
                              SWE_REPO_DIR=/workspace/aiohttp python -m pytest  
                              /tmp/benchmark_tests/test_asyncio_patterns.py -v  
                              --tb=short -rs                                    
-[12/08/26 12:01:09] INFO     Raw test output saved to:                         
-                             C:\Users\otten\AppData\Local\Temp\tmp1r5g3jgr_test
-                             _output.txt                                       
-                    INFO     Evaluation result: failed (score: 0.93)           
+[12/08/26 22:43:41] INFO     Raw test output saved to:                         
+                             E:\MC-2027\tmp\tmptsez003x_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.14)           
                     INFO     Evaluation completed: failed                      
                     INFO     Evaluation completed: {                           
                                "overall_status": "failed",                     
-                               "overall_score": 0.929,                         
+                               "overall_score": 0.143,                         
                                "total_evaluations": 1,                         
                                "passed": 0,                                    
                                "failed": 1,                                    
                                "level_scores": {                               
                                  "L2": {                                       
-                                   "average_score": 0.929,                     
+                                   "average_score": 0.143,                     
                                    "pass_rate": 0.0                            
                                  }                                             
                                },                                              
@@ -106,26 +105,35 @@
                                    "level": "L2",                              
                                    "method": "unit_test",                      
                                    "status": "failed",                         
-                                   "score": 0.9285714285714286,                
-                                   "message": "Tests failed: 13/14 (92.9%),    
+                                   "score": 0.14285714285714285,               
+                                   "message": "Tests failed: 2/14 (14.3%),     
                              required 100.0%",                                 
                                    "details": {                                
                                      "total": 14,                              
-                                     "passed": 13,                             
-                                     "failed": 1,                              
+                                     "passed": 2,                              
+                                     "failed": 12,                             
                                      "skipped": 0,                             
                                      "errors": 0,                              
                                      "failed_tests": [],                       
                                      "skip_error_reasons": [                   
                                        "driver exited 1",                      
-                                       "1 == 0"                                
+                                       "No module named 'multidict'",          
+                                       "1 == 0",                               
+                                       "native test suite failed (rc=1)",      
+                                       "No module named                        
+                             \\'coverage\\'\\n\\nDuring handling of the above  
+                             exception, another exception                      
+                             occurred:\\n\\nTraceback (most recent call        
+                             last):\\n  File \"<frozen runpy>\", line 198, in  
+                             _run_module_as_main\\n  ",                        
+                                       "No module named"                       
                                      ],                                        
                                      "min_pass_rate": 1.0,                     
-                                     "actual_pass_rate": 0.929,                
+                                     "actual_pass_rate": 0.143,                
                                      "test_command": "python -m pytest         
                              /tmp/benchmark_tests/test_asyncio_patterns.py -v  
                              --tb=short -rs",                                  
-                                     "duration": 3.0799849033355713            
+                                     "duration": 0.9399924278259277            
                                    }                                           
                                  }                                             
                                ]                                               
@@ -133,15 +141,15 @@
                     INFO     ========================= Cleanup                 
                              =========================                         
                     INFO     Cleaning up Docker resources...                   
-[12/08/26 12:01:19] INFO     Container stopped: 7be6d684d698                   
-                    INFO     Container removed: 7be6d684d698                   
+[12/08/26 22:43:51] INFO     Container stopped: 65701655f349                   
+                    INFO     Container removed: 65701655f349                   
                     INFO     Cleanup completed                                 
                     INFO     Cleanup completed (container removed)             
                     INFO     Evaluation report saved to:                       
                              E:\MC-2027\analyze_data\out\eval_skills_runs\async
                              io-patterns__batch2\unnatural\rep0\eval\eval_repor
                              t_asyncio-patterns_use-agent-true_use-skill-one_20
-                             261208_120105.json                                
+                             261208_224339.json                                
 
 ============================================================
 EVALUATION RESULT SUMMARY
@@ -151,6 +159,6 @@ Container: benchmark_claude_batch2_asyncio-patterns_use-skill-one_use-agent-true
 Success: ✓
 
 Evaluation Scores:
-  Overall Score: 92.90%
-  ✗ L2 unit_test: 92.86%
+  Overall Score: 14.30%
+  ✗ L2 unit_test: 14.29%
 ============================================================
