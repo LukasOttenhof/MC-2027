@@ -3,3 +3,5 @@ tmp/
 data/
 hf_cache/
 analyze_data/out/eval_skills_runs/_home/
+analyze_data/out/eval_skills_emb.npz
+analyze_data/out/eval_skills_pool.parquet
