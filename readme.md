@@ -70,7 +70,9 @@ Token counts are summed from `message.usage` of the assistant messages in the se
   git checkout 4d3450d9216a590a8726fcb3604b5143daca776b
   git apply ../analyze_data/swe_skills_bench_rq2.patch
   ```
-  The patch (1) pins Claude Code 2.1.168 in the task images, runs them as the `dev` user and keeps the container alive with a plain shell, and (2) lets the harness install a skill other than the benchmark's own (`SWE_SKILL_DIR`, `SWE_SKILL_INVOKE_NAME`). `RQ2.ipynb` also applies the harness part itself if it is missing (idempotent).
+  The patch changes 12 files.
+  - **Dockerfiles (9):** the task images run as the `dev` user. Their main process is a plain shell, because the base image's command ran `sudo claude update` and then exited, which stopped the container mid-run. The `pytorch` image also clears the base image's `ENTRYPOINT`. The `node-ext` image adds `python` → `python3` and `pnpm` 10.30.2, which its hidden tests need. Claude Code 2.1.168 is already pinned in the upstream Dockerfiles.
+  - **Harness (3 files, 4 edits):** `SWE_SKILL_DIR` (the skill folder to install) and `SWE_SKILL_INVOKE_NAME` (its name and `/name` slash command) let a run install a skill other than the benchmark's own. With both unset, the harness behaves as upstream. Two fixes make the installed skill readable in the container: the copied file is named after its destination (`SKILL.md`), and `~/.claude` is owned by `dev`. `RQ2.ipynb` applies these four harness edits itself if they are missing.
 
 ### 2. Python (Windows side)
 
