@@ -1,0 +1,73 @@
+{
+  "skill_id": "risk-metrics-calculation",
+  "container_name": "benchmark_claude_batch9_risk-metrics-calculation_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T08:46:38.801435",
+  "end_time": "2026-12-17T08:46:50.392857",
+  "duration_sec": 11.591422,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.909,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.909,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.9090909090909091,
+        "message": "Tests failed: 10/11 (90.9%), required 100.0%",
+        "details": {
+          "total": 11,
+          "passed": 10,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "Import failed: Traceback (most recent call last):",
+            "attempted relative import with no known parent package",
+            "(1 == 0 or 'OK' in '')",
+            "attempted relative import with no known parent package\\n').returncode",
+            "attempted relative import with no known parent package\\n').stdout"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.909,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_risk_metrics_calculation.py -v --tb=short -rs",
+          "duration": 0.5384228229522705
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 08:46:38] Connecting to container: benchmark_claude_batch9_risk-metrics-calculation_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 08:46:38] Container status: exited",
+    "[2026-12-17 08:46:38] Container is not running, restarting...",
+    "[2026-12-17 08:46:38] Container restarted successfully",
+    "[2026-12-17 08:46:38] Using repo directory: /workspace/pyfolio",
+    "[2026-12-17 08:46:38] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-17 08:46:38] Using local tests directory: tests\\batch9",
+    "[2026-12-17 08:46:38] Regex match for test file in 'python -m pytest /workspace/tests/test_risk_metrics_calculation.py -v --tb=short': /workspace/tests/test_risk_metrics_calculation.py",
+    "[2026-12-17 08:46:38] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch9\\test_risk_metrics_calculation.py (exists: True)",
+    "[2026-12-17 08:46:38] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch9\\test_risk_metrics_calculation.py -> /tmp/benchmark_tests/test_risk_metrics_calculation.py",
+    "[2026-12-17 08:46:38] mkdir result: exit_code=0",
+    "[2026-12-17 08:46:39] Verify copy: -rw-rw-rw- 1 root root 6027 Nov 27 15:19 /tmp/benchmark_tests/test_risk_metrics_calculation.py\r\n",
+    "[2026-12-17 08:46:39] Test file copied successfully: test_risk_metrics_calculation.py",
+    "[2026-12-17 08:46:39] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch9\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 08:46:39] Updated test command: python -m pytest /tmp/benchmark_tests/test_risk_metrics_calculation.py -v --tb=short",
+    "[2026-12-17 08:46:39] Checking/installing pytest...",
+    "[2026-12-17 08:46:39] pytest already installed: pytest 9.0.2",
+    "[2026-12-17 08:46:39] Starting evaluation...",
+    "[2026-12-17 08:46:39] Evaluating with working_dir: /workspace/pyfolio",
+    "[2026-12-17 08:46:39] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.909,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.909,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.9090909090909091,\n      \"message\": \"Tests failed: 10/11 (90.9%), required 100.0%\",\n      \"details\": {\n        \"total\": 11,\n        \"passed\": 10,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"Import failed: Traceback (most recent call last):\",\n          \"attempted relative import with no known parent package\",\n          \"(1 == 0 or 'OK' in '')\",\n          \"attempted relative import with no known parent package\\\\n').returncode\",\n          \"attempted relative import with no known parent package\\\\n').stdout\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.909,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_risk_metrics_calculation.py -v --tb=short -rs\",\n        \"duration\": 0.5384228229522705\n      }\n    }\n  ]\n}",
+    "[2026-12-17 08:46:50] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

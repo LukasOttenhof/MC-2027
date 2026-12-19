@@ -5,6 +5,8 @@ major category in the terminal, and asks whether the label is correct. Answers a
 can quit (q) and run the script again to continue. At the end it prints the accuracy with a 95% Wilson interval.
 
 Run from analyze_data/:  python manual_verification_taxonomy.py
+
+In our analusis we use the first 100 skills from the sample.
 """
 import sys
 from pathlib import Path

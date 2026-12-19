@@ -1,0 +1,148 @@
+[12/17/26 05:07:10] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\go-mo
+                             nads-mo__batch7\unnatural\rep1\eval\eval_go-monads
+                             -mo_use-skill-one_use-agent-true_20261217_050710.l
+                             og                                                
+                    INFO     Starting evaluation for skill: go-monads-mo       
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\go-mo
+                             nads-mo__batch7\unnatural\rep1\config.yaml        
+                    INFO     Active batch: batch7                              
+                    INFO     Skill configuration loaded: Go Monads Mo          
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch7_go-monads-mo_use-skill-one
+                             _use-agent-true_claude-haiku-5-5                  
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch7_go-monads-mo_use-skill-one
+                             _use-agent-true_claude-haiku-5-5                  
+                    INFO     Found container:                                  
+                             benchmark_claude_batch7_go-monads-mo_use-skill-one
+                             _use-agent-true_claude-haiku-5-5 (status: exited) 
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch7_go-monads-mo_use-skill-one
+                             _use-agent-true_claude-haiku-5-5                  
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+[12/17/26 05:07:11] INFO     Container restarted: 95a5311d4a81                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/mo               
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch7         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_go_monads_mo.py -v          
+                             --tb=short': /workspace/tests/test_go_monads_mo.py
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch7\test_go_m
+                             onads_mo.py (exists: True)                        
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch7\test_go_m
+                             onads_mo.py ->                                    
+                             /tmp/benchmark_tests/test_go_monads_mo.py         
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 19366 Nov 27  
+                             15:19 /tmp/benchmark_tests/test_go_monads_mo.py   
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_go_monads_mo.py                              
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch7\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_go_monads_mo.py -v      
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/mo        
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_go_monads_mo.py -v      
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/mo                  
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_go_monads_mo.py         
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             19366 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_go_monads_mo.py         
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/mo    
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_go_monads_mo.py -v      
+                             --tb=short -rs                                    
+[12/17/26 05:07:29] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpi9jcwboc_test_output.txt        
+                    INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Evaluation completed: passed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "passed",                     
+                               "overall_score": 1.0,                           
+                               "total_evaluations": 1,                         
+                               "passed": 1,                                    
+                               "failed": 0,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Tests passed: 17/17 (100.0%)",  
+                                   "details": {                                
+                                     "total": 17,                              
+                                     "passed": 17,                             
+                                     "failed": 0,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [],                 
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 1.0,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_go_monads_mo.py -v      
+                             --tb=short -rs",                                  
+                                     "duration": 18.324017763137817            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/17/26 05:07:39] INFO     Container stopped: 95a5311d4a81                   
+                    INFO     Container removed: 95a5311d4a81                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\go-mo
+                             nads-mo__batch7\unnatural\rep1\eval\eval_report_go
+                             -monads-mo_use-agent-true_use-skill-one_20261217_0
+                             50710.json                                        
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: go-monads-mo
+Container: benchmark_claude_batch7_go-monads-mo_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 100.00%
+  ✓ L2 unit_test: 100.00%
+============================================================

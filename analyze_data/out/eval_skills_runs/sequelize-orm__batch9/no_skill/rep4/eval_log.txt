@@ -1,0 +1,178 @@
+[12/18/26 21:42:14] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\seque
+                             lize-orm__batch9\no_skill\rep4\eval\eval_sequelize
+                             -orm_use-skill-false_use-agent-true_20261218_21421
+                             4.log                                             
+                    INFO     Starting evaluation for skill: sequelize-orm      
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\seque
+                             lize-orm__batch9\no_skill\rep4\config.yaml        
+                    INFO     Active batch: batch9                              
+                    INFO     Skill configuration loaded: Sequelize Orm         
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch9_sequelize-orm_use-skill-fa
+                             lse_use-agent-true_claude-haiku-5-5               
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch9_sequelize-orm_use-skill-fa
+                             lse_use-agent-true_claude-haiku-5-5               
+                    INFO     Found container:                                  
+                             benchmark_claude_batch9_sequelize-orm_use-skill-fa
+                             lse_use-agent-true_claude-haiku-5-5 (status:      
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch9_sequelize-orm_use-skill-fa
+                             lse_use-agent-true_claude-haiku-5-5               
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: cd0a77109904                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/sequelize        
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch9         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_sequelize_orm.py -v         
+                             --tb=short':                                      
+                             /workspace/tests/test_sequelize_orm.py            
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch9\test_sequ
+                             elize_orm.py (exists: True)                       
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch9\test_sequ
+                             elize_orm.py ->                                   
+                             /tmp/benchmark_tests/test_sequelize_orm.py        
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 22768 Nov 27  
+                             15:19 /tmp/benchmark_tests/test_sequelize_orm.py  
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_sequelize_orm.py                             
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch9\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_sequelize_orm.py -v     
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+[12/18/26 21:42:15] INFO     pytest already installed: pytest 9.2.0            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/sequelize 
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_sequelize_orm.py -v     
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/sequelize           
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_sequelize_orm.py        
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             22768 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_sequelize_orm.py        
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/sequelize python -m pytest
+                             /tmp/benchmark_tests/test_sequelize_orm.py -v     
+                             --tb=short -rs                                    
+[12/18/26 21:42:25] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpl72b577__test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.29)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.286,                         
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.286,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.2857142857142857,                
+                                   "message": "Tests failed: 4/14 (28.6%),     
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 14,                              
+                                     "passed": 4,                              
+                                     "failed": 10,                             
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "mocha spec failed (Sale model shape /  
+                             completed default).",                             
+                                       "1 == 0",                               
+                                       "libxml2.so.2: cannot open shared object
+                             file: No such file or directory\\n    at          
+                             Object.Module._extensions..node                   
+                             (node:internal/modules/cjs/loader:1661:18)\\n     
+                             at Module.load (node:internal/modules/cj",        
+                                       "mocha spec failed (completed-only      
+                             aggregation).",                                   
+                                       "mocha spec failed (all-incomplete      
+                             region excluded).",                               
+                                       "mocha spec failed (numeric (non-string)
+                             aggregate typing).",                              
+                                       "mocha spec failed (total-desc /        
+                             region-asc ordering).",                           
+                                       "mocha spec failed (strict total-desc   
+                             ordering (no tie)).",                             
+                                       "mocha spec failed (per-region min/max  
+                             correctness).",                                   
+                                       "mocha spec failed (empty result when no
+                             completed sales).",                               
+                                       "mocha spec failed (single completed row
+                             aggregate).",                                     
+                                       "mocha spec failed (agent-supplied      
+                             sales-summary.test.ts)."                          
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.286,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_sequelize_orm.py -v     
+                             --tb=short -rs",                                  
+                                     "duration": 10.034146547317505            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 21:42:35] INFO     Container stopped: cd0a77109904                   
+[12/18/26 21:42:36] INFO     Container removed: cd0a77109904                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\seque
+                             lize-orm__batch9\no_skill\rep4\eval\eval_report_se
+                             quelize-orm_use-agent-true_use-skill-false_2026121
+                             8_214214.json                                     
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: sequelize-orm
+Container: benchmark_claude_batch9_sequelize-orm_use-skill-false_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 28.60%
+  ✗ L2 unit_test: 28.57%
+============================================================

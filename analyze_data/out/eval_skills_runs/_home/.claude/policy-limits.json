@@ -1,5 +1,8 @@
 {
   "restrictions": {
+    "allow_joyful_ocean": {
+      "allowed": false
+    },
     "allow_computer_use": {
       "allowed": true
     },

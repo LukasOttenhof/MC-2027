@@ -1,0 +1,47 @@
+global:
+  workspace_dir: /workspace
+  golden_reference_dir: /tmp/golden_reference
+  reports_dir: ./outputs/reports
+  log_level: INFO
+  tasks_dir: tasks
+  tests_dir: tests
+  batches:
+  - batch5
+  active_batch: batch5
+  network_mode: bridge
+  container_backend: docker
+skills:
+- id: terraform-testing
+  name: Terraform Testing
+  description: See task file for detailed mission requirements.
+  type: feature
+  repo:
+    url: https://github.com/terraform-aws-modules/terraform-aws-vpc
+    commit: 3ffbd46fb1c7733e1b34d8666893280454e27436
+    sparse_checkout: []
+  environment:
+    base_image: zhangyiiiiii/swe-skills-bench-python-cli2168:latest
+    dockerfile: ''
+    build_context: ''
+    build_args: {}
+    env_vars: {}
+    setup_commands:
+    - wget -qO /tmp/tf.zip https://releases.hashicorp.com/terraform/1.9.8/terraform_1.9.8_linux_amd64.zip
+      && python3 -c "import zipfile,os; zipfile.ZipFile('/tmp/tf.zip').extractall('/usr/local/bin/');
+      os.chmod('/usr/local/bin/terraform',0o755)"
+    pre_process: null
+    limits:
+      cpus: '4'
+      memory: 8g
+      timeout_per_command: 600
+      max_iterations: 1
+      total_timeout_sec: 2400
+    evaluation:
+    - level: L2
+      method: unit_test
+      enabled: true
+      params:
+        test_command: python -m pytest /workspace/tests/test_terraform_testing.py
+          -v --tb=short
+        min_pass_rate: 1.0
+        timeout: 300

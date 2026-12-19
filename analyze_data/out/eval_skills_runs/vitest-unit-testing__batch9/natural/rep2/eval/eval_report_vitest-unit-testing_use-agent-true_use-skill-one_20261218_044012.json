@@ -1,0 +1,67 @@
+{
+  "skill_id": "vitest-unit-testing",
+  "container_name": "benchmark_claude_batch9_vitest-unit-testing_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-18T04:40:12.297345",
+  "end_time": "2026-12-18T04:40:33.507341",
+  "duration_sec": 21.209996,
+  "evaluation_scores": {
+    "overall_status": "passed",
+    "overall_score": 1.0,
+    "total_evaluations": 1,
+    "passed": 1,
+    "failed": 0,
+    "level_scores": {
+      "L2": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Tests passed: 18/18 (100.0%)",
+        "details": {
+          "total": 18,
+          "passed": 18,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 1.0,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_vitest_unit_testing.py -v --tb=short -rs",
+          "duration": 9.418980360031128
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-18 04:40:12] Connecting to container: benchmark_claude_batch9_vitest-unit-testing_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-18 04:40:12] Container status: exited",
+    "[2026-12-18 04:40:12] Container is not running, restarting...",
+    "[2026-12-18 04:40:12] Container restarted successfully",
+    "[2026-12-18 04:40:12] Using repo directory: /workspace/vite",
+    "[2026-12-18 04:40:12] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-18 04:40:12] Using local tests directory: tests\\batch9",
+    "[2026-12-18 04:40:12] Regex match for test file in 'python -m pytest /workspace/tests/test_vitest_unit_testing.py -v --tb=short': /workspace/tests/test_vitest_unit_testing.py",
+    "[2026-12-18 04:40:12] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch9\\test_vitest_unit_testing.py (exists: True)",
+    "[2026-12-18 04:40:12] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch9\\test_vitest_unit_testing.py -> /tmp/benchmark_tests/test_vitest_unit_testing.py",
+    "[2026-12-18 04:40:12] mkdir result: exit_code=0",
+    "[2026-12-18 04:40:12] Verify copy: -rw-rw-rw- 1 root root 19054 Nov 27 15:19 /tmp/benchmark_tests/test_vitest_unit_testing.py\r\n",
+    "[2026-12-18 04:40:12] Test file copied successfully: test_vitest_unit_testing.py",
+    "[2026-12-18 04:40:12] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch9\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-18 04:40:12] Updated test command: python -m pytest /tmp/benchmark_tests/test_vitest_unit_testing.py -v --tb=short",
+    "[2026-12-18 04:40:12] Checking/installing pytest...",
+    "[2026-12-18 04:40:12] pytest already installed: pytest 9.2.0",
+    "[2026-12-18 04:40:12] Starting evaluation...",
+    "[2026-12-18 04:40:12] Evaluating with working_dir: /workspace/vite",
+    "[2026-12-18 04:40:22] Evaluation completed: {\n  \"overall_status\": \"passed\",\n  \"overall_score\": 1.0,\n  \"total_evaluations\": 1,\n  \"passed\": 1,\n  \"failed\": 0,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Tests passed: 18/18 (100.0%)\",\n      \"details\": {\n        \"total\": 18,\n        \"passed\": 18,\n        \"failed\": 0,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 1.0,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_vitest_unit_testing.py -v --tb=short -rs\",\n        \"duration\": 9.418980360031128\n      }\n    }\n  ]\n}",
+    "[2026-12-18 04:40:33] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

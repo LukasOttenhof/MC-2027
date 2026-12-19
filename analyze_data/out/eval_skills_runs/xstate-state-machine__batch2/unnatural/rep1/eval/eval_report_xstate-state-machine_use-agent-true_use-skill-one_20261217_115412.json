@@ -1,0 +1,71 @@
+{
+  "skill_id": "xstate-state-machine",
+  "container_name": "benchmark_claude_batch2_xstate-state-machine_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T11:54:12.986906",
+  "end_time": "2026-12-17T11:54:51.432370",
+  "duration_sec": 38.445464,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.923,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.923,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.9230769230769231,
+        "message": "Tests failed: 12/13 (92.3%), required 100.0%",
+        "details": {
+          "total": 13,
+          "passed": 12,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "edit-then-reconfirm scenario failed:",
+            "expected 'payment' to be 'confirmed' // Object.is equality",
+            "False"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.923,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_xstate_state_machine.py -v --tb=short -rs",
+          "duration": 25.954257249832153
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 11:54:12] Connecting to container: benchmark_claude_batch2_xstate-state-machine_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 11:54:13] Container status: exited",
+    "[2026-12-17 11:54:13] Container is not running, restarting...",
+    "[2026-12-17 11:54:13] Container restarted successfully",
+    "[2026-12-17 11:54:13] Using repo directory: /workspace/xstate",
+    "[2026-12-17 11:54:13] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-17 11:54:13] Using local tests directory: tests\\batch2",
+    "[2026-12-17 11:54:13] Regex match for test file in 'python -m pytest /workspace/tests/test_xstate_state_machine.py -v --tb=short': /workspace/tests/test_xstate_state_machine.py",
+    "[2026-12-17 11:54:13] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_xstate_state_machine.py (exists: True)",
+    "[2026-12-17 11:54:13] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_xstate_state_machine.py -> /tmp/benchmark_tests/test_xstate_state_machine.py",
+    "[2026-12-17 11:54:13] mkdir result: exit_code=0",
+    "[2026-12-17 11:54:13] Verify copy: -rw-rw-rw- 1 root root 25191 Nov 27 15:19 /tmp/benchmark_tests/test_xstate_state_machine.py\r\n",
+    "[2026-12-17 11:54:13] Test file copied successfully: test_xstate_state_machine.py",
+    "[2026-12-17 11:54:13] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 11:54:13] Updated test command: python -m pytest /tmp/benchmark_tests/test_xstate_state_machine.py -v --tb=short",
+    "[2026-12-17 11:54:13] Checking/installing pytest...",
+    "[2026-12-17 11:54:13] pytest already installed: pytest 9.2.0",
+    "[2026-12-17 11:54:13] Starting evaluation...",
+    "[2026-12-17 11:54:13] Evaluating with working_dir: /workspace/xstate",
+    "[2026-12-17 11:54:39] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.923,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.923,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.9230769230769231,\n      \"message\": \"Tests failed: 12/13 (92.3%), required 100.0%\",\n      \"details\": {\n        \"total\": 13,\n        \"passed\": 12,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"edit-then-reconfirm scenario failed:\",\n          \"expected 'payment' to be 'confirmed' // Object.is equality\",\n          \"False\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.923,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_xstate_state_machine.py -v --tb=short -rs\",\n        \"duration\": 25.954257249832153\n      }\n    }\n  ]\n}",
+    "[2026-12-17 11:54:51] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

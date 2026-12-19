@@ -1,0 +1,1 @@
+c:\Python313\python.exe main.py run -s bats-shell-testing --config e:\MC-2027\analyze_data\out\eval_skills_runs\bats-shell-testing__batch7\no_skill\rep4\config.yaml --skill-mode none -o e:\MC-2027\analyze_data\out\eval_skills_runs\bats-shell-testing__batch7\no_skill\rep4\interact

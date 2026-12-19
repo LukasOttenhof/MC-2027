@@ -1,0 +1,151 @@
+[12/17/26 11:11:49] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\vites
+                             t-unit-testing__batch9\unnatural\rep1\eval\eval_vi
+                             test-unit-testing_use-skill-one_use-agent-true_202
+                             61217_111149.log                                  
+                    INFO     Starting evaluation for skill: vitest-unit-testing
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\vites
+                             t-unit-testing__batch9\unnatural\rep1\config.yaml 
+                    INFO     Active batch: batch9                              
+                    INFO     Skill configuration loaded: Vitest Unit Testing   
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch9_vitest-unit-testing_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5           
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch9_vitest-unit-testing_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5           
+                    INFO     Found container:                                  
+                             benchmark_claude_batch9_vitest-unit-testing_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5 (status:  
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch9_vitest-unit-testing_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5           
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 3b6bfdbb509a                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/vite             
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch9         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_vitest_unit_testing.py -v   
+                             --tb=short':                                      
+                             /workspace/tests/test_vitest_unit_testing.py      
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch9\test_vite
+                             st_unit_testing.py (exists: True)                 
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch9\test_vite
+                             st_unit_testing.py ->                             
+                             /tmp/benchmark_tests/test_vitest_unit_testing.py  
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 19054 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_vitest_unit_testing.py  
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_vitest_unit_testing.py                       
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch9\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_vitest_unit_testing.py  
+                             -v --tb=short                                     
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.2.0            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/vite      
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_vitest_unit_testing.py  
+                             -v --tb=short                                     
+                    INFO     Working directory: /workspace/vite                
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_vitest_unit_testing.py  
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             19054 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_vitest_unit_testing.py  
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/vite  
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_vitest_unit_testing.py  
+                             -v --tb=short -rs                                 
+[12/17/26 11:12:06] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpptz19kiv_test_output.txt        
+                    INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Evaluation completed: passed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "passed",                     
+                               "overall_score": 1.0,                           
+                               "total_evaluations": 1,                         
+                               "passed": 1,                                    
+                               "failed": 0,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Tests passed: 18/18 (100.0%)",  
+                                   "details": {                                
+                                     "total": 18,                              
+                                     "passed": 18,                             
+                                     "failed": 0,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [],                 
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 1.0,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_vitest_unit_testing.py  
+                             -v --tb=short -rs",                               
+                                     "duration": 16.960992336273193            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/17/26 11:12:17] INFO     Container stopped: 3b6bfdbb509a                   
+[12/17/26 11:12:19] INFO     Container removed: 3b6bfdbb509a                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\vites
+                             t-unit-testing__batch9\unnatural\rep1\eval\eval_re
+                             port_vitest-unit-testing_use-agent-true_use-skill-
+                             one_20261217_111149.json                          
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: vitest-unit-testing
+Container: benchmark_claude_batch9_vitest-unit-testing_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 100.00%
+  ✓ L2 unit_test: 100.00%
+============================================================

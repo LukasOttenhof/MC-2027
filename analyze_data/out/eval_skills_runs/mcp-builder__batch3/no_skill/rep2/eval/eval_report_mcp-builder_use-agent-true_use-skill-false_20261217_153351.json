@@ -1,0 +1,91 @@
+{
+  "skill_id": "mcp-builder",
+  "container_name": "benchmark_claude_batch3_mcp-builder_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T15:33:51.096627",
+  "end_time": "2026-12-17T15:34:07.415518",
+  "duration_sec": 16.318891,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.882,
+    "total_evaluations": 2,
+    "passed": 1,
+    "failed": 1,
+    "level_scores": {
+      "L1": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "average_score": 0.765,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Build succeeded",
+        "details": {
+          "command": "cd src/markdown-sqlite && npm run build",
+          "exit_code": 0,
+          "duration": 1.143611192703247
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.7647058823529411,
+        "message": "Tests failed: 13/17 (76.5%), required 100.0%",
+        "details": {
+          "total": 17,
+          "passed": 13,
+          "failed": 4,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "inputSchema should include type definitions",
+            "('\"type\"' in 'import { ErrorCode, McpError, type Tool } from \"@modelcontextprotocol/sdk/types.js\";\\nimport { Ajv, type ErrorObject } from \"ajv\";\\nimport type { SectionType } from \"./database.js\";\\n\\ne",
+            "Pagination should include has_more indicator",
+            "('has_more' in 'export interface PageCursor {\\n  createdAt: string;\\n  id: string;\\n  tag?: string;\\n  createdAfter?: string;\\n}\\n\\ninterface WireCursor {\\n  c: string;\\n  i: string;\\n  t?: string;\\n ",
+            "Missing MCP error codes. Found: {'-32603'}, Required: {'-32602', '-32603'}",
+            "False",
+            "package.json should include MCP SDK dependency. Found deps: ['@modelcontextprotocol/sdk', 'ajv', 'better-sqlite3', '@types/better-sqlite3', '@types/node', 'shx', 'typescript']"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.765,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_mcp_builder.py -v --tb=short -rs",
+          "duration": 4.282200813293457
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 15:33:51] Connecting to container: benchmark_claude_batch3_mcp-builder_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 15:33:51] Container status: exited",
+    "[2026-12-17 15:33:51] Container is not running, restarting...",
+    "[2026-12-17 15:33:51] Container restarted successfully",
+    "[2026-12-17 15:33:51] Using repo directory: /workspace/servers",
+    "[2026-12-17 15:33:51] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-17 15:33:51] Using local tests directory: tests\\batch3",
+    "[2026-12-17 15:33:51] Regex match for test file in 'python -m pytest /workspace/tests/test_mcp_builder.py -v --tb=short': /workspace/tests/test_mcp_builder.py",
+    "[2026-12-17 15:33:51] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\test_mcp_builder.py (exists: True)",
+    "[2026-12-17 15:33:51] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\test_mcp_builder.py -> /tmp/benchmark_tests/test_mcp_builder.py",
+    "[2026-12-17 15:33:51] mkdir result: exit_code=0",
+    "[2026-12-17 15:33:51] Verify copy: -rw-rw-rw- 1 root root 8647 Nov 27 15:19 /tmp/benchmark_tests/test_mcp_builder.py\r\n",
+    "[2026-12-17 15:33:51] Test file copied successfully: test_mcp_builder.py",
+    "[2026-12-17 15:33:51] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 15:33:51] Updated test command: python -m pytest /tmp/benchmark_tests/test_mcp_builder.py -v --tb=short",
+    "[2026-12-17 15:33:51] Checking/installing pytest...",
+    "[2026-12-17 15:33:51] pytest already installed: pytest 9.0.2",
+    "[2026-12-17 15:33:51] Starting evaluation...",
+    "[2026-12-17 15:33:51] Evaluating with working_dir: /workspace/servers",
+    "[2026-12-17 15:33:56] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.882,\n  \"total_evaluations\": 2,\n  \"passed\": 1,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    },\n    \"L2\": {\n      \"average_score\": 0.765,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Build succeeded\",\n      \"details\": {\n        \"command\": \"cd src/markdown-sqlite && npm run build\",\n        \"exit_code\": 0,\n        \"duration\": 1.143611192703247\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.7647058823529411,\n      \"message\": \"Tests failed: 13/17 (76.5%), required 100.0%\",\n      \"details\": {\n        \"total\": 17,\n        \"passed\": 13,\n        \"failed\": 4,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"inputSchema should include type definitions\",\n          \"('\\\"type\\\"' in 'import { ErrorCode, McpError, type Tool } from \\\"@modelcontextprotocol/sdk/types.js\\\";\\\\nimport { Ajv, type ErrorObject } from \\\"ajv\\\";\\\\nimport type { SectionType } from \\\"./database.js\\\";\\\\n\\\\ne\",\n          \"Pagination should include has_more indicator\",\n          \"('has_more' in 'export interface PageCursor {\\\\n  createdAt: string;\\\\n  id: string;\\\\n  tag?: string;\\\\n  createdAfter?: string;\\\\n}\\\\n\\\\ninterface WireCursor {\\\\n  c: string;\\\\n  i: string;\\\\n  t?: string;\\\\n \",\n          \"Missing MCP error codes. Found: {'-32603'}, Required: {'-32602', '-32603'}\",\n          \"False\",\n          \"package.json should include MCP SDK dependency. Found deps: ['@modelcontextprotocol/sdk', 'ajv', 'better-sqlite3', '@types/better-sqlite3', '@types/node', 'shx', 'typescript']\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.765,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_mcp_builder.py -v --tb=short -rs\",\n        \"duration\": 4.282200813293457\n      }\n    }\n  ]\n}",
+    "[2026-12-17 15:34:07] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

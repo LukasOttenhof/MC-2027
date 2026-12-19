@@ -1,0 +1,85 @@
+{
+  "skill_id": "similarity-search-patterns",
+  "container_name": "benchmark_claude_batch6_similarity-search-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-18T22:10:22.265224",
+  "end_time": "2026-12-18T22:10:49.854086",
+  "duration_sec": 27.588862,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.5,
+    "total_evaluations": 2,
+    "passed": 1,
+    "failed": 1,
+    "level_scores": {
+      "L1": {
+        "average_score": 0.0,
+        "pass_rate": 0.0
+      },
+      "L2": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "failed",
+        "score": 0.0,
+        "message": "Build failed with exit code 2",
+        "details": {
+          "command": "make milvus",
+          "exit_code": 2,
+          "expected_exit_code": 0,
+          "error_summary": "go: downloading go1.24.12 (linux/amd64)\r\nDownload milvus-proto repo ...\r\n/workspace/milvus/cmake_build/thirdparty /workspace/milvus\r\nCloning into 'milvus-proto'...\r\nremote: Enumerating objects: 4076, done.\u001b[K\r",
+          "full_output": "go: downloading go1.24.12 (linux/amd64)\r\nDownload milvus-proto repo ...\r\n/workspace/milvus/cmake_build/thirdparty /workspace/milvus\r\nCloning into 'milvus-proto'...\r\nremote: Enumerating objects: 4076, done.\u001b[K\r\nremote: Counting objects:   0% (1/1185)\u001b[K\rremote: Counting objects:   1% (12/1185)\u001b[K\rremote: Counting objects:   2% (24/1185)\u001b[K\rremote: Counting objects:   3% (36/1185)\u001b[K\rremote: Counting objects:   4% (48/1185)\u001b[K\rremote: Counting objects:   5% (60/1185)\u001b[K\rremote: Counting objects:   6% (72/1185)\u001b[K\rremote: Counting objects:   7% (83/1185)\u001b[K\rremote: Counting objects:   8% (95/1185)\u001b[K\rremote: Counting objects:   9% (107/1185)\u001b[K\rremote: Counting objects:  10% (119/1185)\u001b[K\rremote: Counting objects:  11% (131/1185)\u001b[K\rremote: Counting objects:  12% (143/1185)\u001b[K\rremote: Counting objects:  13% (155/1185)\u001b[K\rremote: Counting objects:  14% (166/1185)\u001b[K\rremote: Counting objects:  15% (178/1185)\u001b[K\rremote: Counting objects:  16% (190/1185)\u001b[K\rremote: Counting objects:  17% (202/1185)\u001b[K\rremote: Counting objects:  18% (214/1185)\u001b[K\rremote: Counting objects:  19% (226/1185)\u001b[K\rremote: Counting objects:  20% (237/1185)\u001b[K\rremote: Counting objects:  21% (249/1185)\u001b[K\rremote: Counting objects:  22% (261/1185)\u001b[K\rremote: Counting objects:  23% (273/1185)\u001b[K\rremote: Counting objects:  24% (285/1185)\u001b[K\rremote: Counting objects:  25% (297/1185)\u001b[K\rremote: Counting objects:  26% (309/1185)\u001b[K\rremote: Counting objects:  27% (320/1185)\u001b[K\rremote: Counting objects:  28% (332/1185)\u001b[K\rremote: Counting objects:  29% (344/1185)\u001b[K\rremote: Counting objects:  30% (356/1185)\u001b[K\rremote: Counting objects:  31% (368/1185)\u001b[K\rremote: Counting objects:  32% (380/1185)\u001b[K\rremote: Counting objects:  33% (392/1185)\u001b[K\rremote: Counting objects:  34% (403/1185)\u001b[K\rremote: Counting objects:  35% (415/1185)\u001b[K\rremote: Counting objects:  36% (427/1185)\u001b[K\rremote: Counting objects:  37% (439/1185)\u001b[K\rremote: Counting objects:  38% (451/1185)\u001b[K\rremote: Counting objects:  39% (463/1185)\u001b[K\rremote: Counting objects:  40% (474/1185)\u001b[K\rremote: Counting objects:  41% (486/1185)\u001b[K\rremote: Counting objects:  42% (498/1185)\u001b[K\rremote: Counting objects:  43% (510/1185)\u001b[K\rremote: Counting objects:  44% (522/1185)\u001b[K\rremote: Counting objects:  45% (534/1185)\u001b[K\rremote: Counting objects:  46% (546/1185)\u001b[K\rremote: Counting objects:  47% (557/1185)\u001b[K\rremote: Counting objects:  48% (569/1185)\u001b[K\rremote: Counting objects:  49% (581/1185)\u001b[K\rremote: Counting objects:  50% (593/1185)\u001b[K\rremote: Counting objects:  51% (605/1185)\u001b[K\rremote: Counting objects:  52% (617/1185)\u001b[K\rremote: Counting objects:  53% (629/1185)\u001b[K\rremote: Counting objects:  54% (640/1185)\u001b[K\rremote: Counting objects:  55% (652/1185)\u001b[K\rremote: Counting objects:  56% (664/1185)\u001b[K\rremote: Counting objects:  57% (676/1185)\u001b[K\rremote: Counting objects:  58% (688/1185)\u001b[K\rremote: Counting objects:  59% (700/1185)\u001b[K\rremote: Counting objects:  60% (711/1185)\u001b[K\rremote: Counting objects:  61% (723/1185)\u001b[K\rremote: Counting objects:  62% (735/1185)\u001b[K\rremote: Counting objects:  63% (747/1185)\u001b[K\rremote: Counting objects:  64% (759/1185)\u001b[K\rremote: Counting objects:  65% (771/1185)\u001b[K\rremote: Counting objects:  66% (783/1185)\u001b[K\rremote: Counting objects:  67% (794/1185)\u001b[K\rremote: Counting objects:  68% (806/1185)\u001b[K\rremote: Counting objects:  69% (818/1185)\u001b[K\rremote: Counting objects:  70% (830/1185)\u001b[K\rremote: Counting objects:  71% (842/1185)\u001b[K\rremote: Counting objects:  72% (854/1185)\u001b[K\rremote: Counting objects:  73% (866/1185)\u001b[K\rremote: Counting objects:  74% (877/1185)\u001b[K\rremote: Counting objects:  75% (889/1185)\u001b[K\rremote: Counting objects:  76% (901/1185)\u001b[K\rremote: Counting objects:  77% (913/1185)\u001b[K\rremote: Counting objects:  78% (925/1185)\u001b[K\rremote: Counting objects:  79% (937/1185)\u001b[K\rremote: Counting objects:  80% (948/1185)\u001b[K\rremote: Counting objects:  81% (960/1185)\u001b[K\rremote: Counting objects:  82% (972/1185)\u001b[K\rremote: Counting objects:  83% (984/1185)\u001b[K\rremote: Counting objects:  84% (996/1185)\u001b[K\rremote: Counting objects:  85% (1008/1185)\u001b[K\rremote: Counting objects:  86% (1020/1185)\u001b[K\rremote: Counting objects:  87% (1031/1185)\u001b[K\rremote: Counting objects:  88% (1043/1185)\u001b[K\rremote: Counting objects:  89% (1055/1185)\u001b[K\rremote: Counting objects:  90% (1067/1185)\u001b[K\rremote: Counting objects:  91% (1079/1185)\u001b[K\rremote: Counting objects:  92% (1091/1185)\u001b[K\rremote: Counting objects:  93% (1103/1185)\u001b[K\rremote: Counting objects:  94% (1114/1185)\u001b[K\rremote: Counting objects:  95% (1126/1185)\u001b[K\rremote: Counting objects:  96% (1138/1185)\u001b[K\rremote: Counting objects:  97% (1150/1185)\u001b[K\rremote: Counting objects:  98% (1162/1185)\u001b[K\rremote: Counting objects:  99% (1174/1185)\u001b[K\rremote: Counting objects: 100% (1185/1185)\u001b[K\rremote: Counting objects: 100% (1185/1185), done.\u001b[K\r\nremote: Compressing objects:   0% (1/119)\u001b[K\rremote: Compressing objects:   1% (2/119)\u001b[K\rremote: Compressing objects:   2% (3/119)\u001b[K\rremote: Compressing objects:   3% (4/119)\u001b[K\rremot"
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Tests passed: 17/17 (100.0%)",
+        "details": {
+          "total": 17,
+          "passed": 17,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 1.0,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_similarity_search_patterns.py -v --tb=short -rs",
+          "duration": 0.26410984992980957
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-18 22:10:22] Connecting to container: benchmark_claude_batch6_similarity-search-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-18 22:10:22] Container status: exited",
+    "[2026-12-18 22:10:22] Container is not running, restarting...",
+    "[2026-12-18 22:10:22] Container restarted successfully",
+    "[2026-12-18 22:10:22] Using repo directory: /workspace/milvus",
+    "[2026-12-18 22:10:22] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-18 22:10:22] Using local tests directory: tests\\batch6",
+    "[2026-12-18 22:10:22] Regex match for test file in 'python -m pytest /workspace/tests/test_similarity_search_patterns.py -v --tb=short': /workspace/tests/test_similarity_search_patterns.py",
+    "[2026-12-18 22:10:22] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_similarity_search_patterns.py (exists: True)",
+    "[2026-12-18 22:10:22] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_similarity_search_patterns.py -> /tmp/benchmark_tests/test_similarity_search_patterns.py",
+    "[2026-12-18 22:10:22] mkdir result: exit_code=0",
+    "[2026-12-18 22:10:22] Verify copy: -rw-rw-rw- 1 root root 6832 Nov 27 15:19 /tmp/benchmark_tests/test_similarity_search_patterns.py\r\n",
+    "[2026-12-18 22:10:22] Test file copied successfully: test_similarity_search_patterns.py",
+    "[2026-12-18 22:10:22] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-18 22:10:22] Updated test command: python -m pytest /tmp/benchmark_tests/test_similarity_search_patterns.py -v --tb=short",
+    "[2026-12-18 22:10:22] Checking/installing pytest...",
+    "[2026-12-18 22:10:22] pytest already installed: pytest 9.0.2",
+    "[2026-12-18 22:10:22] Starting evaluation...",
+    "[2026-12-18 22:10:22] Evaluating with working_dir: /workspace/milvus",
+    "[2026-12-18 22:10:38] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.5,\n  \"total_evaluations\": 2,\n  \"passed\": 1,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 0.0,\n      \"pass_rate\": 0.0\n    },\n    \"L2\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"failed\",\n      \"score\": 0.0,\n      \"message\": \"Build failed with exit code 2\",\n      \"details\": {\n        \"command\": \"make milvus\",\n        \"exit_code\": 2,\n        \"expected_exit_code\": 0,\n        \"error_summary\": \"go: downloading go1.24.12 (linux/amd64)\\r\\nDownload milvus-proto repo ...\\r\\n/workspace/milvus/cmake_build/thirdparty /workspace/milvus\\r\\nCloning into 'milvus-proto'...\\r\\nremote: Enumerating objects: 4076, done.\\u001b[K\\r\",\n        \"full_output\": \"go: downloading go1.24.12 (linux/amd64)\\r\\nDownload milvus-proto repo ...\\r\\n/workspace/milvus/cmake_build/thirdparty /workspace/milvus\\r\\nCloning into 'milvus-proto'...\\r\\nremote: Enumerating objects: 4076, done.\\u001b[K\\r\\nremote: Counting objects:   0% (1/1185)\\u001b[K\\rremote: Counting objects:   1% (12/1185)\\u001b[K\\rremote: Counting objects:   2% (24/1185)\\u001b[K\\rremote: Counting objects:   3% (36/1185)\\u001b[K\\rremote: Counting objects:   4% (48/1185)\\u001b[K\\rremote: Counting objects:   5% (60/1185)\\u001b[K\\rremote: Counting objects:   6% (72/1185)\\u001b[K\\rremote: Counting objects:   7% (83/1185)\\u001b[K\\rremote: Counting objects:   8% (95/1185)\\u001b[K\\rremote: Counting objects:   9% (107/1185)\\u001b[K\\rremote: Counting objects:  10% (119/1185)\\u001b[K\\rremote: Counting objects:  11% (131/1185)\\u001b[K\\rremote: Counting objects:  12% (143/1185)\\u001b[K\\rremote: Counting objects:  13% (155/1185)\\u001b[K\\rremote: Counting objects:  14% (166/1185)\\u001b[K\\rremote: Counting objects:  15% (178/1185)\\u001b[K\\rremote: Counting objects:  16% (190/1185)\\u001b[K\\rremote: Counting objects:  17% (202/1185)\\u001b[K\\rremote: Counting objects:  18% (214/1185)\\u001b[K\\rremote: Counting objects:  19% (226/1185)\\u001b[K\\rremote: Counting objects:  20% (237/1185)\\u001b[K\\rremote: Counting objects:  21% (249/1185)\\u001b[K\\rremote: Counting objects:  22% (261/1185)\\u001b[K\\rremote: Counting objects:  23% (273/1185)\\u001b[K\\rremote: Counting objects:  24% (285/1185)\\u001b[K\\rremote: Counting objects:  25% (297/1185)\\u001b[K\\rremote: Counting objects:  26% (309/1185)\\u001b[K\\rremote: Counting objects:  27% (320/1185)\\u001b[K\\rremote: Counting objects:  28% (332/1185)\\u001b[K\\rremote: Counting objects:  29% (344/1185)\\u001b[K\\rremote: Counting objects:  30% (356/1185)\\u001b[K\\rremote: Counting objects:  31% (368/1185)\\u001b[K\\rremote: Counting objects:  32% (380/1185)\\u001b[K\\rremote: Counting objects:  33% (392/1185)\\u001b[K\\rremote: Counting objects:  34% (403/1185)\\u001b[K\\rremote: Counting objects:  35% (415/1185)\\u001b[K\\rremote: Counting objects:  36% (427/1185)\\u001b[K\\rremote: Counting objects:  37% (439/1185)\\u001b[K\\rremote: Counting objects:  38% (451/1185)\\u001b[K\\rremote: Counting objects:  39% (463/1185)\\u001b[K\\rremote: Counting objects:  40% (474/1185)\\u001b[K\\rremote: Counting objects:  41% (486/1185)\\u001b[K\\rremote: Counting objects:  42% (498/1185)\\u001b[K\\rremote: Counting objects:  43% (510/1185)\\u001b[K\\rremote: Counting objects:  44% (522/1185)\\u001b[K\\rremote: Counting objects:  45% (534/1185)\\u001b[K\\rremote: Counting objects:  46% (546/1185)\\u001b[K\\rremote: Counting objects:  47% (557/1185)\\u001b[K\\rremote: Counting objects:  48% (569/1185)\\u001b[K\\rremote: Counting objects:  49% (581/1185)\\u001b[K\\rremote: Counting objects:  50% (593/1185)\\u001b[K\\rremote: Counting objects:  51% (605/1185)\\u001b[K\\rremote: Counting objects:  52% (617/1185)\\u001b[K\\rremote: Counting objects:  53% (629/1185)\\u001b[K\\rremote: Counting objects:  54% (640/1185)\\u001b[K\\rremote: Counting objects:  55% (652/1185)\\u001b[K\\rremote: Counting objects:  56% (664/1185)\\u001b[K\\rremote: Counting objects:  57% (676/1185)\\u001b[K\\rremote: Counting objects:  58% (688/1185)\\u001b[K\\rremote: Counting objects:  59% (700/1185)\\u001b[K\\rremote: Counting objects:  60% (711/1185)\\u001b[K\\rremote: Counting objects:  61% (723/1185)\\u001b[K\\rremote: Counting objects:  62% (735/1185)\\u001b[K\\rremote: Counting objects:  63% (747/1185)\\u001b[K\\rremote: Counting objects:  64% (759/1185)\\u001b[K\\rremote: Counting objects:  65% (771/1185)\\u001b[K\\rremote: Counting objects:  66% (783/1185)\\u001b[K\\rremote: Counting objects:  67% (794/1185)\\u001b[K\\rremote: Counting objects:  68% (806/1185)\\u001b[K\\rremote: Counting objects:  69% (818/1185)\\u001b[K\\rremote: Counting objects:  70% (830/1185)\\u001b[K\\rremote: Counting objects:  71% (842/1185)\\u001b[K\\rremote: Counting objects:  72% (854/1185)\\u001b[K\\rremote: Counting objects:  73% (866/1185)\\u001b[K\\rremote: Counting objects:  74% (877/1185)\\u001b[K\\rremote: Counting objects:  75% (889/1185)\\u001b[K\\rremote: Counting objects:  76% (901/1185)\\u001b[K\\rremote: Counting objects:  77% (913/1185)\\u001b[K\\rremote: Counting objects:  78% (925/1185)\\u001b[K\\rremote: Counting objects:  79% (937/1185)\\u001b[K\\rremote: Counting objects:  80% (948/1185)\\u001b[K\\rremote: Counting objects:  81% (960/1185)\\u001b[K\\rremote: Counting objects:  82% (972/1185)\\u001b[K\\rremote: Counting objects:  83% (984/1185)\\u001b[K\\rremote: Counting objects:  84% (996/1185)\\u001b[K\\rremote: Counting objects:  85% (1008/1185)\\u001b[K\\rremote: Counting objects:  86% (1020/1185)\\u001b[K\\rremote: Counting objects:  87% (1031/1185)\\u001b[K\\rremote: Counting objects:  88% (1043/1185)\\u001b[K\\rremote: Counting objects:  89% (1055/1185)\\u001b[K\\rremote: Counting objects:  90% (1067/1185)\\u001b[K\\rremote: Counting objects:  91% (1079/1185)\\u001b[K\\rremote: Counting objects:  92% (1091/1185)\\u001b[K\\rremote: Counting objects:  93% (1103/1185)\\u001b[K\\rremote: Counting objects:  94% (1114/1185)\\u001b[K\\rremote: Counting objects:  95% (1126/1185)\\u001b[K\\rremote: Counting objects:  96% (1138/1185)\\u001b[K\\rremote: Counting objects:  97% (1150/1185)\\u001b[K\\rremote: Counting objects:  98% (1162/1185)\\u001b[K\\rremote: Counting objects:  99% (1174/1185)\\u001b[K\\rremote: Counting objects: 100% (1185/1185)\\u001b[K\\rremote: Counting objects: 100% (1185/1185), done.\\u001b[K\\r\\nremote: Compressing objects:   0% (1/119)\\u001b[K\\rremote: Compressing objects:   1% (2/119)\\u001b[K\\rremote: Compressing objects:   2% (3/119)\\u001b[K\\rremote: Compressing objects:   3% (4/119)\\u001b[K\\rremot\"\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Tests passed: 17/17 (100.0%)\",\n      \"details\": {\n        \"total\": 17,\n        \"passed\": 17,\n        \"failed\": 0,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 1.0,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_similarity_search_patterns.py -v --tb=short -rs\",\n        \"duration\": 0.26410984992980957\n      }\n    }\n  ]\n}",
+    "[2026-12-18 22:10:49] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

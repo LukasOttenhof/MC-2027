@@ -1,0 +1,70 @@
+{
+  "skill_id": "django-patterns",
+  "container_name": "benchmark_claude_batch5_django-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-18T17:19:16.586030",
+  "end_time": "2026-12-18T17:19:27.542604",
+  "duration_sec": 10.956574,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.941,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.941,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.9411764705882353,
+        "message": "Tests failed: 16/17 (94.1%), required 100.0%",
+        "details": {
+          "total": 17,
+          "passed": 16,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "Views missing deactivate action",
+            "'deactivate' in 'import json\\nfrom http import HTTPStatus\\nfrom typing import Any\\n\\nfrom django.core.paginator import EmptyPage, PageNotAnInteger, Paginator\\nfrom django.db import IntegrityError, tra"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.941,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_django_patterns.py -v --tb=short -rs",
+          "duration": 0.28279852867126465
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-18 17:19:16] Connecting to container: benchmark_claude_batch5_django-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-18 17:19:16] Container status: exited",
+    "[2026-12-18 17:19:16] Container is not running, restarting...",
+    "[2026-12-18 17:19:16] Container restarted successfully",
+    "[2026-12-18 17:19:16] Using repo directory: /workspace/saleor",
+    "[2026-12-18 17:19:16] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-18 17:19:16] Using local tests directory: tests\\batch5",
+    "[2026-12-18 17:19:16] Regex match for test file in 'python -m pytest /workspace/tests/test_django_patterns.py -v --tb=short': /workspace/tests/test_django_patterns.py",
+    "[2026-12-18 17:19:16] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_django_patterns.py (exists: True)",
+    "[2026-12-18 17:19:16] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_django_patterns.py -> /tmp/benchmark_tests/test_django_patterns.py",
+    "[2026-12-18 17:19:16] mkdir result: exit_code=0",
+    "[2026-12-18 17:19:16] Verify copy: -rw-rw-rw- 1 root root 7272 Nov 27 15:19 /tmp/benchmark_tests/test_django_patterns.py\r\n",
+    "[2026-12-18 17:19:16] Test file copied successfully: test_django_patterns.py",
+    "[2026-12-18 17:19:16] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-18 17:19:16] Updated test command: python -m pytest /tmp/benchmark_tests/test_django_patterns.py -v --tb=short",
+    "[2026-12-18 17:19:16] Checking/installing pytest...",
+    "[2026-12-18 17:19:16] pytest already installed: pytest 9.0.2",
+    "[2026-12-18 17:19:16] Starting evaluation...",
+    "[2026-12-18 17:19:16] Evaluating with working_dir: /workspace/saleor",
+    "[2026-12-18 17:19:17] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.941,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.941,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.9411764705882353,\n      \"message\": \"Tests failed: 16/17 (94.1%), required 100.0%\",\n      \"details\": {\n        \"total\": 17,\n        \"passed\": 16,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"Views missing deactivate action\",\n          \"'deactivate' in 'import json\\\\nfrom http import HTTPStatus\\\\nfrom typing import Any\\\\n\\\\nfrom django.core.paginator import EmptyPage, PageNotAnInteger, Paginator\\\\nfrom django.db import IntegrityError, tra\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.941,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_django_patterns.py -v --tb=short -rs\",\n        \"duration\": 0.28279852867126465\n      }\n    }\n  ]\n}",
+    "[2026-12-18 17:19:27] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

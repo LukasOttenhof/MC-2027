@@ -1,0 +1,1 @@
+c:\Python313\python.exe main.py run -s vitest-unit-testing --config e:\MC-2027\analyze_data\out\eval_skills_runs\vitest-unit-testing__batch9\no_skill\rep3\config.yaml --skill-mode none -o e:\MC-2027\analyze_data\out\eval_skills_runs\vitest-unit-testing__batch9\no_skill\rep3\interact

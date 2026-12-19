@@ -1,0 +1,101 @@
+2026-12-18 12:34:10 | INFO     | src.orchestrator.logger | Logger initialized with level: INFO
+2026-12-18 12:34:10 | INFO     | src.orchestrator.logger | Log file: e:\MC-2027\analyze_data\out\eval_skills_runs\sequelize-orm__batch9\no_skill\rep3\eval\eval_sequelize-orm_use-skill-false_use-agent-true_20261218_123410.log
+2026-12-18 12:34:10 | INFO     | __main__ | Starting evaluation for skill: sequelize-orm
+2026-12-18 12:34:10 | INFO     | __main__ | Loaded configuration from: e:\MC-2027\analyze_data\out\eval_skills_runs\sequelize-orm__batch9\no_skill\rep3\config.yaml
+2026-12-18 12:34:10 | INFO     | __main__ | Active batch: batch9
+2026-12-18 12:34:10 | INFO     | __main__ | Skill configuration loaded: Sequelize Orm
+2026-12-18 12:34:10 | INFO     | __main__ | Looking for container: benchmark_claude_batch9_sequelize-orm_use-skill-false_use-agent-true_claude-haiku-5-5
+2026-12-18 12:34:10 | INFO     | src.orchestrator.docker_manager | Docker client initialized successfully
+2026-12-18 12:34:10 | INFO     | benchmark | =================== Container Connection ===================
+2026-12-18 12:34:10 | INFO     | __main__ | Connecting to container: benchmark_claude_batch9_sequelize-orm_use-skill-false_use-agent-true_claude-haiku-5-5
+2026-12-18 12:34:10 | INFO     | src.orchestrator.docker_manager | Found container: benchmark_claude_batch9_sequelize-orm_use-skill-false_use-agent-true_claude-haiku-5-5 (status: exited)
+2026-12-18 12:34:10 | INFO     | src.orchestrator.docker_manager | Attached to container: benchmark_claude_batch9_sequelize-orm_use-skill-false_use-agent-true_claude-haiku-5-5
+2026-12-18 12:34:10 | INFO     | __main__ | Container status: exited
+2026-12-18 12:34:10 | INFO     | __main__ | Container is not running, restarting...
+2026-12-18 12:34:10 | INFO     | src.orchestrator.docker_manager | Container restarted: 61701dae3b2e
+2026-12-18 12:34:10 | INFO     | __main__ | Container restarted successfully
+2026-12-18 12:34:10 | INFO     | __main__ | Using repo directory: /workspace/sequelize
+2026-12-18 12:34:10 | INFO     | __main__ | _copy_local_test_files: Found 1 evaluation configs
+2026-12-18 12:34:10 | INFO     | __main__ | Using local tests directory: tests\batch9
+2026-12-18 12:34:10 | INFO     | __main__ | Regex match for test file in 'python -m pytest /workspace/tests/test_sequelize_orm.py -v --tb=short': /workspace/tests/test_sequelize_orm.py
+2026-12-18 12:34:10 | INFO     | __main__ | Checking local test file: E:\MC-2027\swe-skills-bench\tests\batch9\test_sequelize_orm.py (exists: True)
+2026-12-18 12:34:10 | INFO     | __main__ | Copying test file to container: E:\MC-2027\swe-skills-bench\tests\batch9\test_sequelize_orm.py -> /tmp/benchmark_tests/test_sequelize_orm.py
+2026-12-18 12:34:10 | INFO     | __main__ | mkdir result: exit_code=0
+2026-12-18 12:34:10 | INFO     | __main__ | Verify copy: -rw-rw-rw- 1 root root 22768 Nov 27 15:19 /tmp/benchmark_tests/test_sequelize_orm.py
+
+2026-12-18 12:34:10 | INFO     | __main__ | Test file copied successfully: test_sequelize_orm.py
+2026-12-18 12:34:10 | INFO     | __main__ | Dependency utils copied: E:\MC-2027\swe-skills-bench\tests\batch9\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py
+2026-12-18 12:34:10 | INFO     | __main__ | Updated test command: python -m pytest /tmp/benchmark_tests/test_sequelize_orm.py -v --tb=short
+2026-12-18 12:34:10 | INFO     | __main__ | Checking/installing pytest...
+2026-12-18 12:34:10 | INFO     | __main__ | pytest already installed: pytest 9.2.0
+2026-12-18 12:34:10 | INFO     | benchmark | ======================== Evaluation ========================
+2026-12-18 12:34:10 | INFO     | __main__ | Starting evaluation...
+2026-12-18 12:34:10 | INFO     | __main__ | Evaluating with working_dir: /workspace/sequelize
+2026-12-18 12:34:10 | INFO     | src.evaluator.base_evaluator | Starting evaluation
+2026-12-18 12:34:10 | INFO     | src.evaluator.base_evaluator | Loaded evaluation configs from: environment (count=1)
+2026-12-18 12:34:10 | INFO     | src.evaluator.base_evaluator | Running evaluation: L2 - unit_test
+2026-12-18 12:34:10 | INFO     | src.evaluator.unit_test_runner | Running unit tests
+2026-12-18 12:34:10 | INFO     | src.evaluator.unit_test_runner | Test command: python -m pytest /tmp/benchmark_tests/test_sequelize_orm.py -v --tb=short
+2026-12-18 12:34:10 | INFO     | src.evaluator.unit_test_runner | Working directory: /workspace/sequelize
+2026-12-18 12:34:10 | INFO     | src.evaluator.unit_test_runner | Test file check: /tmp/benchmark_tests/test_sequelize_orm.py
+2026-12-18 12:34:10 | INFO     | src.evaluator.unit_test_runner | Check result (exit=0): -rw-rw-rw- 1 root root 22768 Nov 27 15:19 /tmp/benchmark_tests/test_sequelize_orm.py
+
+2026-12-18 12:34:10 | INFO     | src.evaluator.unit_test_runner | Executing test command: cd /tmp/benchmark_tests && unset PYTHONPATH && SWE_REPO_DIR=/workspace/sequelize python -m pytest /tmp/benchmark_tests/test_sequelize_orm.py -v --tb=short -rs
+2026-12-18 12:34:20 | INFO     | src.evaluator.unit_test_runner | Raw test output saved to: e:\MC-2027\tmp\tmpqabnk_wb_test_output.txt
+2026-12-18 12:34:20 | INFO     | src.evaluator.base_evaluator | Evaluation result: failed (score: 0.29)
+2026-12-18 12:34:20 | INFO     | src.evaluator.base_evaluator | Evaluation completed: failed
+2026-12-18 12:34:20 | INFO     | __main__ | Evaluation completed: {
+  "overall_status": "failed",
+  "overall_score": 0.286,
+  "total_evaluations": 1,
+  "passed": 0,
+  "failed": 1,
+  "level_scores": {
+    "L2": {
+      "average_score": 0.286,
+      "pass_rate": 0.0
+    }
+  },
+  "details": [
+    {
+      "level": "L2",
+      "method": "unit_test",
+      "status": "failed",
+      "score": 0.2857142857142857,
+      "message": "Tests failed: 4/14 (28.6%), required 100.0%",
+      "details": {
+        "total": 14,
+        "passed": 4,
+        "failed": 10,
+        "skipped": 0,
+        "errors": 0,
+        "failed_tests": [],
+        "skip_error_reasons": [
+          "mocha spec failed (Sale model shape / completed default).",
+          "1 == 0",
+          "libxml2.so.2: cannot open shared object file: No such file or directory\\n    at Object.Module._extensions..node (node:internal/modules/cjs/loader:1661:18)\\n    at Module.load (node:internal/modules/cj",
+          "mocha spec failed (completed-only aggregation).",
+          "mocha spec failed (all-incomplete region excluded).",
+          "mocha spec failed (numeric (non-string) aggregate typing).",
+          "mocha spec failed (total-desc / region-asc ordering).",
+          "mocha spec failed (strict total-desc ordering (no tie)).",
+          "mocha spec failed (per-region min/max correctness).",
+          "mocha spec failed (empty result when no completed sales).",
+          "mocha spec failed (single completed row aggregate).",
+          "mocha spec failed (agent-supplied sales-summary.test.ts)."
+        ],
+        "min_pass_rate": 1.0,
+        "actual_pass_rate": 0.286,
+        "test_command": "python -m pytest /tmp/benchmark_tests/test_sequelize_orm.py -v --tb=short -rs",
+        "duration": 10.297420024871826
+      }
+    }
+  ]
+}
+2026-12-18 12:34:20 | INFO     | benchmark | ========================= Cleanup =========================
+2026-12-18 12:34:20 | INFO     | src.orchestrator.docker_manager | Cleaning up Docker resources...
+2026-12-18 12:34:31 | INFO     | src.orchestrator.docker_manager | Container stopped: 61701dae3b2e
+2026-12-18 12:34:32 | INFO     | src.orchestrator.docker_manager | Container removed: 61701dae3b2e
+2026-12-18 12:34:32 | INFO     | src.orchestrator.docker_manager | Cleanup completed
+2026-12-18 12:34:32 | INFO     | __main__ | Cleanup completed (container removed)
+2026-12-18 12:34:32 | INFO     | __main__ | Evaluation report saved to: e:\MC-2027\analyze_data\out\eval_skills_runs\sequelize-orm__batch9\no_skill\rep3\eval\eval_report_sequelize-orm_use-agent-true_use-skill-false_20261218_123410.json

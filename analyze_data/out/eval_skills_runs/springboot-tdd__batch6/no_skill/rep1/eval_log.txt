@@ -1,0 +1,171 @@
+[12/17/26 09:54:57] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\sprin
+                             gboot-tdd__batch6\no_skill\rep1\eval\eval_springbo
+                             ot-tdd_use-skill-false_use-agent-true_20261217_095
+                             457.log                                           
+                    INFO     Starting evaluation for skill: springboot-tdd     
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\sprin
+                             gboot-tdd__batch6\no_skill\rep1\config.yaml       
+                    INFO     Active batch: batch6                              
+                    INFO     Skill configuration loaded: Spring Boot TDD       
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch6_springboot-tdd_use-skill-f
+                             alse_use-agent-true_claude-haiku-5-5              
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch6_springboot-tdd_use-skill-f
+                             alse_use-agent-true_claude-haiku-5-5              
+                    INFO     Found container:                                  
+                             benchmark_claude_batch6_springboot-tdd_use-skill-f
+                             alse_use-agent-true_claude-haiku-5-5 (status:     
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch6_springboot-tdd_use-skill-f
+                             alse_use-agent-true_claude-haiku-5-5              
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+[12/17/26 09:54:58] INFO     Container restarted: ca0fa5a3773a                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/spring-petclinic 
+                    INFO     _copy_local_test_files: Found 2 evaluation configs
+                    INFO     Using local tests directory: tests\batch6         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_springboot_tdd.py -v        
+                             --tb=short':                                      
+                             /workspace/tests/test_springboot_tdd.py           
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_spri
+                             ngboot_tdd.py (exists: True)                      
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_spri
+                             ngboot_tdd.py ->                                  
+                             /tmp/benchmark_tests/test_springboot_tdd.py       
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 12316 Nov 27  
+                             15:19 /tmp/benchmark_tests/test_springboot_tdd.py 
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_springboot_tdd.py                            
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch6\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_springboot_tdd.py -v    
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir:                      
+                             /workspace/spring-petclinic                       
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=2)                                         
+                    INFO     Running evaluation: L1 - build_check              
+                    INFO     Running build check                               
+[12/17/26 09:55:05] INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_springboot_tdd.py -v    
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/spring-petclinic    
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_springboot_tdd.py       
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             12316 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_springboot_tdd.py       
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/spring-petclinic python -m
+                             pytest /tmp/benchmark_tests/test_springboot_tdd.py
+                             -v --tb=short -rs                                 
+[12/17/26 09:55:11] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpdctx1a3p_test_output.txt        
+                    INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Evaluation completed: passed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "passed",                     
+                               "overall_score": 1.0,                           
+                               "total_evaluations": 2,                         
+                               "passed": 2,                                    
+                               "failed": 0,                                    
+                               "level_scores": {                               
+                                 "L1": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 },                                            
+                                 "L2": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L1",                              
+                                   "method": "build_check",                    
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Build succeeded",               
+                                   "details": {                                
+                                     "command": "./mvnw compile -DskipTests",  
+                                     "exit_code": 0,                           
+                                     "duration": 6.579398155212402             
+                                   }                                           
+                                 },                                            
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Tests passed: 19/19 (100.0%)",  
+                                   "details": {                                
+                                     "total": 19,                              
+                                     "passed": 19,                             
+                                     "failed": 0,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [],                 
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 1.0,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_springboot_tdd.py -v    
+                             --tb=short -rs",                                  
+                                     "duration": 6.783434629440308             
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/17/26 09:55:22] INFO     Container stopped: ca0fa5a3773a                   
+                    INFO     Container removed: ca0fa5a3773a                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\sprin
+                             gboot-tdd__batch6\no_skill\rep1\eval\eval_report_s
+                             pringboot-tdd_use-agent-true_use-skill-false_20261
+                             217_095457.json                                   
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: springboot-tdd
+Container: benchmark_claude_batch6_springboot-tdd_use-skill-false_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 100.00%
+  ✓ L1 build_check: 100.00%
+  ✓ L2 unit_test: 100.00%
+============================================================

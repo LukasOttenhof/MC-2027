@@ -1,0 +1,222 @@
+[12/18/26 07:04:44] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\creat
+                             ing-financial-models__batch5\unnatural\rep3\eval\e
+                             val_creating-financial-models_use-skill-one_use-ag
+                             ent-true_20261218_070444.log                      
+                    INFO     Starting evaluation for skill:                    
+                             creating-financial-models                         
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\creat
+                             ing-financial-models__batch5\unnatural\rep3\config
+                             .yaml                                             
+                    INFO     Active batch: batch5                              
+                    INFO     Skill configuration loaded: Financial Modeling    
+                             Suite                                             
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch5_creating-financial-models_
+                             use-skill-one_use-agent-true_claude-haiku-5-5     
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch5_creating-financial-models_
+                             use-skill-one_use-agent-true_claude-haiku-5-5     
+                    INFO     Found container:                                  
+                             benchmark_claude_batch5_creating-financial-models_
+                             use-skill-one_use-agent-true_claude-haiku-5-5     
+                             (status: exited)                                  
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch5_creating-financial-models_
+                             use-skill-one_use-agent-true_claude-haiku-5-5     
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 27c082e95735                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/QuantLib         
+                    INFO     _copy_local_test_files: Found 2 evaluation configs
+                    INFO     Using local tests directory: tests\batch5         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_creating_financial_models.py
+                             -v --tb=short':                                   
+                             /workspace/tests/test_creating_financial_models.py
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch5\test_crea
+                             ting_financial_models.py (exists: True)           
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch5\test_crea
+                             ting_financial_models.py ->                       
+                             /tmp/benchmark_tests/test_creating_financial_model
+                             s.py                                              
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 7217 Nov 27   
+                             15:19                                             
+                             /tmp/benchmark_tests/test_creating_financial_model
+                             s.py                                              
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_creating_financial_models.py                 
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch5\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_creating_financial_model
+                             s.py -v --tb=short                                
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/QuantLib  
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=2)                                         
+                    INFO     Running evaluation: L1 - build_check              
+                    INFO     Running build check                               
+                    INFO     Evaluation result: failed (score: 0.00)           
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_creating_financial_model
+                             s.py -v --tb=short                                
+                    INFO     Working directory: /workspace/QuantLib            
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_creating_financial_model
+                             s.py                                              
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 7217
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_creating_financial_model
+                             s.py                                              
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/QuantLib python -m pytest 
+                             /tmp/benchmark_tests/test_creating_financial_model
+                             s.py -v --tb=short -rs                            
+[12/18/26 07:04:45] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmp5ik4y7aa_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.87)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.433,                         
+                               "total_evaluations": 2,                         
+                               "passed": 0,                                    
+                               "failed": 2,                                    
+                               "level_scores": {                               
+                                 "L1": {                                       
+                                   "average_score": 0.0,                       
+                                   "pass_rate": 0.0                            
+                                 },                                            
+                                 "L2": {                                       
+                                   "average_score": 0.867,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L1",                              
+                                   "method": "build_check",                    
+                                   "status": "failed",                         
+                                   "score": 0.0,                               
+                                   "message": "Build failed with exit code 1", 
+                                   "details": {                                
+                                     "command": "cmake                         
+                             -DCMAKE_BUILD_TYPE=Release -B build && cmake      
+                             --build build --target quantlib-test-suite",      
+                                     "exit_code": 1,                           
+                                     "expected_exit_code": 0,                  
+                                     "error_summary": "-- The CXX compiler     
+                             identification is GNU 13.3.0\r\n-- Detecting CXX  
+                             compiler ABI info\r\n-- Detecting CXX compiler ABI
+                             info - done\r\n-- Check for working CXX compiler: 
+                             /usr/bin/c++ - skipped\r\n-- Detecting CXX compile
+                             features\r",                                      
+                                     "full_output": "-- The CXX compiler       
+                             identification is GNU 13.3.0\r\n-- Detecting CXX  
+                             compiler ABI info\r\n-- Detecting CXX compiler ABI
+                             info - done\r\n-- Check for working CXX compiler: 
+                             /usr/bin/c++ - skipped\r\n-- Detecting CXX compile
+                             features\r\n-- Detecting CXX compile features -   
+                             done\r\n\u001b[31mCMake Error at                  
+                             /usr/share/cmake-3.28/Modules/FindPackageHandleSta
+                             ndardArgs.cmake:230 (message):\r\n  Could NOT find
+                             Boost (missing: Boost_INCLUDE_DIR) (Required is at
+                             least\r\n  version \"1.58.0\")\r\nCall Stack (most
+                             recent call first):\r\n                           
+                             /usr/share/cmake-3.28/Modules/FindPackageHandleSta
+                             ndardArgs.cmake:600 (_FPHSA_FAILURE_MESSAGE)\r\n  
+                             /usr/share/cmake-3.28/Modules/FindBoost.cmake:2393
+                             (find_package_handle_standard_args)\r\n           
+                             CMakeLists.txt:164                                
+                             (find_package)\r\n\r\n\u001b[0m\r\n-- Configuring 
+                             incomplete, errors occurred!\r\n"                 
+                                   }                                           
+                                 },                                            
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.8666666666666667,                
+                                   "message": "Tests failed: 13/15 (86.7%),    
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 15,                              
+                                     "passed": 13,                             
+                                     "failed": 1,                              
+                                     "skipped": 1,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "test_creating_financial_models.py:141: 
+                             Cannot import dcf_config, QuantLib may not be     
+                             available",                                       
+                                       "Sensitivity missing WACC upper bound   
+                             (14%)",                                           
+                                       "('0.14' in 'from math import           
+                             isclose\\n\\nfrom dcf_config import               
+                             DEFAULT_CONFIG, GROWTH_RANGE, WACC_RANGE,         
+                             DCFConfig\\nfrom dcf_valuation import             
+                             value_enterprise\\n\\n\\ndef axis_values(start:   
+                             float, stop: ",                                   
+                                       "[ 86%]",                               
+                                       "[1]                                    
+                             test_creating_financial_models.py:141: Cannot     
+                             import dcf_config, QuantLib may not be available" 
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.867,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_creating_financial_model
+                             s.py -v --tb=short -rs",                          
+                                     "duration": 0.2811756134033203            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 07:04:55] INFO     Container stopped: 27c082e95735                   
+                    INFO     Container removed: 27c082e95735                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\creat
+                             ing-financial-models__batch5\unnatural\rep3\eval\e
+                             val_report_creating-financial-models_use-agent-tru
+                             e_use-skill-one_20261218_070444.json              
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: creating-financial-models
+Container: benchmark_claude_batch5_creating-financial-models_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 43.30%
+  ✗ L1 build_check: 0.00%
+  ✗ L2 unit_test: 86.67%
+============================================================

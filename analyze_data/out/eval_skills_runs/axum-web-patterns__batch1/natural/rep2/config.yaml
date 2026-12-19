@@ -1,0 +1,44 @@
+global:
+  workspace_dir: /workspace
+  golden_reference_dir: /tmp/golden_reference
+  reports_dir: ./outputs/reports
+  log_level: INFO
+  tasks_dir: tasks
+  tests_dir: tests
+  batches:
+  - batch1
+  active_batch: batch1
+  network_mode: bridge
+  container_backend: docker
+skills:
+- id: axum-web-patterns
+  name: Axum Web Patterns
+  description: See task file for detailed mission requirements.
+  type: feature
+  repo:
+    url: https://github.com/shuttle-hq/shuttle
+    commit: a95d41386faa9e2b8bd09a684b5e5234d6d5650c
+    sparse_checkout: []
+  environment:
+    base_image: zhangyiiiiii/swe-skills-bench-rust-cli2168:latest
+    dockerfile: ''
+    build_context: ''
+    build_args: {}
+    env_vars: {}
+    setup_commands: []
+    pre_process: null
+    limits:
+      cpus: '4'
+      memory: 8g
+      timeout_per_command: 600
+      max_iterations: 1
+      total_timeout_sec: 2400
+    evaluation:
+    - level: L2
+      method: unit_test
+      enabled: true
+      params:
+        test_command: python -m pytest /workspace/tests/test_axum_web_patterns.py
+          -v --tb=short
+        min_pass_rate: 1.0
+        timeout: 900

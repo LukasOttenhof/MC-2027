@@ -1,0 +1,1 @@
+c:\Python313\python.exe main.py run -s statsmodels-regression --config e:\MC-2027\analyze_data\out\eval_skills_runs\statsmodels-regression__batch8\natural\rep4\config.yaml --skill-mode one -o e:\MC-2027\analyze_data\out\eval_skills_runs\statsmodels-regression__batch8\natural\rep4\interact

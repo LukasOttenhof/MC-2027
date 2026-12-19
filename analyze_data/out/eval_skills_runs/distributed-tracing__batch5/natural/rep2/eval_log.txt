@@ -1,0 +1,192 @@
+[12/17/26 13:32:59] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\distr
+                             ibuted-tracing__batch5\natural\rep2\eval\eval_dist
+                             ributed-tracing_use-skill-one_use-agent-true_20261
+                             217_133259.log                                    
+                    INFO     Starting evaluation for skill: distributed-tracing
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\distr
+                             ibuted-tracing__batch5\natural\rep2\config.yaml   
+                    INFO     Active batch: batch5                              
+                    INFO     Skill configuration loaded: Distributed Tracing & 
+                             Observability                                     
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch5_distributed-tracing_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5           
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch5_distributed-tracing_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5           
+                    INFO     Found container:                                  
+                             benchmark_claude_batch5_distributed-tracing_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5 (status:  
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch5_distributed-tracing_use-sk
+                             ill-one_use-agent-true_claude-haiku-5-5           
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 100105d33cc0                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory:                             
+                             /workspace/opentelemetry-collector                
+                    INFO     _copy_local_test_files: Found 2 evaluation configs
+                    INFO     Using local tests directory: tests\batch5         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_distributed_tracing.py -v   
+                             --tb=short':                                      
+                             /workspace/tests/test_distributed_tracing.py      
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch5\test_dist
+                             ributed_tracing.py (exists: True)                 
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch5\test_dist
+                             ributed_tracing.py ->                             
+                             /tmp/benchmark_tests/test_distributed_tracing.py  
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 6716 Nov 27   
+                             15:19                                             
+                             /tmp/benchmark_tests/test_distributed_tracing.py  
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_distributed_tracing.py                       
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch5\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_distributed_tracing.py  
+                             -v --tb=short                                     
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir:                      
+                             /workspace/opentelemetry-collector                
+[12/17/26 13:33:00] INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=2)                                         
+                    INFO     Running evaluation: L1 - build_check              
+                    INFO     Running build check                               
+[12/17/26 13:33:01] INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_distributed_tracing.py  
+                             -v --tb=short                                     
+                    INFO     Working directory:                                
+                             /workspace/opentelemetry-collector                
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_distributed_tracing.py  
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 6716
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_distributed_tracing.py  
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/opentelemetry-collector   
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_distributed_tracing.py  
+                             -v --tb=short -rs                                 
+[12/17/26 13:33:02] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmp25icukat_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.90)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.95,                          
+                               "total_evaluations": 2,                         
+                               "passed": 1,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L1": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 },                                            
+                                 "L2": {                                       
+                                   "average_score": 0.9,                       
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L1",                              
+                                   "method": "build_check",                    
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Build succeeded",               
+                                   "details": {                                
+                                     "command": "go build ./...",              
+                                     "exit_code": 0,                           
+                                     "duration": 1.9289259910583496            
+                                   }                                           
+                                 },                                            
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.9,                               
+                                   "message": "Tests failed: 18/20 (90.0%),    
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 20,                              
+                                     "passed": 18,                             
+                                     "failed": 2,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "Missing pdata.Traces parameter",       
+                                       "'pdata.Traces' in '// Copyright The    
+                             OpenTelemetry Authors\\n//                        
+                             SPDX-License-Identifier: Apache-2.0\\n\\npackage  
+                             dependencyprocessor // import                     
+                             \"go.opentelemetry.io/collector/processor/dependen
+                             cyprocessor\"",                                   
+                                       "Missing service.dependency attribute", 
+                                       "'service.dependency' in '// Copyright  
+                             The OpenTelemetry Authors\\n//                    
+                             SPDX-License-Identifier: Apache-2.0\\n\\npackage  
+                             dependencyprocessor // import                     
+                             \"go.opentelemetry.io/collector/processor/dependen
+                             cyproc"                                           
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.9,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_distributed_tracing.py  
+                             -v --tb=short -rs",                               
+                                     "duration": 0.36422133445739746           
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/17/26 13:33:12] INFO     Container stopped: 100105d33cc0                   
+[12/17/26 13:33:13] INFO     Container removed: 100105d33cc0                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\distr
+                             ibuted-tracing__batch5\natural\rep2\eval\eval_repo
+                             rt_distributed-tracing_use-agent-true_use-skill-on
+                             e_20261217_133259.json                            
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: distributed-tracing
+Container: benchmark_claude_batch5_distributed-tracing_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 95.00%
+  ✓ L1 build_check: 100.00%
+  ✗ L2 unit_test: 90.00%
+============================================================

@@ -1,0 +1,1 @@
+c:\Python313\python.exe eval.py -s pytest-plugin-development --config e:\MC-2027\analyze_data\out\eval_skills_runs\pytest-plugin-development__batch2\unnatural\rep3\config.yaml --skill-mode one -o e:\MC-2027\analyze_data\out\eval_skills_runs\pytest-plugin-development__batch2\unnatural\rep3\eval --clean-container

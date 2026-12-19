@@ -1,0 +1,180 @@
+[12/18/26 10:12:45] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\promp
+                             t-engineering-patterns__batch7\no_skill\rep3\eval\
+                             eval_prompt-engineering-patterns_use-skill-false_u
+                             se-agent-true_20261218_101245.log                 
+                    INFO     Starting evaluation for skill:                    
+                             prompt-engineering-patterns                       
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\promp
+                             t-engineering-patterns__batch7\no_skill\rep3\confi
+                             g.yaml                                            
+                    INFO     Active batch: batch7                              
+                    INFO     Skill configuration loaded: Prompt Engineering    
+                             Patterns                                          
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch7_prompt-engineering-pattern
+                             s_use-skill-false_use-agent-true_claude-haiku-5-5 
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch7_prompt-engineering-pattern
+                             s_use-skill-false_use-agent-true_claude-haiku-5-5 
+                    INFO     Found container:                                  
+                             benchmark_claude_batch7_prompt-engineering-pattern
+                             s_use-skill-false_use-agent-true_claude-haiku-5-5 
+                             (status: exited)                                  
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch7_prompt-engineering-pattern
+                             s_use-skill-false_use-agent-true_claude-haiku-5-5 
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 402369f04473                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/langchain        
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch7         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_prompt_engineering_patterns.
+                             py -v --tb=short':                                
+                             /workspace/tests/test_prompt_engineering_patterns.
+                             py                                                
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch7\test_prom
+                             pt_engineering_patterns.py (exists: True)         
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch7\test_prom
+                             pt_engineering_patterns.py ->                     
+                             /tmp/benchmark_tests/test_prompt_engineering_patte
+                             rns.py                                            
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 8470 Nov 27   
+                             15:19                                             
+                             /tmp/benchmark_tests/test_prompt_engineering_patte
+                             rns.py                                            
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_prompt_engineering_patterns.py               
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch7\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_prompt_engineering_patte
+                             rns.py -v --tb=short                              
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/langchain 
+[12/18/26 10:12:46] INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_prompt_engineering_patte
+                             rns.py -v --tb=short                              
+                    INFO     Working directory: /workspace/langchain           
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_prompt_engineering_patte
+                             rns.py                                            
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 8470
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_prompt_engineering_patte
+                             rns.py                                            
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/langchain python -m pytest
+                             /tmp/benchmark_tests/test_prompt_engineering_patte
+                             rns.py -v --tb=short -rs                          
+                    INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmp_bh0kzpy_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.05)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.045,                         
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.045,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.045454545454545456,              
+                                   "message": "Tests failed: 1/22 (4.5%),      
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 22,                              
+                                     "passed": 1,                              
+                                     "failed": 21,                             
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "assert False",                         
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/langchain/libs/langchain/langchain/pro
+                             mpts/example_store.py'",                          
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/langchain/libs/langchain/langchain/pro
+                             mpts/semantic_few_shot.py'",                      
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/langchain/libs/langchain/langchain/pro
+                             mpts/__init__.py'",                               
+                                       "Import failed:",                       
+                                       "No module named 'langchain'",          
+                                       "'OK' in ''",                           
+                                       "No module named                        
+                             \\'langchain\\'\\n').stdout",                     
+                                       "cosine_similarity test failed:",       
+                                       "Unit tests failed:",                   
+                                       "4 == 0",                               
+                                       "No module named"                       
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.045,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_prompt_engineering_patte
+                             rns.py -v --tb=short -rs",                        
+                                     "duration": 0.5870294570922852            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 10:12:56] INFO     Container stopped: 402369f04473                   
+[12/18/26 10:12:57] INFO     Container removed: 402369f04473                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\promp
+                             t-engineering-patterns__batch7\no_skill\rep3\eval\
+                             eval_report_prompt-engineering-patterns_use-agent-
+                             true_use-skill-false_20261218_101245.json         
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: prompt-engineering-patterns
+Container: benchmark_claude_batch7_prompt-engineering-patterns_use-skill-false_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 4.50%
+  ✗ L2 unit_test: 4.55%
+============================================================

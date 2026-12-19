@@ -1,0 +1,192 @@
+[12/18/26 05:26:49] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\zusta
+                             nd-state-management__batch6\no_skill\rep2\eval\eva
+                             l_zustand-state-management_use-skill-false_use-age
+                             nt-true_20261218_052649.log                       
+                    INFO     Starting evaluation for skill:                    
+                             zustand-state-management                          
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\zusta
+                             nd-state-management__batch6\no_skill\rep2\config.y
+                             aml                                               
+                    INFO     Active batch: batch6                              
+                    INFO     Skill configuration loaded: Zustand State         
+                             Management                                        
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch6_zustand-state-management_u
+                             se-skill-false_use-agent-true_claude-haiku-5-5    
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch6_zustand-state-management_u
+                             se-skill-false_use-agent-true_claude-haiku-5-5    
+                    INFO     Found container:                                  
+                             benchmark_claude_batch6_zustand-state-management_u
+                             se-skill-false_use-agent-true_claude-haiku-5-5    
+                             (status: exited)                                  
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch6_zustand-state-management_u
+                             se-skill-false_use-agent-true_claude-haiku-5-5    
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: ae4d5f478564                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/zustand          
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch6         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_zustand_state_management.py 
+                             -v --tb=short':                                   
+                             /workspace/tests/test_zustand_state_management.py 
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_zust
+                             and_state_management.py (exists: True)            
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_zust
+                             and_state_management.py ->                        
+                             /tmp/benchmark_tests/test_zustand_state_management
+                             .py                                               
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 22070 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_zustand_state_management
+                             .py                                               
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_zustand_state_management.py                  
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch6\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_zustand_state_management
+                             .py -v --tb=short                                 
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.2.0            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/zustand   
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_zustand_state_management
+                             .py -v --tb=short                                 
+                    INFO     Working directory: /workspace/zustand             
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_zustand_state_management
+                             .py                                               
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             22070 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_zustand_state_management
+                             .py                                               
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/zustand python -m pytest  
+                             /tmp/benchmark_tests/test_zustand_state_management
+                             .py -v --tb=short -rs                             
+[12/18/26 05:27:54] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpyicltel7_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.20)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.2,                           
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.2,                       
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.2,                               
+                                   "message": "Tests failed: 3/15 (20.0%),     
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 15,                              
+                                     "passed": 3,                              
+                                     "failed": 12,                             
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "vitest driver for 'agent               
+                             wizardStore.test.ts suite' failed (rc=1).",       
+                                       "[ERR_UNKNOWN_BUILTIN_MODULE]: No such  
+                             built-in module: node:sqlite",                    
+                                       "1 == 0",                               
+                                       "[ERR_UNKNOWN_BUILTIN_MODULE]: No such  
+                             built-in module: node:sqlite\\n    at Module._load
+                             (node:internal/modules/cjs/loader:1031:13)\\n     
+                             at Module.require                                 
+                             (node:internal/modules/cjs/loader:1289:19)\\n  ", 
+                                       "vitest driver for 'initial state shape'
+                             failed (rc=1).",                                  
+                                       "vitest driver for 'setField email error
+                             toggle' failed (rc=1).",                          
+                                       "vitest driver for 'password +          
+                             displayName rules' failed (rc=1).",               
+                                       "vitest driver for 'currentStepValid    
+                             active step only' failed (rc=1).",                
+                                       "vitest driver for 'next blocked records
+                             error' failed (rc=1).",                           
+                                       "vitest driver for 'next advances on    
+                             valid step' failed (rc=1).",                      
+                                       "vitest driver for 'next clamped at last
+                             step' failed (rc=1).",                            
+                                       "vitest driver for 'prev                
+                             decrement/noop/preserve' failed (rc=1).",         
+                                       "vitest driver for 'isComplete          
+                             all-steps-valid' failed (rc=1).",                 
+                                       "vitest driver for 'reset restores      
+                             initial state' failed (rc=1).",                   
+                                       "vitest driver for 'derived consistency 
+                             mixed sequence' failed (rc=1)."                   
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.2,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_zustand_state_management
+                             .py -v --tb=short -rs",                           
+                                     "duration": 64.33480834960938             
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 05:28:04] INFO     Container stopped: ae4d5f478564                   
+[12/18/26 05:28:05] INFO     Container removed: ae4d5f478564                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\zusta
+                             nd-state-management__batch6\no_skill\rep2\eval\eva
+                             l_report_zustand-state-management_use-agent-true_u
+                             se-skill-false_20261218_052649.json               
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: zustand-state-management
+Container: benchmark_claude_batch6_zustand-state-management_use-skill-false_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 20.00%
+  ✗ L2 unit_test: 20.00%
+============================================================

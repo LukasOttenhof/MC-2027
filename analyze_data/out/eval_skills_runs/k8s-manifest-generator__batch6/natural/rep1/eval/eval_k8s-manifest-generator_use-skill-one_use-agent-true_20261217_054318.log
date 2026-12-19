@@ -1,0 +1,109 @@
+2026-12-17 05:43:18 | INFO     | src.orchestrator.logger | Logger initialized with level: INFO
+2026-12-17 05:43:18 | INFO     | src.orchestrator.logger | Log file: e:\MC-2027\analyze_data\out\eval_skills_runs\k8s-manifest-generator__batch6\natural\rep1\eval\eval_k8s-manifest-generator_use-skill-one_use-agent-true_20261217_054318.log
+2026-12-17 05:43:18 | INFO     | __main__ | Starting evaluation for skill: k8s-manifest-generator
+2026-12-17 05:43:18 | INFO     | __main__ | Loaded configuration from: e:\MC-2027\analyze_data\out\eval_skills_runs\k8s-manifest-generator__batch6\natural\rep1\config.yaml
+2026-12-17 05:43:18 | INFO     | __main__ | Active batch: batch6
+2026-12-17 05:43:18 | INFO     | __main__ | Skill configuration loaded: Kubernetes Manifest Generator
+2026-12-17 05:43:18 | INFO     | __main__ | Looking for container: benchmark_claude_batch6_k8s-manifest-generator_use-skill-one_use-agent-true_claude-haiku-5-5
+2026-12-17 05:43:18 | INFO     | src.orchestrator.docker_manager | Docker client initialized successfully
+2026-12-17 05:43:18 | INFO     | benchmark | =================== Container Connection ===================
+2026-12-17 05:43:18 | INFO     | __main__ | Connecting to container: benchmark_claude_batch6_k8s-manifest-generator_use-skill-one_use-agent-true_claude-haiku-5-5
+2026-12-17 05:43:18 | INFO     | src.orchestrator.docker_manager | Found container: benchmark_claude_batch6_k8s-manifest-generator_use-skill-one_use-agent-true_claude-haiku-5-5 (status: exited)
+2026-12-17 05:43:18 | INFO     | src.orchestrator.docker_manager | Attached to container: benchmark_claude_batch6_k8s-manifest-generator_use-skill-one_use-agent-true_claude-haiku-5-5
+2026-12-17 05:43:18 | INFO     | __main__ | Container status: exited
+2026-12-17 05:43:18 | INFO     | __main__ | Container is not running, restarting...
+2026-12-17 05:43:18 | INFO     | src.orchestrator.docker_manager | Container restarted: 9b83048ec1cf
+2026-12-17 05:43:18 | INFO     | __main__ | Container restarted successfully
+2026-12-17 05:43:18 | INFO     | __main__ | Using repo directory: /workspace/kustomize
+2026-12-17 05:43:18 | INFO     | __main__ | _copy_local_test_files: Found 2 evaluation configs
+2026-12-17 05:43:18 | INFO     | __main__ | Using local tests directory: tests\batch6
+2026-12-17 05:43:18 | INFO     | __main__ | Regex match for test file in 'python -m pytest /workspace/tests/test_k8s_manifest_generator.py -v --tb=short': /workspace/tests/test_k8s_manifest_generator.py
+2026-12-17 05:43:18 | INFO     | __main__ | Checking local test file: E:\MC-2027\swe-skills-bench\tests\batch6\test_k8s_manifest_generator.py (exists: True)
+2026-12-17 05:43:18 | INFO     | __main__ | Copying test file to container: E:\MC-2027\swe-skills-bench\tests\batch6\test_k8s_manifest_generator.py -> /tmp/benchmark_tests/test_k8s_manifest_generator.py
+2026-12-17 05:43:18 | INFO     | __main__ | mkdir result: exit_code=0
+2026-12-17 05:43:18 | INFO     | __main__ | Verify copy: -rw-rw-rw- 1 root root 9147 Nov 27 15:19 /tmp/benchmark_tests/test_k8s_manifest_generator.py
+
+2026-12-17 05:43:18 | INFO     | __main__ | Test file copied successfully: test_k8s_manifest_generator.py
+2026-12-17 05:43:18 | INFO     | __main__ | Dependency utils copied: E:\MC-2027\swe-skills-bench\tests\batch6\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py
+2026-12-17 05:43:18 | INFO     | __main__ | Updated test command: python -m pytest /tmp/benchmark_tests/test_k8s_manifest_generator.py -v --tb=short
+2026-12-17 05:43:19 | INFO     | __main__ | Checking/installing pytest...
+2026-12-17 05:43:19 | INFO     | __main__ | pytest already installed: pytest 9.0.2
+2026-12-17 05:43:19 | INFO     | benchmark | ======================== Evaluation ========================
+2026-12-17 05:43:19 | INFO     | __main__ | Starting evaluation...
+2026-12-17 05:43:19 | INFO     | __main__ | Evaluating with working_dir: /workspace/kustomize
+2026-12-17 05:43:19 | INFO     | src.evaluator.base_evaluator | Starting evaluation
+2026-12-17 05:43:19 | INFO     | src.evaluator.base_evaluator | Loaded evaluation configs from: environment (count=2)
+2026-12-17 05:43:19 | INFO     | src.evaluator.base_evaluator | Running evaluation: L1 - build_check
+2026-12-17 05:43:19 | INFO     | src.evaluator.build_checker | Running build check
+2026-12-17 05:43:28 | INFO     | src.evaluator.base_evaluator | Evaluation result: failed (score: 0.00)
+2026-12-17 05:43:28 | INFO     | src.evaluator.base_evaluator | Running evaluation: L2 - unit_test
+2026-12-17 05:43:28 | INFO     | src.evaluator.unit_test_runner | Running unit tests
+2026-12-17 05:43:28 | INFO     | src.evaluator.unit_test_runner | Test command: python -m pytest /tmp/benchmark_tests/test_k8s_manifest_generator.py -v --tb=short
+2026-12-17 05:43:28 | INFO     | src.evaluator.unit_test_runner | Working directory: /workspace/kustomize
+2026-12-17 05:43:28 | INFO     | src.evaluator.unit_test_runner | Test file check: /tmp/benchmark_tests/test_k8s_manifest_generator.py
+2026-12-17 05:43:28 | INFO     | src.evaluator.unit_test_runner | Check result (exit=0): -rw-rw-rw- 1 root root 9147 Nov 27 15:19 /tmp/benchmark_tests/test_k8s_manifest_generator.py
+
+2026-12-17 05:43:28 | INFO     | src.evaluator.unit_test_runner | Executing test command: cd /tmp/benchmark_tests && unset PYTHONPATH && SWE_REPO_DIR=/workspace/kustomize python -m pytest /tmp/benchmark_tests/test_k8s_manifest_generator.py -v --tb=short -rs
+2026-12-17 05:43:29 | INFO     | src.evaluator.unit_test_runner | Raw test output saved to: e:\MC-2027\tmp\tmp42hbi7ly_test_output.txt
+2026-12-17 05:43:29 | INFO     | src.evaluator.base_evaluator | Evaluation result: passed (score: 1.00)
+2026-12-17 05:43:29 | INFO     | src.evaluator.base_evaluator | Evaluation completed: failed
+2026-12-17 05:43:29 | INFO     | __main__ | Evaluation completed: {
+  "overall_status": "failed",
+  "overall_score": 0.5,
+  "total_evaluations": 2,
+  "passed": 1,
+  "failed": 1,
+  "level_scores": {
+    "L1": {
+      "average_score": 0.0,
+      "pass_rate": 0.0
+    },
+    "L2": {
+      "average_score": 1.0,
+      "pass_rate": 1.0
+    }
+  },
+  "details": [
+    {
+      "level": "L1",
+      "method": "build_check",
+      "status": "failed",
+      "score": 0.0,
+      "message": "Build failed with exit code 1",
+      "details": {
+        "command": "go build ./...",
+        "exit_code": 1,
+        "expected_exit_code": 0,
+        "error_summary": "go: downloading go1.25.0 (linux/amd64)\r\npattern ./...: directory prefix . does not contain modules listed in go.work or their selected dependencies",
+        "full_output": "go: downloading go1.25.0 (linux/amd64)\r\npattern ./...: directory prefix . does not contain modules listed in go.work or their selected dependencies\r\n"
+      }
+    },
+    {
+      "level": "L2",
+      "method": "unit_test",
+      "status": "passed",
+      "score": 1.0,
+      "message": "Tests passed: 21/21 (100.0%)",
+      "details": {
+        "total": 21,
+        "passed": 21,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0,
+        "failed_tests": [],
+        "skip_error_reasons": [],
+        "min_pass_rate": 1.0,
+        "actual_pass_rate": 1.0,
+        "test_command": "python -m pytest /tmp/benchmark_tests/test_k8s_manifest_generator.py -v --tb=short -rs",
+        "duration": 0.33404541015625
+      }
+    }
+  ]
+}
+2026-12-17 05:43:29 | INFO     | benchmark | ========================= Cleanup =========================
+2026-12-17 05:43:29 | INFO     | src.orchestrator.docker_manager | Cleaning up Docker resources...
+2026-12-17 05:43:39 | INFO     | src.orchestrator.docker_manager | Container stopped: 9b83048ec1cf
+2026-12-17 05:43:40 | INFO     | src.orchestrator.docker_manager | Container removed: 9b83048ec1cf
+2026-12-17 05:43:40 | INFO     | src.orchestrator.docker_manager | Cleanup completed
+2026-12-17 05:43:40 | INFO     | __main__ | Cleanup completed (container removed)
+2026-12-17 05:43:40 | INFO     | __main__ | Evaluation report saved to: e:\MC-2027\analyze_data\out\eval_skills_runs\k8s-manifest-generator__batch6\natural\rep1\eval\eval_report_k8s-manifest-generator_use-agent-true_use-skill-one_20261217_054318.json

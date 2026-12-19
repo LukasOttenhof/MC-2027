@@ -1,0 +1,91 @@
+{
+  "skill_id": "vector-index-tuning",
+  "container_name": "benchmark_claude_batch4_vector-index-tuning_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T10:53:48.015270",
+  "end_time": "2026-12-17T10:54:00.174577",
+  "duration_sec": 12.159307,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.48,
+    "total_evaluations": 2,
+    "passed": 0,
+    "failed": 2,
+    "level_scores": {
+      "L1": {
+        "average_score": 0.0,
+        "pass_rate": 0.0
+      },
+      "L2": {
+        "average_score": 0.96,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "failed",
+        "score": 0.0,
+        "message": "Build failed with exit code 1",
+        "details": {
+          "command": "cmake -B build && cmake --build build",
+          "exit_code": 1,
+          "expected_exit_code": 0,
+          "error_summary": "-- The CXX compiler identification is GNU 13.3.0\r\n-- Detecting CXX compiler ABI info\r\n-- Detecting CXX compiler ABI info - done\r\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\r\n-- Detecting CXX compile features\r",
+          "full_output": "-- The CXX compiler identification is GNU 13.3.0\r\n-- Detecting CXX compiler ABI info\r\n-- Detecting CXX compiler ABI info - done\r\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\r\n-- Detecting CXX compile features\r\n-- Detecting CXX compile features - done\r\n\u001b[31mCMake Error at /usr/share/cmake-3.28/Modules/Internal/CMakeCUDAFindToolkit.cmake:104 (message):\r\n  Failed to find nvcc.\r\n\r\n  Compiler requires the CUDA toolkit.  Please set the CUDAToolkit_ROOT\r\n  variable.\r\nCall Stack (most recent call first):\r\n  /usr/share/cmake-3.28/Modules/CMakeDetermineCUDACompiler.cmake:89 (cmake_cuda_find_toolkit)\r\n  CMakeLists.txt:85 (enable_language)\r\n\r\n\u001b[0m\r\n-- Configuring incomplete, errors occurred!\r\n"
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.96,
+        "message": "Tests failed: 24/25 (96.0%), required 100.0%",
+        "details": {
+          "total": 25,
+          "passed": 24,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "Could not import HNSWTuner:",
+            "No module named 'numpy'",
+            "('OK' in '' or 'OK' in '')",
+            "No module named \\'numpy\\'\\n').stdout",
+            "No module named"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.96,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_vector_index_tuning.py -v --tb=short -rs",
+          "duration": 0.7434008121490479
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 10:53:48] Connecting to container: benchmark_claude_batch4_vector-index-tuning_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 10:53:48] Container status: exited",
+    "[2026-12-17 10:53:48] Container is not running, restarting...",
+    "[2026-12-17 10:53:48] Container restarted successfully",
+    "[2026-12-17 10:53:48] Using repo directory: /workspace/faiss",
+    "[2026-12-17 10:53:48] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-17 10:53:48] Using local tests directory: tests\\batch4",
+    "[2026-12-17 10:53:48] Regex match for test file in 'python -m pytest /workspace/tests/test_vector_index_tuning.py -v --tb=short': /workspace/tests/test_vector_index_tuning.py",
+    "[2026-12-17 10:53:48] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch4\\test_vector_index_tuning.py (exists: True)",
+    "[2026-12-17 10:53:48] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch4\\test_vector_index_tuning.py -> /tmp/benchmark_tests/test_vector_index_tuning.py",
+    "[2026-12-17 10:53:48] mkdir result: exit_code=0",
+    "[2026-12-17 10:53:48] Verify copy: -rw-rw-rw- 1 root root 8623 Nov 27 15:19 /tmp/benchmark_tests/test_vector_index_tuning.py\r\n",
+    "[2026-12-17 10:53:48] Test file copied successfully: test_vector_index_tuning.py",
+    "[2026-12-17 10:53:48] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch4\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 10:53:48] Updated test command: python -m pytest /tmp/benchmark_tests/test_vector_index_tuning.py -v --tb=short",
+    "[2026-12-17 10:53:48] Checking/installing pytest...",
+    "[2026-12-17 10:53:48] pytest already installed: pytest 9.0.2",
+    "[2026-12-17 10:53:48] Starting evaluation...",
+    "[2026-12-17 10:53:48] Evaluating with working_dir: /workspace/faiss",
+    "[2026-12-17 10:53:49] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.48,\n  \"total_evaluations\": 2,\n  \"passed\": 0,\n  \"failed\": 2,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 0.0,\n      \"pass_rate\": 0.0\n    },\n    \"L2\": {\n      \"average_score\": 0.96,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"failed\",\n      \"score\": 0.0,\n      \"message\": \"Build failed with exit code 1\",\n      \"details\": {\n        \"command\": \"cmake -B build && cmake --build build\",\n        \"exit_code\": 1,\n        \"expected_exit_code\": 0,\n        \"error_summary\": \"-- The CXX compiler identification is GNU 13.3.0\\r\\n-- Detecting CXX compiler ABI info\\r\\n-- Detecting CXX compiler ABI info - done\\r\\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\\r\\n-- Detecting CXX compile features\\r\",\n        \"full_output\": \"-- The CXX compiler identification is GNU 13.3.0\\r\\n-- Detecting CXX compiler ABI info\\r\\n-- Detecting CXX compiler ABI info - done\\r\\n-- Check for working CXX compiler: /usr/bin/c++ - skipped\\r\\n-- Detecting CXX compile features\\r\\n-- Detecting CXX compile features - done\\r\\n\\u001b[31mCMake Error at /usr/share/cmake-3.28/Modules/Internal/CMakeCUDAFindToolkit.cmake:104 (message):\\r\\n  Failed to find nvcc.\\r\\n\\r\\n  Compiler requires the CUDA toolkit.  Please set the CUDAToolkit_ROOT\\r\\n  variable.\\r\\nCall Stack (most recent call first):\\r\\n  /usr/share/cmake-3.28/Modules/CMakeDetermineCUDACompiler.cmake:89 (cmake_cuda_find_toolkit)\\r\\n  CMakeLists.txt:85 (enable_language)\\r\\n\\r\\n\\u001b[0m\\r\\n-- Configuring incomplete, errors occurred!\\r\\n\"\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.96,\n      \"message\": \"Tests failed: 24/25 (96.0%), required 100.0%\",\n      \"details\": {\n        \"total\": 25,\n        \"passed\": 24,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"Could not import HNSWTuner:\",\n          \"No module named 'numpy'\",\n          \"('OK' in '' or 'OK' in '')\",\n          \"No module named \\\\'numpy\\\\'\\\\n').stdout\",\n          \"No module named\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.96,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_vector_index_tuning.py -v --tb=short -rs\",\n        \"duration\": 0.7434008121490479\n      }\n    }\n  ]\n}",
+    "[2026-12-17 10:54:00] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

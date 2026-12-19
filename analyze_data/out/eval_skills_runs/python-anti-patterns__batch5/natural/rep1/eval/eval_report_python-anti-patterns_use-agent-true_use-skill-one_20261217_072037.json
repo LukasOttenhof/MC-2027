@@ -1,0 +1,67 @@
+{
+  "skill_id": "python-anti-patterns",
+  "container_name": "benchmark_claude_batch5_python-anti-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T07:20:37.469971",
+  "end_time": "2026-12-17T07:20:48.758058",
+  "duration_sec": 11.288087,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.933,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.933,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.9333333333333333,
+        "message": "Tests failed: 14/15 (93.3%), required 100.0%",
+        "details": {
+          "total": 15,
+          "passed": 14,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.933,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_python_anti_patterns.py -v --tb=short -rs",
+          "duration": 0.6648845672607422
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 07:20:37] Connecting to container: benchmark_claude_batch5_python-anti-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 07:20:37] Container status: exited",
+    "[2026-12-17 07:20:37] Container is not running, restarting...",
+    "[2026-12-17 07:20:37] Container restarted successfully",
+    "[2026-12-17 07:20:37] Using repo directory: /workspace/boltons",
+    "[2026-12-17 07:20:37] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-17 07:20:37] Using local tests directory: tests\\batch5",
+    "[2026-12-17 07:20:37] Regex match for test file in 'python -m pytest /workspace/tests/test_python_anti_patterns.py -v --tb=short': /workspace/tests/test_python_anti_patterns.py",
+    "[2026-12-17 07:20:37] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_python_anti_patterns.py (exists: True)",
+    "[2026-12-17 07:20:37] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\test_python_anti_patterns.py -> /tmp/benchmark_tests/test_python_anti_patterns.py",
+    "[2026-12-17 07:20:37] mkdir result: exit_code=0",
+    "[2026-12-17 07:20:37] Verify copy: -rw-rw-rw- 1 root root 7617 Nov 27 15:19 /tmp/benchmark_tests/test_python_anti_patterns.py\r\n",
+    "[2026-12-17 07:20:37] Test file copied successfully: test_python_anti_patterns.py",
+    "[2026-12-17 07:20:37] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch5\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 07:20:37] Updated test command: python -m pytest /tmp/benchmark_tests/test_python_anti_patterns.py -v --tb=short",
+    "[2026-12-17 07:20:37] Checking/installing pytest...",
+    "[2026-12-17 07:20:37] pytest already installed: pytest 9.0.2",
+    "[2026-12-17 07:20:37] Starting evaluation...",
+    "[2026-12-17 07:20:37] Evaluating with working_dir: /workspace/boltons",
+    "[2026-12-17 07:20:38] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.933,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.933,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.9333333333333333,\n      \"message\": \"Tests failed: 14/15 (93.3%), required 100.0%\",\n      \"details\": {\n        \"total\": 15,\n        \"passed\": 14,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.933,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_python_anti_patterns.py -v --tb=short -rs\",\n        \"duration\": 0.6648845672607422\n      }\n    }\n  ]\n}",
+    "[2026-12-17 07:20:48] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

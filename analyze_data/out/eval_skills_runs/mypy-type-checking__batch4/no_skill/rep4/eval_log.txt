@@ -1,0 +1,173 @@
+[12/18/26 19:07:47] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\mypy-
+                             type-checking__batch4\no_skill\rep4\eval\eval_mypy
+                             -type-checking_use-skill-false_use-agent-true_2026
+                             1218_190747.log                                   
+                    INFO     Starting evaluation for skill: mypy-type-checking 
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\mypy-
+                             type-checking__batch4\no_skill\rep4\config.yaml   
+                    INFO     Active batch: batch4                              
+                    INFO     Skill configuration loaded: Mypy Type Checking    
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch4_mypy-type-checking_use-ski
+                             ll-false_use-agent-true_claude-haiku-5-5          
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch4_mypy-type-checking_use-ski
+                             ll-false_use-agent-true_claude-haiku-5-5          
+                    INFO     Found container:                                  
+                             benchmark_claude_batch4_mypy-type-checking_use-ski
+                             ll-false_use-agent-true_claude-haiku-5-5 (status: 
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch4_mypy-type-checking_use-ski
+                             ll-false_use-agent-true_claude-haiku-5-5          
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: fe211346619d                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/black            
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch4         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_mypy_type_checking.py -v    
+                             --tb=short':                                      
+                             /workspace/tests/test_mypy_type_checking.py       
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch4\test_mypy
+                             _type_checking.py (exists: True)                  
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch4\test_mypy
+                             _type_checking.py ->                              
+                             /tmp/benchmark_tests/test_mypy_type_checking.py   
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 19721 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_mypy_type_checking.py   
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_mypy_type_checking.py                        
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch4\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_mypy_type_checking.py -v
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/black     
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_mypy_type_checking.py -v
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/black               
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_mypy_type_checking.py   
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             19721 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_mypy_type_checking.py   
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/black 
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_mypy_type_checking.py -v
+                             --tb=short -rs                                    
+[12/18/26 19:07:48] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpiyp_5_2u_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.79)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.789,                         
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.789,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.7894736842105263,                
+                                   "message": "Tests failed: 15/19 (78.9%),    
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 19,                              
+                                     "passed": 15,                             
+                                     "failed": 4,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "canonical import path failed",         
+                                       "No module named 'click'",              
+                                       "1 == 0",                               
+                                       "No module named                        
+                             \\'click\\'\\n').returncode",                     
+                                       "mypy reported errors on the new        
+                             module",                                          
+                                       "pytest failed",                        
+                                       "while importing test module            
+                             '/workspace/black/tests/test_numeric_kind.py'.",  
+                                       ", NumericKind, classify_numeric",      
+                                       "No module named 'black'",              
+                                       "2 == 0",                               
+                                       "No module named                        
+                             'black'\\n=========================== short test  
+                             summary info ============================\\nERROR 
+                             tests/test_numeric_kind.py\\n!!!!!!!!!!!!!!!!!!!! 
+                             Interrupted: 1 error during collection",          
+                                       "collection failed",                    
+                                       "No module named"                       
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.789,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_mypy_type_checking.py -v
+                             --tb=short -rs",                                  
+                                     "duration": 1.246445894241333             
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 19:07:58] INFO     Container stopped: fe211346619d                   
+[12/18/26 19:07:59] INFO     Container removed: fe211346619d                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\mypy-
+                             type-checking__batch4\no_skill\rep4\eval\eval_repo
+                             rt_mypy-type-checking_use-agent-true_use-skill-fal
+                             se_20261218_190747.json                           
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: mypy-type-checking
+Container: benchmark_claude_batch4_mypy-type-checking_use-skill-false_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 78.90%
+  ✗ L2 unit_test: 78.95%
+============================================================

@@ -1,0 +1,197 @@
+[12/18/26 16:08:01] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\add-u
+                             int-support__batch2\natural\rep4\eval\eval_add-uin
+                             t-support_use-skill-one_use-agent-true_20261218_16
+                             0801.log                                          
+                    INFO     Starting evaluation for skill: add-uint-support   
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\add-u
+                             int-support__batch2\natural\rep4\config.yaml      
+                    INFO     Active batch: batch2                              
+                    INFO     Skill configuration loaded: Add UInt Support      
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch2_add-uint-support_use-skill
+                             -one_use-agent-true_claude-haiku-5-5              
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch2_add-uint-support_use-skill
+                             -one_use-agent-true_claude-haiku-5-5              
+                    INFO     Found container:                                  
+                             benchmark_claude_batch2_add-uint-support_use-skill
+                             -one_use-agent-true_claude-haiku-5-5 (status:     
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch2_add-uint-support_use-skill
+                             -one_use-agent-true_claude-haiku-5-5              
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 8f014d139a04                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace                  
+                    INFO     _copy_local_test_files: Found 2 evaluation configs
+                    INFO     Using local tests directory: tests\batch2         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_add_uint_support.py -v      
+                             --tb=short':                                      
+                             /workspace/tests/test_add_uint_support.py         
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch2\test_add_
+                             uint_support.py (exists: True)                    
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch2\test_add_
+                             uint_support.py ->                                
+                             /tmp/benchmark_tests/test_add_uint_support.py     
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 13611 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_add_uint_support.py     
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_add_uint_support.py                          
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch2\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_add_uint_support.py -v  
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace           
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=2)                                         
+                    INFO     Running evaluation: L1 - build_check              
+                    INFO     Running build check                               
+[12/18/26 16:09:18] INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_add_uint_support.py -v  
+                             --tb=short                                        
+                    INFO     Working directory: /workspace                     
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_add_uint_support.py     
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             13611 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_add_uint_support.py     
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace python
+                             -m pytest                                         
+                             /tmp/benchmark_tests/test_add_uint_support.py -v  
+                             --tb=short -rs                                    
+[12/18/26 16:09:19] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpo9wbkabe_test_output.txt        
+                    INFO     Evaluation result: passed (score: 0.74)           
+                    INFO     Evaluation completed: passed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "passed",                     
+                               "overall_score": 0.868,                         
+                               "total_evaluations": 2,                         
+                               "passed": 2,                                    
+                               "failed": 0,                                    
+                               "level_scores": {                               
+                                 "L1": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 },                                            
+                                 "L2": {                                       
+                                   "average_score": 0.737,                     
+                                   "pass_rate": 1.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L1",                              
+                                   "method": "build_check",                    
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Build succeeded",               
+                                   "details": {                                
+                                     "command": "cd pytorch && MAX_JOBS=4      
+                             USE_CUDA=0 python setup.py develop",              
+                                     "exit_code": 0,                           
+                                     "duration": 76.49880385398865             
+                                   }                                           
+                                 },                                            
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "passed",                         
+                                   "score": 0.7368421052631579,                
+                                   "message": "Tests passed: 14/19 (73.7%)",   
+                                   "details": {                                
+                                     "total": 19,                              
+                                     "passed": 14,                             
+                                     "failed": 5,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "GcdLcm.cpp not found at                
+                             /workspace/pytorch/aten/src/ATen/native/GcdLcm.cpp
+                             ",                                                
+                                       "False",                                
+                                       "BinaryOps.cpp should contain uint32    
+                             dispatch entries. Searched for: ['kUInt32',       
+                             'ScalarType::UInt32', 'uint32',                   
+                             'AT_DISPATCH_INTEGRAL_TYPES_AND']",               
+                                       "BinaryOps.cpp should contain uint64    
+                             dispatch entries. Searched for: ['kUInt64',       
+                             'ScalarType::UInt64', 'uint64']",                 
+                                       "BinaryOpsKernel.cpp should have        
+                             unsigned integer kernel support. None of          
+                             ['kUInt16', 'kUInt32', 'kUInt64',                 
+                             'ScalarType::UInt16', 'ScalarType::UInt32',       
+                             'ScalarType::UInt64', 'uint16_t', 'uint32_t',     
+                             'ui",                                             
+                                       "0 >= 1",                               
+                                       "TensorCompare.cpp should have unsigned 
+                             integer comparison support. None of ['kUInt16',   
+                             'kUInt32', 'kUInt64', 'ScalarType::UInt16',       
+                             'ScalarType::UInt32', 'ScalarType::UInt64',       
+                             'uint16', 'uint32', 'uint",                       
+                                       "not found"                             
+                                     ],                                        
+                                     "min_pass_rate": 0.5,                     
+                                     "actual_pass_rate": 0.737,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_add_uint_support.py -v  
+                             --tb=short -rs",                                  
+                                     "duration": 1.6534557342529297            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 16:09:30] INFO     Container stopped: 8f014d139a04                   
+                    INFO     Container removed: 8f014d139a04                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\add-u
+                             int-support__batch2\natural\rep4\eval\eval_report_
+                             add-uint-support_use-agent-true_use-skill-one_2026
+                             1218_160801.json                                  
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: add-uint-support
+Container: benchmark_claude_batch2_add-uint-support_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 86.80%
+  ✓ L1 build_check: 100.00%
+  ✓ L2 unit_test: 73.68%
+============================================================

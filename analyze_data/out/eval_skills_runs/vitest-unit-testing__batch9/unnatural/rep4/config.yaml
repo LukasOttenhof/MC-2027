@@ -1,0 +1,46 @@
+global:
+  workspace_dir: /workspace
+  golden_reference_dir: /tmp/golden_reference
+  reports_dir: ./outputs/reports
+  log_level: INFO
+  tasks_dir: tasks
+  tests_dir: tests
+  batches:
+  - batch9
+  active_batch: batch9
+  network_mode: bridge
+  container_backend: docker
+skills:
+- id: vitest-unit-testing
+  name: Vitest Unit Testing
+  description: See task file for detailed mission requirements.
+  type: feature
+  repo:
+    url: https://github.com/vitejs/vite
+    commit: 30028f94516fa06dd0212567373169b3b3f6e393
+    sparse_checkout: []
+  environment:
+    base_image: zhangyiiiiii/swe-skills-bench-node-ext:latest
+    dockerfile: ''
+    build_context: ''
+    build_args: {}
+    env_vars: {}
+    setup_commands:
+    - cd /workspace/vite && (corepack enable pnpm || npm i -g pnpm) && pnpm install
+      --no-frozen-lockfile
+    pre_process: null
+    limits:
+      cpus: '4'
+      memory: 8g
+      timeout_per_command: 600
+      max_iterations: 1
+      total_timeout_sec: 2400
+    evaluation:
+    - level: L2
+      method: unit_test
+      enabled: true
+      params:
+        test_command: python -m pytest /workspace/tests/test_vitest_unit_testing.py
+          -v --tb=short
+        min_pass_rate: 1.0
+        timeout: 900

@@ -1,0 +1,185 @@
+[12/18/26 18:18:04] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\k8s-m
+                             anifest-generator__batch6\natural\rep4\eval\eval_k
+                             8s-manifest-generator_use-skill-one_use-agent-true
+                             _20261218_181804.log                              
+                    INFO     Starting evaluation for skill:                    
+                             k8s-manifest-generator                            
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\k8s-m
+                             anifest-generator__batch6\natural\rep4\config.yaml
+                    INFO     Active batch: batch6                              
+                    INFO     Skill configuration loaded: Kubernetes Manifest   
+                             Generator                                         
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch6_k8s-manifest-generator_use
+                             -skill-one_use-agent-true_claude-haiku-5-5        
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch6_k8s-manifest-generator_use
+                             -skill-one_use-agent-true_claude-haiku-5-5        
+                    INFO     Found container:                                  
+                             benchmark_claude_batch6_k8s-manifest-generator_use
+                             -skill-one_use-agent-true_claude-haiku-5-5        
+                             (status: exited)                                  
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch6_k8s-manifest-generator_use
+                             -skill-one_use-agent-true_claude-haiku-5-5        
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 59f4b348a4a8                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/kustomize        
+                    INFO     _copy_local_test_files: Found 2 evaluation configs
+                    INFO     Using local tests directory: tests\batch6         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_k8s_manifest_generator.py -v
+                             --tb=short':                                      
+                             /workspace/tests/test_k8s_manifest_generator.py   
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_k8s_
+                             manifest_generator.py (exists: True)              
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_k8s_
+                             manifest_generator.py ->                          
+                             /tmp/benchmark_tests/test_k8s_manifest_generator.p
+                             y                                                 
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 9147 Nov 27   
+                             15:19                                             
+                             /tmp/benchmark_tests/test_k8s_manifest_generator.p
+                             y                                                 
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_k8s_manifest_generator.py                    
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch6\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_k8s_manifest_generator.p
+                             y -v --tb=short                                   
+                    INFO     Checking/installing pytest...                     
+[12/18/26 18:18:05] INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/kustomize 
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=2)                                         
+                    INFO     Running evaluation: L1 - build_check              
+                    INFO     Running build check                               
+[12/18/26 18:18:16] INFO     Evaluation result: failed (score: 0.00)           
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_k8s_manifest_generator.p
+                             y -v --tb=short                                   
+                    INFO     Working directory: /workspace/kustomize           
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_k8s_manifest_generator.p
+                             y                                                 
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 9147
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_k8s_manifest_generator.p
+                             y                                                 
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/kustomize python -m pytest
+                             /tmp/benchmark_tests/test_k8s_manifest_generator.p
+                             y -v --tb=short -rs                               
+                    INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmp88z0jnpg_test_output.txt        
+                    INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.5,                           
+                               "total_evaluations": 2,                         
+                               "passed": 1,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L1": {                                       
+                                   "average_score": 0.0,                       
+                                   "pass_rate": 0.0                            
+                                 },                                            
+                                 "L2": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L1",                              
+                                   "method": "build_check",                    
+                                   "status": "failed",                         
+                                   "score": 0.0,                               
+                                   "message": "Build failed with exit code 1", 
+                                   "details": {                                
+                                     "command": "go build ./...",              
+                                     "exit_code": 1,                           
+                                     "expected_exit_code": 0,                  
+                                     "error_summary": "go: downloading go1.25.0
+                             (linux/amd64)\r\npattern ./...: directory prefix .
+                             does not contain modules listed in go.work or     
+                             their selected dependencies",                     
+                                     "full_output": "go: downloading go1.25.0  
+                             (linux/amd64)\r\npattern ./...: directory prefix .
+                             does not contain modules listed in go.work or     
+                             their selected dependencies\r\n"                  
+                                   }                                           
+                                 },                                            
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Tests passed: 21/21 (100.0%)",  
+                                   "details": {                                
+                                     "total": 21,                              
+                                     "passed": 21,                             
+                                     "failed": 0,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [],                 
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 1.0,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_k8s_manifest_generator.p
+                             y -v --tb=short -rs",                             
+                                     "duration": 0.31012892723083496           
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 18:18:26] INFO     Container stopped: 59f4b348a4a8                   
+[12/18/26 18:18:27] INFO     Container removed: 59f4b348a4a8                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\k8s-m
+                             anifest-generator__batch6\natural\rep4\eval\eval_r
+                             eport_k8s-manifest-generator_use-agent-true_use-sk
+                             ill-one_20261218_181804.json                      
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: k8s-manifest-generator
+Container: benchmark_claude_batch6_k8s-manifest-generator_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 50.00%
+  ✗ L1 build_check: 0.00%
+  ✓ L2 unit_test: 100.00%
+============================================================

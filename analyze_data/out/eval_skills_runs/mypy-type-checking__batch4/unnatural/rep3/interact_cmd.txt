@@ -1,0 +1,1 @@
+c:\Python313\python.exe main.py run -s mypy-type-checking --config e:\MC-2027\analyze_data\out\eval_skills_runs\mypy-type-checking__batch4\unnatural\rep3\config.yaml --skill-mode one -o e:\MC-2027\analyze_data\out\eval_skills_runs\mypy-type-checking__batch4\unnatural\rep3\interact

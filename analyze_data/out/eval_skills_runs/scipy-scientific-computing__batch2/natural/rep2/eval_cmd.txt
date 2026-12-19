@@ -1,0 +1,1 @@
+c:\Python313\python.exe eval.py -s scipy-scientific-computing --config e:\MC-2027\analyze_data\out\eval_skills_runs\scipy-scientific-computing__batch2\natural\rep2\config.yaml --skill-mode one -o e:\MC-2027\analyze_data\out\eval_skills_runs\scipy-scientific-computing__batch2\natural\rep2\eval --clean-container

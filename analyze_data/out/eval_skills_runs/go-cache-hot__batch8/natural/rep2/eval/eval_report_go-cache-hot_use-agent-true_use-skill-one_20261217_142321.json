@@ -1,0 +1,67 @@
+{
+  "skill_id": "go-cache-hot",
+  "container_name": "benchmark_claude_batch8_go-cache-hot_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T14:23:21.582137",
+  "end_time": "2026-12-17T14:23:37.814038",
+  "duration_sec": 16.231901,
+  "evaluation_scores": {
+    "overall_status": "passed",
+    "overall_score": 1.0,
+    "total_evaluations": 1,
+    "passed": 1,
+    "failed": 0,
+    "level_scores": {
+      "L2": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Tests passed: 17/17 (100.0%)",
+        "details": {
+          "total": 17,
+          "passed": 17,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 1.0,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_go_cache_hot.py -v --tb=short -rs",
+          "duration": 5.459462881088257
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 14:23:21] Connecting to container: benchmark_claude_batch8_go-cache-hot_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 14:23:21] Container status: exited",
+    "[2026-12-17 14:23:21] Container is not running, restarting...",
+    "[2026-12-17 14:23:21] Container restarted successfully",
+    "[2026-12-17 14:23:21] Using repo directory: /workspace/hot",
+    "[2026-12-17 14:23:21] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-17 14:23:21] Using local tests directory: tests\\batch8",
+    "[2026-12-17 14:23:21] Regex match for test file in 'python -m pytest /workspace/tests/test_go_cache_hot.py -v --tb=short': /workspace/tests/test_go_cache_hot.py",
+    "[2026-12-17 14:23:21] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch8\\test_go_cache_hot.py (exists: True)",
+    "[2026-12-17 14:23:21] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch8\\test_go_cache_hot.py -> /tmp/benchmark_tests/test_go_cache_hot.py",
+    "[2026-12-17 14:23:21] mkdir result: exit_code=0",
+    "[2026-12-17 14:23:21] Verify copy: -rw-rw-rw- 1 root root 28694 Nov 27 15:19 /tmp/benchmark_tests/test_go_cache_hot.py\r\n",
+    "[2026-12-17 14:23:21] Test file copied successfully: test_go_cache_hot.py",
+    "[2026-12-17 14:23:21] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch8\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 14:23:21] Updated test command: python -m pytest /tmp/benchmark_tests/test_go_cache_hot.py -v --tb=short",
+    "[2026-12-17 14:23:21] Checking/installing pytest...",
+    "[2026-12-17 14:23:21] pytest already installed: pytest 9.0.2",
+    "[2026-12-17 14:23:21] Starting evaluation...",
+    "[2026-12-17 14:23:21] Evaluating with working_dir: /workspace/hot",
+    "[2026-12-17 14:23:27] Evaluation completed: {\n  \"overall_status\": \"passed\",\n  \"overall_score\": 1.0,\n  \"total_evaluations\": 1,\n  \"passed\": 1,\n  \"failed\": 0,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Tests passed: 17/17 (100.0%)\",\n      \"details\": {\n        \"total\": 17,\n        \"passed\": 17,\n        \"failed\": 0,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 1.0,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_go_cache_hot.py -v --tb=short -rs\",\n        \"duration\": 5.459462881088257\n      }\n    }\n  ]\n}",
+    "[2026-12-17 14:23:37] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

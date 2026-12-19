@@ -1,0 +1,73 @@
+{
+  "skill_id": "react-hook-form-patterns",
+  "container_name": "benchmark_claude_batch6_react-hook-form-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T08:31:37.528750",
+  "end_time": "2026-12-17T08:31:52.102396",
+  "duration_sec": 14.573646,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.923,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.923,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.9230769230769231,
+        "message": "Tests failed: 12/13 (92.3%), required 100.0%",
+        "details": {
+          "total": 13,
+          "passed": 12,
+          "failed": 1,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "driver case 'duplicate-label detection across rows, then clears when fixed' status=failed",
+            "(rows[0])).toBe(true);",
+            "(rows[2])).toBe(true);",
+            "(rows[1])).toBe(false);",
+            "'failed' == 'passed'"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.923,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_react_hook_form_patterns.py -v --tb=short -rs",
+          "duration": 2.5709545612335205
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 08:31:37] Connecting to container: benchmark_claude_batch6_react-hook-form-patterns_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 08:31:37] Container status: exited",
+    "[2026-12-17 08:31:37] Container is not running, restarting...",
+    "[2026-12-17 08:31:37] Container restarted successfully",
+    "[2026-12-17 08:31:37] Using repo directory: /workspace/react-hook-form",
+    "[2026-12-17 08:31:37] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-17 08:31:37] Using local tests directory: tests\\batch6",
+    "[2026-12-17 08:31:37] Regex match for test file in 'python -m pytest /workspace/tests/test_react_hook_form_patterns.py -v --tb=short': /workspace/tests/test_react_hook_form_patterns.py",
+    "[2026-12-17 08:31:37] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_react_hook_form_patterns.py (exists: True)",
+    "[2026-12-17 08:31:37] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_react_hook_form_patterns.py -> /tmp/benchmark_tests/test_react_hook_form_patterns.py",
+    "[2026-12-17 08:31:37] mkdir result: exit_code=0",
+    "[2026-12-17 08:31:37] Verify copy: -rw-rw-rw- 1 root root 26797 Nov 27 15:19 /tmp/benchmark_tests/test_react_hook_form_patterns.py\r\n",
+    "[2026-12-17 08:31:37] Test file copied successfully: test_react_hook_form_patterns.py",
+    "[2026-12-17 08:31:37] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 08:31:37] Updated test command: python -m pytest /tmp/benchmark_tests/test_react_hook_form_patterns.py -v --tb=short",
+    "[2026-12-17 08:31:37] Checking/installing pytest...",
+    "[2026-12-17 08:31:37] pytest already installed: pytest 9.2.0",
+    "[2026-12-17 08:31:37] Starting evaluation...",
+    "[2026-12-17 08:31:37] Evaluating with working_dir: /workspace/react-hook-form",
+    "[2026-12-17 08:31:40] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.923,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.923,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.9230769230769231,\n      \"message\": \"Tests failed: 12/13 (92.3%), required 100.0%\",\n      \"details\": {\n        \"total\": 13,\n        \"passed\": 12,\n        \"failed\": 1,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"driver case 'duplicate-label detection across rows, then clears when fixed' status=failed\",\n          \"(rows[0])).toBe(true);\",\n          \"(rows[2])).toBe(true);\",\n          \"(rows[1])).toBe(false);\",\n          \"'failed' == 'passed'\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.923,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_react_hook_form_patterns.py -v --tb=short -rs\",\n        \"duration\": 2.5709545612335205\n      }\n    }\n  ]\n}",
+    "[2026-12-17 08:31:52] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

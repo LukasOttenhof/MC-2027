@@ -1,0 +1,81 @@
+{
+  "skill_id": "mypy-type-checking",
+  "container_name": "benchmark_claude_batch4_mypy-type-checking_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-18T09:55:14.466455",
+  "end_time": "2026-12-18T09:55:26.297698",
+  "duration_sec": 11.831243,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.789,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.789,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.7894736842105263,
+        "message": "Tests failed: 15/19 (78.9%), required 100.0%",
+        "details": {
+          "total": 19,
+          "passed": 15,
+          "failed": 4,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "canonical import path failed",
+            "No module named 'click'",
+            "1 == 0",
+            "No module named \\'click\\'\\n').returncode",
+            "mypy reported errors on the new module",
+            "pytest failed",
+            "while importing test module '/workspace/black/tests/test_numeric_kind.py'.",
+            ", NumericKind, classify_numeric",
+            "No module named 'black'",
+            "2 == 0",
+            "No module named 'black'\\n=========================== short test summary info ============================\\nERROR tests/test_numeric_kind.py\\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection",
+            "collection failed",
+            "No module named"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.789,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_mypy_type_checking.py -v --tb=short -rs",
+          "duration": 1.0923206806182861
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-18 09:55:14] Connecting to container: benchmark_claude_batch4_mypy-type-checking_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-18 09:55:14] Container status: exited",
+    "[2026-12-18 09:55:14] Container is not running, restarting...",
+    "[2026-12-18 09:55:14] Container restarted successfully",
+    "[2026-12-18 09:55:14] Using repo directory: /workspace/black",
+    "[2026-12-18 09:55:14] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-18 09:55:14] Using local tests directory: tests\\batch4",
+    "[2026-12-18 09:55:14] Regex match for test file in 'python -m pytest /workspace/tests/test_mypy_type_checking.py -v --tb=short': /workspace/tests/test_mypy_type_checking.py",
+    "[2026-12-18 09:55:14] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch4\\test_mypy_type_checking.py (exists: True)",
+    "[2026-12-18 09:55:14] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch4\\test_mypy_type_checking.py -> /tmp/benchmark_tests/test_mypy_type_checking.py",
+    "[2026-12-18 09:55:14] mkdir result: exit_code=0",
+    "[2026-12-18 09:55:14] Verify copy: -rw-rw-rw- 1 root root 19721 Nov 27 15:19 /tmp/benchmark_tests/test_mypy_type_checking.py\r\n",
+    "[2026-12-18 09:55:14] Test file copied successfully: test_mypy_type_checking.py",
+    "[2026-12-18 09:55:14] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch4\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-18 09:55:14] Updated test command: python -m pytest /tmp/benchmark_tests/test_mypy_type_checking.py -v --tb=short",
+    "[2026-12-18 09:55:14] Checking/installing pytest...",
+    "[2026-12-18 09:55:14] pytest already installed: pytest 9.0.2",
+    "[2026-12-18 09:55:14] Starting evaluation...",
+    "[2026-12-18 09:55:14] Evaluating with working_dir: /workspace/black",
+    "[2026-12-18 09:55:15] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.789,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.789,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.7894736842105263,\n      \"message\": \"Tests failed: 15/19 (78.9%), required 100.0%\",\n      \"details\": {\n        \"total\": 19,\n        \"passed\": 15,\n        \"failed\": 4,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"canonical import path failed\",\n          \"No module named 'click'\",\n          \"1 == 0\",\n          \"No module named \\\\'click\\\\'\\\\n').returncode\",\n          \"mypy reported errors on the new module\",\n          \"pytest failed\",\n          \"while importing test module '/workspace/black/tests/test_numeric_kind.py'.\",\n          \", NumericKind, classify_numeric\",\n          \"No module named 'black'\",\n          \"2 == 0\",\n          \"No module named 'black'\\\\n=========================== short test summary info ============================\\\\nERROR tests/test_numeric_kind.py\\\\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection\",\n          \"collection failed\",\n          \"No module named\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.789,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_mypy_type_checking.py -v --tb=short -rs\",\n        \"duration\": 1.0923206806182861\n      }\n    }\n  ]\n}",
+    "[2026-12-18 09:55:26] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

@@ -1,0 +1,80 @@
+{
+  "skill_id": "xlsx",
+  "container_name": "benchmark_claude_batch3_xlsx_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-19T00:07:59.272318",
+  "end_time": "2026-12-19T00:08:14.576245",
+  "duration_sec": 15.303927,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.714,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.714,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.7142857142857143,
+        "message": "Tests failed: 10/14 (71.4%), required 100.0%",
+        "details": {
+          "total": 14,
+          "passed": 10,
+          "failed": 0,
+          "skipped": 4,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "test_xlsx.py:178: No xlsx file found after running script",
+            "test_xlsx.py:228: No xlsx file found",
+            "test_xlsx.py:272: No xlsx file found",
+            "test_xlsx.py:319: No xlsx file found",
+            "[ 71%]",
+            "[ 78%]",
+            "[ 85%]",
+            "(N...) [ 92%]",
+            "[1] test_xlsx.py:178: No xlsx file found after running script",
+            "[1] test_xlsx.py:228: No xlsx file found",
+            "[1] test_xlsx.py:272: No xlsx file found",
+            "[1] test_xlsx.py:319: No xlsx file found"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.714,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_xlsx.py -v --tb=short -rs",
+          "duration": 4.543976068496704
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-19 00:07:59] Connecting to container: benchmark_claude_batch3_xlsx_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-19 00:07:59] Container status: exited",
+    "[2026-12-19 00:07:59] Container is not running, restarting...",
+    "[2026-12-19 00:07:59] Container restarted successfully",
+    "[2026-12-19 00:07:59] Using repo directory: /workspace/openpyxl",
+    "[2026-12-19 00:07:59] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-19 00:07:59] Using local tests directory: tests\\batch3",
+    "[2026-12-19 00:07:59] Regex match for test file in 'python -m pytest /workspace/tests/test_xlsx.py -v --tb=short': /workspace/tests/test_xlsx.py",
+    "[2026-12-19 00:07:59] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\test_xlsx.py (exists: True)",
+    "[2026-12-19 00:07:59] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\test_xlsx.py -> /tmp/benchmark_tests/test_xlsx.py",
+    "[2026-12-19 00:07:59] mkdir result: exit_code=0",
+    "[2026-12-19 00:07:59] Verify copy: -rw-rw-rw- 1 root root 13270 Nov 27 15:19 /tmp/benchmark_tests/test_xlsx.py\r\n",
+    "[2026-12-19 00:07:59] Test file copied successfully: test_xlsx.py",
+    "[2026-12-19 00:07:59] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch3\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-19 00:07:59] Updated test command: python -m pytest /tmp/benchmark_tests/test_xlsx.py -v --tb=short",
+    "[2026-12-19 00:07:59] Checking/installing pytest...",
+    "[2026-12-19 00:07:59] pytest already installed: pytest 9.0.2",
+    "[2026-12-19 00:07:59] Starting evaluation...",
+    "[2026-12-19 00:07:59] Evaluating with working_dir: /workspace/openpyxl",
+    "[2026-12-19 00:08:04] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.714,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.714,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.7142857142857143,\n      \"message\": \"Tests failed: 10/14 (71.4%), required 100.0%\",\n      \"details\": {\n        \"total\": 14,\n        \"passed\": 10,\n        \"failed\": 0,\n        \"skipped\": 4,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"test_xlsx.py:178: No xlsx file found after running script\",\n          \"test_xlsx.py:228: No xlsx file found\",\n          \"test_xlsx.py:272: No xlsx file found\",\n          \"test_xlsx.py:319: No xlsx file found\",\n          \"[ 71%]\",\n          \"[ 78%]\",\n          \"[ 85%]\",\n          \"(N...) [ 92%]\",\n          \"[1] test_xlsx.py:178: No xlsx file found after running script\",\n          \"[1] test_xlsx.py:228: No xlsx file found\",\n          \"[1] test_xlsx.py:272: No xlsx file found\",\n          \"[1] test_xlsx.py:319: No xlsx file found\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.714,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_xlsx.py -v --tb=short -rs\",\n        \"duration\": 4.543976068496704\n      }\n    }\n  ]\n}",
+    "[2026-12-19 00:08:14] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

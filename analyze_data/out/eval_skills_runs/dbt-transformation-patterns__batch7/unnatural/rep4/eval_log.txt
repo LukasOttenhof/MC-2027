@@ -1,0 +1,172 @@
+[12/18/26 16:55:06] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\dbt-t
+                             ransformation-patterns__batch7\unnatural\rep4\eval
+                             \eval_dbt-transformation-patterns_use-skill-one_us
+                             e-agent-true_20261218_165506.log                  
+                    INFO     Starting evaluation for skill:                    
+                             dbt-transformation-patterns                       
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\dbt-t
+                             ransformation-patterns__batch7\unnatural\rep4\conf
+                             ig.yaml                                           
+                    INFO     Active batch: batch7                              
+                    INFO     Skill configuration loaded: dbt Transformation    
+                             Patterns                                          
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch7_dbt-transformation-pattern
+                             s_use-skill-one_use-agent-true_claude-haiku-5-5   
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch7_dbt-transformation-pattern
+                             s_use-skill-one_use-agent-true_claude-haiku-5-5   
+                    INFO     Found container:                                  
+                             benchmark_claude_batch7_dbt-transformation-pattern
+                             s_use-skill-one_use-agent-true_claude-haiku-5-5   
+                             (status: exited)                                  
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch7_dbt-transformation-pattern
+                             s_use-skill-one_use-agent-true_claude-haiku-5-5   
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: b8440a34ef34                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/dbt-core         
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch7         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_dbt_transformation_patterns.
+                             py -v --tb=short':                                
+                             /workspace/tests/test_dbt_transformation_patterns.
+                             py                                                
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch7\test_dbt_
+                             transformation_patterns.py (exists: True)         
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch7\test_dbt_
+                             transformation_patterns.py ->                     
+                             /tmp/benchmark_tests/test_dbt_transformation_patte
+                             rns.py                                            
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 6317 Nov 27   
+                             15:19                                             
+                             /tmp/benchmark_tests/test_dbt_transformation_patte
+                             rns.py                                            
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_dbt_transformation_patterns.py               
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch7\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_dbt_transformation_patte
+                             rns.py -v --tb=short                              
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/dbt-core  
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_dbt_transformation_patte
+                             rns.py -v --tb=short                              
+                    INFO     Working directory: /workspace/dbt-core            
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_dbt_transformation_patte
+                             rns.py                                            
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 6317
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_dbt_transformation_patte
+                             rns.py                                            
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/dbt-core python -m pytest 
+                             /tmp/benchmark_tests/test_dbt_transformation_patte
+                             rns.py -v --tb=short -rs                          
+[12/18/26 16:55:07] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmp0nml5m_l_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.95)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.95,                          
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.95,                      
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.95,                              
+                                   "message": "Tests failed: 19/20 (95.0%),    
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 20,                              
+                                     "passed": 19,                             
+                                     "failed": 1,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "Tests failed:",                        
+                                       "No module named 'dbt.adapters'",       
+                                       "(",                                    
+                                       "importing plugin                       
+                             \"dbt.tests.fixtures.project\": No module named   
+                             'dbt.adapters'",                                  
+                                       "1 == 0",                               
+                                       "importing plugin                       
+                             \"dbt.tests.fixtures.project\": No module named   
+                             \\'dbt.adapters\\'\\n').returncode",              
+                                       "No module named"                       
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.95,                 
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_dbt_transformation_patte
+                             rns.py -v --tb=short -rs",                        
+                                     "duration": 0.5046625137329102            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 16:55:17] INFO     Container stopped: b8440a34ef34                   
+                    INFO     Container removed: b8440a34ef34                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\dbt-t
+                             ransformation-patterns__batch7\unnatural\rep4\eval
+                             \eval_report_dbt-transformation-patterns_use-agent
+                             -true_use-skill-one_20261218_165506.json          
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: dbt-transformation-patterns
+Container: benchmark_claude_batch7_dbt-transformation-patterns_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 95.00%
+  ✗ L2 unit_test: 95.00%
+============================================================

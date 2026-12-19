@@ -1,0 +1,72 @@
+{
+  "skill_id": "python-resilience",
+  "container_name": "benchmark_claude_batch7_python-resilience_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T08:05:36.051182",
+  "end_time": "2026-12-17T08:05:48.788872",
+  "duration_sec": 12.73769,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.875,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.875,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.875,
+        "message": "Tests failed: 14/16 (87.5%), required 100.0%",
+        "details": {
+          "total": 16,
+          "passed": 14,
+          "failed": 2,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "Retryable status codes should include 429",
+            "'429' in 'from __future__ import annotations\\n\\nimport enum\\nimport random\\nimport time\\nimport typing\\nfrom dataclasses import dataclass\\n\\nimport anyio\\n\\nfrom ._client import AsyncClient\\nfrom ._co",
+            "Module should define default retry config values (max_retries=3, backoff_base=0.5, backoff_max=30)",
+            "(False or False or False)"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.875,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_python_resilience.py -v --tb=short -rs",
+          "duration": 1.5125534534454346
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 08:05:36] Connecting to container: benchmark_claude_batch7_python-resilience_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 08:05:36] Container status: exited",
+    "[2026-12-17 08:05:36] Container is not running, restarting...",
+    "[2026-12-17 08:05:36] Container restarted successfully",
+    "[2026-12-17 08:05:36] Using repo directory: /workspace/httpx",
+    "[2026-12-17 08:05:36] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-17 08:05:36] Using local tests directory: tests\\batch7",
+    "[2026-12-17 08:05:36] Regex match for test file in 'python -m pytest /workspace/tests/test_python_resilience.py -v --tb=short': /workspace/tests/test_python_resilience.py",
+    "[2026-12-17 08:05:36] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch7\\test_python_resilience.py (exists: True)",
+    "[2026-12-17 08:05:36] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch7\\test_python_resilience.py -> /tmp/benchmark_tests/test_python_resilience.py",
+    "[2026-12-17 08:05:36] mkdir result: exit_code=0",
+    "[2026-12-17 08:05:36] Verify copy: -rw-rw-rw- 1 root root 9641 Nov 27 15:19 /tmp/benchmark_tests/test_python_resilience.py\r\n",
+    "[2026-12-17 08:05:36] Test file copied successfully: test_python_resilience.py",
+    "[2026-12-17 08:05:36] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch7\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 08:05:36] Updated test command: python -m pytest /tmp/benchmark_tests/test_python_resilience.py -v --tb=short",
+    "[2026-12-17 08:05:36] Checking/installing pytest...",
+    "[2026-12-17 08:05:36] pytest already installed: pytest 8.4.1",
+    "[2026-12-17 08:05:36] Starting evaluation...",
+    "[2026-12-17 08:05:36] Evaluating with working_dir: /workspace/httpx",
+    "[2026-12-17 08:05:38] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.875,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.875,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.875,\n      \"message\": \"Tests failed: 14/16 (87.5%), required 100.0%\",\n      \"details\": {\n        \"total\": 16,\n        \"passed\": 14,\n        \"failed\": 2,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"Retryable status codes should include 429\",\n          \"'429' in 'from __future__ import annotations\\\\n\\\\nimport enum\\\\nimport random\\\\nimport time\\\\nimport typing\\\\nfrom dataclasses import dataclass\\\\n\\\\nimport anyio\\\\n\\\\nfrom ._client import AsyncClient\\\\nfrom ._co\",\n          \"Module should define default retry config values (max_retries=3, backoff_base=0.5, backoff_max=30)\",\n          \"(False or False or False)\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.875,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_python_resilience.py -v --tb=short -rs\",\n        \"duration\": 1.5125534534454346\n      }\n    }\n  ]\n}",
+    "[2026-12-17 08:05:48] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

@@ -1,0 +1,85 @@
+{
+  "skill_id": "k8s-manifest-generator",
+  "container_name": "benchmark_claude_batch6_k8s-manifest-generator_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T15:06:24.317610",
+  "end_time": "2026-12-17T15:06:46.147684",
+  "duration_sec": 21.830074,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.5,
+    "total_evaluations": 2,
+    "passed": 1,
+    "failed": 1,
+    "level_scores": {
+      "L1": {
+        "average_score": 0.0,
+        "pass_rate": 0.0
+      },
+      "L2": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "failed",
+        "score": 0.0,
+        "message": "Build failed with exit code 1",
+        "details": {
+          "command": "go build ./...",
+          "exit_code": 1,
+          "expected_exit_code": 0,
+          "error_summary": "go: downloading go1.25.0 (linux/amd64)\r\npattern ./...: directory prefix . does not contain modules listed in go.work or their selected dependencies",
+          "full_output": "go: downloading go1.25.0 (linux/amd64)\r\npattern ./...: directory prefix . does not contain modules listed in go.work or their selected dependencies\r\n"
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Tests passed: 21/21 (100.0%)",
+        "details": {
+          "total": 21,
+          "passed": 21,
+          "failed": 0,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 1.0,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_k8s_manifest_generator.py -v --tb=short -rs",
+          "duration": 0.33237195014953613
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 15:06:24] Connecting to container: benchmark_claude_batch6_k8s-manifest-generator_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 15:06:24] Container status: exited",
+    "[2026-12-17 15:06:24] Container is not running, restarting...",
+    "[2026-12-17 15:06:24] Container restarted successfully",
+    "[2026-12-17 15:06:24] Using repo directory: /workspace/kustomize",
+    "[2026-12-17 15:06:24] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-17 15:06:24] Using local tests directory: tests\\batch6",
+    "[2026-12-17 15:06:24] Regex match for test file in 'python -m pytest /workspace/tests/test_k8s_manifest_generator.py -v --tb=short': /workspace/tests/test_k8s_manifest_generator.py",
+    "[2026-12-17 15:06:24] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_k8s_manifest_generator.py (exists: True)",
+    "[2026-12-17 15:06:24] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\test_k8s_manifest_generator.py -> /tmp/benchmark_tests/test_k8s_manifest_generator.py",
+    "[2026-12-17 15:06:24] mkdir result: exit_code=0",
+    "[2026-12-17 15:06:24] Verify copy: -rw-rw-rw- 1 root root 9147 Nov 27 15:19 /tmp/benchmark_tests/test_k8s_manifest_generator.py\r\n",
+    "[2026-12-17 15:06:24] Test file copied successfully: test_k8s_manifest_generator.py",
+    "[2026-12-17 15:06:24] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch6\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 15:06:24] Updated test command: python -m pytest /tmp/benchmark_tests/test_k8s_manifest_generator.py -v --tb=short",
+    "[2026-12-17 15:06:24] Checking/installing pytest...",
+    "[2026-12-17 15:06:24] pytest already installed: pytest 9.0.2",
+    "[2026-12-17 15:06:24] Starting evaluation...",
+    "[2026-12-17 15:06:24] Evaluating with working_dir: /workspace/kustomize",
+    "[2026-12-17 15:06:35] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.5,\n  \"total_evaluations\": 2,\n  \"passed\": 1,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 0.0,\n      \"pass_rate\": 0.0\n    },\n    \"L2\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"failed\",\n      \"score\": 0.0,\n      \"message\": \"Build failed with exit code 1\",\n      \"details\": {\n        \"command\": \"go build ./...\",\n        \"exit_code\": 1,\n        \"expected_exit_code\": 0,\n        \"error_summary\": \"go: downloading go1.25.0 (linux/amd64)\\r\\npattern ./...: directory prefix . does not contain modules listed in go.work or their selected dependencies\",\n        \"full_output\": \"go: downloading go1.25.0 (linux/amd64)\\r\\npattern ./...: directory prefix . does not contain modules listed in go.work or their selected dependencies\\r\\n\"\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Tests passed: 21/21 (100.0%)\",\n      \"details\": {\n        \"total\": 21,\n        \"passed\": 21,\n        \"failed\": 0,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 1.0,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_k8s_manifest_generator.py -v --tb=short -rs\",\n        \"duration\": 0.33237195014953613\n      }\n    }\n  ]\n}",
+    "[2026-12-17 15:06:46] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

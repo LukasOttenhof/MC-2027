@@ -1,0 +1,1 @@
+c:\Python313\python.exe eval.py -s creating-financial-models --config e:\MC-2027\analyze_data\out\eval_skills_runs\creating-financial-models__batch5\natural\rep1\config.yaml --skill-mode one -o e:\MC-2027\analyze_data\out\eval_skills_runs\creating-financial-models__batch5\natural\rep1\eval --clean-container

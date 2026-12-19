@@ -1,0 +1,83 @@
+{
+  "skill_id": "tdd-workflow",
+  "container_name": "benchmark_claude_batch2_tdd-workflow_use-skill-false_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-18T13:42:52.826466",
+  "end_time": "2026-12-18T13:43:04.002151",
+  "duration_sec": 11.175685,
+  "evaluation_scores": {
+    "overall_status": "failed",
+    "overall_score": 0.214,
+    "total_evaluations": 1,
+    "passed": 0,
+    "failed": 1,
+    "level_scores": {
+      "L2": {
+        "average_score": 0.214,
+        "pass_rate": 0.0
+      }
+    },
+    "details": [
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "failed",
+        "score": 0.21428571428571427,
+        "message": "Tests failed: 3/14 (21.4%), required 100.0%",
+        "details": {
+          "total": 14,
+          "passed": 3,
+          "failed": 8,
+          "skipped": 3,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "test_tdd_workflow.py:193: Cannot import calculator module",
+            "test_tdd_workflow.py:252: Cannot import calculator module",
+            "test_tdd_workflow.py:299: Cannot import calculator module",
+            "calculator.py not found at /workspace/python/src/calculator.py",
+            "False",
+            "[Errno 2] No such file or directory: '/workspace/python/src/calculator.py'",
+            "test_calculator.py should have at least 5 test functions, found 1: ['test_expression']",
+            "1 >= 5",
+            "Agent's test suite failed:",
+            "while importing test module '/workspace/python/tests/test_calculator.py'.",
+            "No module named 'python_starter'",
+            "2 == 0",
+            "No module named 'python_starter'\\n=========================== short test summary info ============================\\nERROR tests/test_calculator.py\\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during col",
+            "Could not import calculator module from src/calculator.py",
+            "None is not None"
+          ],
+          "min_pass_rate": 1.0,
+          "actual_pass_rate": 0.214,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_tdd_workflow.py -v --tb=short -rs",
+          "duration": 0.5700616836547852
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-18 13:42:52] Connecting to container: benchmark_claude_batch2_tdd-workflow_use-skill-false_use-agent-true_claude-haiku-5-5",
+    "[2026-12-18 13:42:52] Container status: exited",
+    "[2026-12-18 13:42:52] Container is not running, restarting...",
+    "[2026-12-18 13:42:52] Container restarted successfully",
+    "[2026-12-18 13:42:52] Using repo directory: /workspace/python",
+    "[2026-12-18 13:42:52] _copy_local_test_files: Found 1 evaluation configs",
+    "[2026-12-18 13:42:52] Using local tests directory: tests\\batch2",
+    "[2026-12-18 13:42:52] Regex match for test file in 'python -m pytest /workspace/tests/test_tdd_workflow.py -v --tb=short': /workspace/tests/test_tdd_workflow.py",
+    "[2026-12-18 13:42:52] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_tdd_workflow.py (exists: True)",
+    "[2026-12-18 13:42:52] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_tdd_workflow.py -> /tmp/benchmark_tests/test_tdd_workflow.py",
+    "[2026-12-18 13:42:52] mkdir result: exit_code=0",
+    "[2026-12-18 13:42:53] Verify copy: -rw-rw-rw- 1 root root 12794 Nov 27 15:19 /tmp/benchmark_tests/test_tdd_workflow.py\r\n",
+    "[2026-12-18 13:42:53] Test file copied successfully: test_tdd_workflow.py",
+    "[2026-12-18 13:42:53] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-18 13:42:53] Updated test command: python -m pytest /tmp/benchmark_tests/test_tdd_workflow.py -v --tb=short",
+    "[2026-12-18 13:42:53] Checking/installing pytest...",
+    "[2026-12-18 13:42:53] pytest already installed: pytest 9.0.2",
+    "[2026-12-18 13:42:53] Starting evaluation...",
+    "[2026-12-18 13:42:53] Evaluating with working_dir: /workspace/python",
+    "[2026-12-18 13:42:53] Evaluation completed: {\n  \"overall_status\": \"failed\",\n  \"overall_score\": 0.214,\n  \"total_evaluations\": 1,\n  \"passed\": 0,\n  \"failed\": 1,\n  \"level_scores\": {\n    \"L2\": {\n      \"average_score\": 0.214,\n      \"pass_rate\": 0.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"failed\",\n      \"score\": 0.21428571428571427,\n      \"message\": \"Tests failed: 3/14 (21.4%), required 100.0%\",\n      \"details\": {\n        \"total\": 14,\n        \"passed\": 3,\n        \"failed\": 8,\n        \"skipped\": 3,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"test_tdd_workflow.py:193: Cannot import calculator module\",\n          \"test_tdd_workflow.py:252: Cannot import calculator module\",\n          \"test_tdd_workflow.py:299: Cannot import calculator module\",\n          \"calculator.py not found at /workspace/python/src/calculator.py\",\n          \"False\",\n          \"[Errno 2] No such file or directory: '/workspace/python/src/calculator.py'\",\n          \"test_calculator.py should have at least 5 test functions, found 1: ['test_expression']\",\n          \"1 >= 5\",\n          \"Agent's test suite failed:\",\n          \"while importing test module '/workspace/python/tests/test_calculator.py'.\",\n          \"No module named 'python_starter'\",\n          \"2 == 0\",\n          \"No module named 'python_starter'\\\\n=========================== short test summary info ============================\\\\nERROR tests/test_calculator.py\\\\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during col\",\n          \"Could not import calculator module from src/calculator.py\",\n          \"None is not None\"\n        ],\n        \"min_pass_rate\": 1.0,\n        \"actual_pass_rate\": 0.214,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_tdd_workflow.py -v --tb=short -rs\",\n        \"duration\": 0.5700616836547852\n      }\n    }\n  ]\n}",
+    "[2026-12-18 13:43:04] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

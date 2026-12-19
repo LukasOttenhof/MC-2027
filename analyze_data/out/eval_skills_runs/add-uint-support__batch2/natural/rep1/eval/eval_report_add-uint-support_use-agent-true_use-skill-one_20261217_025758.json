@@ -1,0 +1,92 @@
+{
+  "skill_id": "add-uint-support",
+  "container_name": "benchmark_claude_batch2_add-uint-support_use-skill-one_use-agent-true_claude-haiku-5-5",
+  "success": true,
+  "start_time": "2026-12-17T02:57:58.531026",
+  "end_time": "2026-12-17T02:58:40.891755",
+  "duration_sec": 42.360729,
+  "evaluation_scores": {
+    "overall_status": "passed",
+    "overall_score": 0.868,
+    "total_evaluations": 2,
+    "passed": 2,
+    "failed": 0,
+    "level_scores": {
+      "L1": {
+        "average_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "average_score": 0.737,
+        "pass_rate": 1.0
+      }
+    },
+    "details": [
+      {
+        "level": "L1",
+        "method": "build_check",
+        "status": "passed",
+        "score": 1.0,
+        "message": "Build succeeded",
+        "details": {
+          "command": "cd pytorch && MAX_JOBS=4 USE_CUDA=0 python setup.py develop",
+          "exit_code": 0,
+          "duration": 29.299086809158325
+        }
+      },
+      {
+        "level": "L2",
+        "method": "unit_test",
+        "status": "passed",
+        "score": 0.7368421052631579,
+        "message": "Tests passed: 14/19 (73.7%)",
+        "details": {
+          "total": 19,
+          "passed": 14,
+          "failed": 5,
+          "skipped": 0,
+          "errors": 0,
+          "failed_tests": [],
+          "skip_error_reasons": [
+            "GcdLcm.cpp not found at /workspace/pytorch/aten/src/ATen/native/GcdLcm.cpp",
+            "False",
+            "BinaryOps.cpp should contain uint32 dispatch entries. Searched for: ['kUInt32', 'ScalarType::UInt32', 'uint32', 'AT_DISPATCH_INTEGRAL_TYPES_AND']",
+            "BinaryOps.cpp should contain uint64 dispatch entries. Searched for: ['kUInt64', 'ScalarType::UInt64', 'uint64']",
+            "BinaryOpsKernel.cpp should have unsigned integer kernel support. None of ['kUInt16', 'kUInt32', 'kUInt64', 'ScalarType::UInt16', 'ScalarType::UInt32', 'ScalarType::UInt64', 'uint16_t', 'uint32_t', 'ui",
+            "0 >= 1",
+            "TensorCompare.cpp should have unsigned integer comparison support. None of ['kUInt16', 'kUInt32', 'kUInt64', 'ScalarType::UInt16', 'ScalarType::UInt32', 'ScalarType::UInt64', 'uint16', 'uint32', 'uint",
+            "not found"
+          ],
+          "min_pass_rate": 0.5,
+          "actual_pass_rate": 0.737,
+          "test_command": "python -m pytest /tmp/benchmark_tests/test_add_uint_support.py -v --tb=short -rs",
+          "duration": 1.6132493019104004
+        }
+      }
+    ]
+  },
+  "logs": [
+    "[2026-12-17 02:57:58] Connecting to container: benchmark_claude_batch2_add-uint-support_use-skill-one_use-agent-true_claude-haiku-5-5",
+    "[2026-12-17 02:57:58] Container status: exited",
+    "[2026-12-17 02:57:58] Container is not running, restarting...",
+    "[2026-12-17 02:57:58] Container restarted successfully",
+    "[2026-12-17 02:57:58] Using repo directory: /workspace",
+    "[2026-12-17 02:57:58] _copy_local_test_files: Found 2 evaluation configs",
+    "[2026-12-17 02:57:58] Using local tests directory: tests\\batch2",
+    "[2026-12-17 02:57:58] Regex match for test file in 'python -m pytest /workspace/tests/test_add_uint_support.py -v --tb=short': /workspace/tests/test_add_uint_support.py",
+    "[2026-12-17 02:57:58] Checking local test file: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_add_uint_support.py (exists: True)",
+    "[2026-12-17 02:57:58] Copying test file to container: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\test_add_uint_support.py -> /tmp/benchmark_tests/test_add_uint_support.py",
+    "[2026-12-17 02:57:58] mkdir result: exit_code=0",
+    "[2026-12-17 02:57:58] Verify copy: -rw-rw-rw- 1 root root 13611 Nov 27 15:19 /tmp/benchmark_tests/test_add_uint_support.py\r\n",
+    "[2026-12-17 02:57:58] Test file copied successfully: test_add_uint_support.py",
+    "[2026-12-17 02:57:58] Dependency utils copied: E:\\MC-2027\\swe-skills-bench\\tests\\batch2\\_dependency_utils.py -> /tmp/benchmark_tests/_dependency_utils.py",
+    "[2026-12-17 02:57:58] Updated test command: python -m pytest /tmp/benchmark_tests/test_add_uint_support.py -v --tb=short",
+    "[2026-12-17 02:57:58] Checking/installing pytest...",
+    "[2026-12-17 02:57:58] pytest already installed: pytest 9.0.2",
+    "[2026-12-17 02:57:58] Starting evaluation...",
+    "[2026-12-17 02:57:58] Evaluating with working_dir: /workspace",
+    "[2026-12-17 02:58:29] Evaluation completed: {\n  \"overall_status\": \"passed\",\n  \"overall_score\": 0.868,\n  \"total_evaluations\": 2,\n  \"passed\": 2,\n  \"failed\": 0,\n  \"level_scores\": {\n    \"L1\": {\n      \"average_score\": 1.0,\n      \"pass_rate\": 1.0\n    },\n    \"L2\": {\n      \"average_score\": 0.737,\n      \"pass_rate\": 1.0\n    }\n  },\n  \"details\": [\n    {\n      \"level\": \"L1\",\n      \"method\": \"build_check\",\n      \"status\": \"passed\",\n      \"score\": 1.0,\n      \"message\": \"Build succeeded\",\n      \"details\": {\n        \"command\": \"cd pytorch && MAX_JOBS=4 USE_CUDA=0 python setup.py develop\",\n        \"exit_code\": 0,\n        \"duration\": 29.299086809158325\n      }\n    },\n    {\n      \"level\": \"L2\",\n      \"method\": \"unit_test\",\n      \"status\": \"passed\",\n      \"score\": 0.7368421052631579,\n      \"message\": \"Tests passed: 14/19 (73.7%)\",\n      \"details\": {\n        \"total\": 19,\n        \"passed\": 14,\n        \"failed\": 5,\n        \"skipped\": 0,\n        \"errors\": 0,\n        \"failed_tests\": [],\n        \"skip_error_reasons\": [\n          \"GcdLcm.cpp not found at /workspace/pytorch/aten/src/ATen/native/GcdLcm.cpp\",\n          \"False\",\n          \"BinaryOps.cpp should contain uint32 dispatch entries. Searched for: ['kUInt32', 'ScalarType::UInt32', 'uint32', 'AT_DISPATCH_INTEGRAL_TYPES_AND']\",\n          \"BinaryOps.cpp should contain uint64 dispatch entries. Searched for: ['kUInt64', 'ScalarType::UInt64', 'uint64']\",\n          \"BinaryOpsKernel.cpp should have unsigned integer kernel support. None of ['kUInt16', 'kUInt32', 'kUInt64', 'ScalarType::UInt16', 'ScalarType::UInt32', 'ScalarType::UInt64', 'uint16_t', 'uint32_t', 'ui\",\n          \"0 >= 1\",\n          \"TensorCompare.cpp should have unsigned integer comparison support. None of ['kUInt16', 'kUInt32', 'kUInt64', 'ScalarType::UInt16', 'ScalarType::UInt32', 'ScalarType::UInt64', 'uint16', 'uint32', 'uint\",\n          \"not found\"\n        ],\n        \"min_pass_rate\": 0.5,\n        \"actual_pass_rate\": 0.737,\n        \"test_command\": \"python -m pytest /tmp/benchmark_tests/test_add_uint_support.py -v --tb=short -rs\",\n        \"duration\": 1.6132493019104004\n      }\n    }\n  ]\n}",
+    "[2026-12-17 02:58:40] Cleanup completed (container removed)"
+  ],
+  "error": null
+}

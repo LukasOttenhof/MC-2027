@@ -1,0 +1,184 @@
+[12/18/26 23:06:33] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\terra
+                             form-testing__batch5\natural\rep4\eval\eval_terraf
+                             orm-testing_use-skill-one_use-agent-true_20261218_
+                             230633.log                                        
+                    INFO     Starting evaluation for skill: terraform-testing  
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\terra
+                             form-testing__batch5\natural\rep4\config.yaml     
+                    INFO     Active batch: batch5                              
+                    INFO     Skill configuration loaded: Terraform Testing     
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch5_terraform-testing_use-skil
+                             l-one_use-agent-true_claude-haiku-5-5             
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch5_terraform-testing_use-skil
+                             l-one_use-agent-true_claude-haiku-5-5             
+                    INFO     Found container:                                  
+                             benchmark_claude_batch5_terraform-testing_use-skil
+                             l-one_use-agent-true_claude-haiku-5-5 (status:    
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch5_terraform-testing_use-skil
+                             l-one_use-agent-true_claude-haiku-5-5             
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 505931cc48c8                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/terraform-aws-vpc
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch5         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_terraform_testing.py -v     
+                             --tb=short':                                      
+                             /workspace/tests/test_terraform_testing.py        
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch5\test_terr
+                             aform_testing.py (exists: True)                   
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch5\test_terr
+                             aform_testing.py ->                               
+                             /tmp/benchmark_tests/test_terraform_testing.py    
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 20625 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_terraform_testing.py    
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_terraform_testing.py                         
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch5\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_terraform_testing.py -v 
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir:                      
+                             /workspace/terraform-aws-vpc                      
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_terraform_testing.py -v 
+                             --tb=short                                        
+                    INFO     Working directory: /workspace/terraform-aws-vpc   
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_terraform_testing.py    
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             20625 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_terraform_testing.py    
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/terraform-aws-vpc python  
+                             -m pytest                                         
+                             /tmp/benchmark_tests/test_terraform_testing.py -v 
+                             --tb=short -rs                                    
+[12/18/26 23:06:34] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpko0gcyqh_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.00)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.0,                           
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.0,                       
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.0,                               
+                                   "message": "Tests failed: 0/14 (0.0%),      
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 14,                              
+                                     "passed": 0,                              
+                                     "failed": 0,                              
+                                     "skipped": 14,                            
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "test_terraform_testing.py:191:         
+                             terraform/opentofu binary not found",             
+                                       "test_terraform_testing.py:197:         
+                             terraform/opentofu binary not found",             
+                                       "test_terraform_testing.py:203:         
+                             terraform/opentofu binary not found",             
+                                       "test_terraform_testing.py:222:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:248:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:269:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:298:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:322:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:351:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:389:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:428:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:458:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:484:         
+                             terraform/opentofu binary not found in container",
+                                       "test_terraform_testing.py:513:         
+                             terraform/opentofu binary not found in container",
+                                       "[  7%]"                                
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.0,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_terraform_testing.py -v 
+                             --tb=short -rs",                                  
+                                     "duration": 0.2707028388977051            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 23:06:44] INFO     Container stopped: 505931cc48c8                   
+                    INFO     Container removed: 505931cc48c8                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\terra
+                             form-testing__batch5\natural\rep4\eval\eval_report
+                             _terraform-testing_use-agent-true_use-skill-one_20
+                             261218_230633.json                                
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: terraform-testing
+Container: benchmark_claude_batch5_terraform-testing_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 0.00%
+  ✗ L2 unit_test: 0.00%
+============================================================

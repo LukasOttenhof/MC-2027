@@ -1,0 +1,1 @@
+c:\Python313\python.exe main.py run -s service-mesh-observability --config e:\MC-2027\analyze_data\out\eval_skills_runs\service-mesh-observability__batch9\unnatural\rep1\config.yaml --skill-mode one -o e:\MC-2027\analyze_data\out\eval_skills_runs\service-mesh-observability__batch9\unnatural\rep1\interact

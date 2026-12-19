@@ -1,0 +1,200 @@
+[12/18/26 01:31:12] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\pytho
+                             n-performance-optimization__batch5\unnatural\rep2\
+                             eval\eval_python-performance-optimization_use-skil
+                             l-one_use-agent-true_20261218_013112.log          
+                    INFO     Starting evaluation for skill:                    
+                             python-performance-optimization                   
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\pytho
+                             n-performance-optimization__batch5\unnatural\rep2\
+                             config.yaml                                       
+                    INFO     Active batch: batch5                              
+                    INFO     Skill configuration loaded: Python Performance    
+                             Optimizer                                         
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch5_python-performance-optimiz
+                             ation_use-skill-one_use-agent-true_claude-haiku-5-
+                             5                                                 
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch5_python-performance-optimiz
+                             ation_use-skill-one_use-agent-true_claude-haiku-5-
+                             5                                                 
+                    INFO     Found container:                                  
+                             benchmark_claude_batch5_python-performance-optimiz
+                             ation_use-skill-one_use-agent-true_claude-haiku-5-
+                             5 (status: exited)                                
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch5_python-performance-optimiz
+                             ation_use-skill-one_use-agent-true_claude-haiku-5-
+                             5                                                 
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+[12/18/26 01:31:13] INFO     Container restarted: 74f80e265517                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/py-spy           
+                    INFO     _copy_local_test_files: Found 2 evaluation configs
+                    INFO     Using local tests directory: tests\batch5         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_python_performance_optimizat
+                             ion.py -v --tb=short':                            
+                             /workspace/tests/test_python_performance_optimizat
+                             ion.py                                            
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch5\test_pyth
+                             on_performance_optimization.py (exists: True)     
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch5\test_pyth
+                             on_performance_optimization.py ->                 
+                             /tmp/benchmark_tests/test_python_performance_optim
+                             ization.py                                        
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 5441 Nov 27   
+                             15:19                                             
+                             /tmp/benchmark_tests/test_python_performance_optim
+                             ization.py                                        
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_python_performance_optimization.py           
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch5\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_python_performance_optim
+                             ization.py -v --tb=short                          
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/py-spy    
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=2)                                         
+                    INFO     Running evaluation: L1 - build_check              
+                    INFO     Running build check                               
+[12/18/26 01:31:32] INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_python_performance_optim
+                             ization.py -v --tb=short                          
+                    INFO     Working directory: /workspace/py-spy              
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_python_performance_optim
+                             ization.py                                        
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 5441
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_python_performance_optim
+                             ization.py                                        
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/py-spy
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_python_performance_optim
+                             ization.py -v --tb=short -rs                      
+[12/18/26 01:31:33] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpizubfbs8_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.00)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.5,                           
+                               "total_evaluations": 2,                         
+                               "passed": 1,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L1": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 },                                            
+                                 "L2": {                                       
+                                   "average_score": 0.0,                       
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L1",                              
+                                   "method": "build_check",                    
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Build succeeded",               
+                                   "details": {                                
+                                     "command": "cargo build --release",       
+                                     "exit_code": 0,                           
+                                     "duration": 19.455843925476074            
+                                   }                                           
+                                 },                                            
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.0,                               
+                                   "message": "Tests failed: 0/15 (0.0%),      
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 15,                              
+                                     "passed": 0,                              
+                                     "failed": 15,                             
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "benchmark_processing.py not found",    
+                                       "False",                                
+                                       "process_profile.py not found",         
+                                       "flamegraph.py not found",              
+                                       "test_process_profile.py not found",    
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/py-spy/scripts/benchmark_processing.py
+                             '",                                               
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/py-spy/scripts/process_profile.py'",  
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/py-spy/scripts/flamegraph.py'",       
+                                       "[Errno 2] No such file or directory:   
+                             '/workspace/py-spy/scripts/tests/test_process_prof
+                             ile.py'",                                         
+                                       "not found"                             
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.0,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_python_performance_optim
+                             ization.py -v --tb=short -rs",                    
+                                     "duration": 0.300889253616333             
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 01:31:43] INFO     Container stopped: 74f80e265517                   
+                    INFO     Container removed: 74f80e265517                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\pytho
+                             n-performance-optimization__batch5\unnatural\rep2\
+                             eval\eval_report_python-performance-optimization_u
+                             se-agent-true_use-skill-one_20261218_013112.json  
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: python-performance-optimization
+Container: benchmark_claude_batch5_python-performance-optimization_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 50.00%
+  ✓ L1 build_check: 100.00%
+  ✗ L2 unit_test: 0.00%
+============================================================

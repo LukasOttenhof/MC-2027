@@ -1,0 +1,299 @@
+[12/18/26 03:20:35] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\simil
+                             arity-search-patterns__batch6\unnatural\rep2\eval\
+                             eval_similarity-search-patterns_use-skill-one_use-
+                             agent-true_20261218_032035.log                    
+                    INFO     Starting evaluation for skill:                    
+                             similarity-search-patterns                        
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\simil
+                             arity-search-patterns__batch6\unnatural\rep2\confi
+                             g.yaml                                            
+                    INFO     Active batch: batch6                              
+                    INFO     Skill configuration loaded: Similarity Search     
+                             Patterns                                          
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch6_similarity-search-patterns
+                             _use-skill-one_use-agent-true_claude-haiku-5-5    
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch6_similarity-search-patterns
+                             _use-skill-one_use-agent-true_claude-haiku-5-5    
+                    INFO     Found container:                                  
+                             benchmark_claude_batch6_similarity-search-patterns
+                             _use-skill-one_use-agent-true_claude-haiku-5-5    
+                             (status: exited)                                  
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch6_similarity-search-patterns
+                             _use-skill-one_use-agent-true_claude-haiku-5-5    
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 8b1de383ab74                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/milvus           
+                    INFO     _copy_local_test_files: Found 2 evaluation configs
+                    INFO     Using local tests directory: tests\batch6         
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_similarity_search_patterns.p
+                             y -v --tb=short':                                 
+                             /workspace/tests/test_similarity_search_patterns.p
+                             y                                                 
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_simi
+                             larity_search_patterns.py (exists: True)          
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch6\test_simi
+                             larity_search_patterns.py ->                      
+                             /tmp/benchmark_tests/test_similarity_search_patter
+                             ns.py                                             
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 6832 Nov 27   
+                             15:19                                             
+                             /tmp/benchmark_tests/test_similarity_search_patter
+                             ns.py                                             
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_similarity_search_patterns.py                
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch6\_dependen
+                             cy_utils.py ->                                    
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_similarity_search_patter
+                             ns.py -v --tb=short                               
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/milvus    
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=2)                                         
+                    INFO     Running evaluation: L1 - build_check              
+                    INFO     Running build check                               
+[12/18/26 03:20:50] INFO     Evaluation result: failed (score: 0.00)           
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_similarity_search_patter
+                             ns.py -v --tb=short                               
+                    INFO     Working directory: /workspace/milvus              
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_similarity_search_patter
+                             ns.py                                             
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root 6832
+                             Nov 27 15:19                                      
+                             /tmp/benchmark_tests/test_similarity_search_patter
+                             ns.py                                             
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH && SWE_REPO_DIR=/workspace/milvus
+                             python -m pytest                                  
+                             /tmp/benchmark_tests/test_similarity_search_patter
+                             ns.py -v --tb=short -rs                           
+[12/18/26 03:20:51] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmpr08sfl34_test_output.txt        
+                    INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.5,                           
+                               "total_evaluations": 2,                         
+                               "passed": 1,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L1": {                                       
+                                   "average_score": 0.0,                       
+                                   "pass_rate": 0.0                            
+                                 },                                            
+                                 "L2": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L1",                              
+                                   "method": "build_check",                    
+                                   "status": "failed",                         
+                                   "score": 0.0,                               
+                                   "message": "Build failed with exit code 2", 
+                                   "details": {                                
+                                     "command": "make milvus",                 
+                                     "exit_code": 2,                           
+                                     "expected_exit_code": 0,                  
+                                     "error_summary": "go: downloading         
+                             go1.24.12 (linux/amd64)\r\nDownload milvus-proto  
+                             repo                                              
+                             ...\r\n/workspace/milvus/cmake_build/thirdparty   
+                             /workspace/milvus\r\nCloning into                 
+                             'milvus-proto'...\r\nremote: Enumerating objects: 
+                             4076, done.\u001b[K\r",                           
+                                     "full_output": "go: downloading go1.24.12 
+                             (linux/amd64)\r\nDownload milvus-proto repo       
+                             ...\r\n/workspace/milvus/cmake_build/thirdparty   
+                             /workspace/milvus\r\nCloning into                 
+                             'milvus-proto'...\r\nremote: Enumerating objects: 
+                             4076, done.\u001b[K\r\nremote: Counting objects:  
+                             0% (1/1185)\u001b[K\rremote: Counting objects:    
+                             1% (12/1185)\u001b[K\rremote: Counting objects:   
+                             2% (24/1185)\u001b[K\rremote: Counting objects:   
+                             3% (36/1185)\u001b[K\rremote: Counting objects:   
+                             4% (48/1185)\u001b[K\rremote: Counting objects:   
+                             5% (60/1185)\u001b[K\rremote: Counting objects:   
+                             6% (72/1185)\u001b[K\rremote: Counting objects:   
+                             7% (83/1185)\u001b[K\rremote: Counting objects:   
+                             8% (95/1185)\u001b[K\rremote: Counting objects:   
+                             9% (107/1185)\u001b[K\rremote: Counting objects:  
+                             10% (119/1185)\u001b[K\rremote: Counting objects: 
+                             11% (131/1185)\u001b[K\rremote: Counting objects: 
+                             12% (143/1185)\u001b[K\rremote: Counting objects: 
+                             13% (155/1185)\u001b[K\rremote: Counting objects: 
+                             14% (166/1185)\u001b[K\rremote: Counting objects: 
+                             15% (178/1185)\u001b[K\rremote: Counting objects: 
+                             16% (190/1185)\u001b[K\rremote: Counting objects: 
+                             17% (202/1185)\u001b[K\rremote: Counting objects: 
+                             18% (214/1185)\u001b[K\rremote: Counting objects: 
+                             19% (226/1185)\u001b[K\rremote: Counting objects: 
+                             20% (237/1185)\u001b[K\rremote: Counting objects: 
+                             21% (249/1185)\u001b[K\rremote: Counting objects: 
+                             22% (261/1185)\u001b[K\rremote: Counting objects: 
+                             23% (273/1185)\u001b[K\rremote: Counting objects: 
+                             24% (285/1185)\u001b[K\rremote: Counting objects: 
+                             25% (297/1185)\u001b[K\rremote: Counting objects: 
+                             26% (309/1185)\u001b[K\rremote: Counting objects: 
+                             27% (320/1185)\u001b[K\rremote: Counting objects: 
+                             28% (332/1185)\u001b[K\rremote: Counting objects: 
+                             29% (344/1185)\u001b[K\rremote: Counting objects: 
+                             30% (356/1185)\u001b[K\rremote: Counting objects: 
+                             31% (368/1185)\u001b[K\rremote: Counting objects: 
+                             32% (380/1185)\u001b[K\rremote: Counting objects: 
+                             33% (392/1185)\u001b[K\rremote: Counting objects: 
+                             34% (403/1185)\u001b[K\rremote: Counting objects: 
+                             35% (415/1185)\u001b[K\rremote: Counting objects: 
+                             36% (427/1185)\u001b[K\rremote: Counting objects: 
+                             37% (439/1185)\u001b[K\rremote: Counting objects: 
+                             38% (451/1185)\u001b[K\rremote: Counting objects: 
+                             39% (463/1185)\u001b[K\rremote: Counting objects: 
+                             40% (474/1185)\u001b[K\rremote: Counting objects: 
+                             41% (486/1185)\u001b[K\rremote: Counting objects: 
+                             42% (498/1185)\u001b[K\rremote: Counting objects: 
+                             43% (510/1185)\u001b[K\rremote: Counting objects: 
+                             44% (522/1185)\u001b[K\rremote: Counting objects: 
+                             45% (534/1185)\u001b[K\rremote: Counting objects: 
+                             46% (546/1185)\u001b[K\rremote: Counting objects: 
+                             47% (557/1185)\u001b[K\rremote: Counting objects: 
+                             48% (569/1185)\u001b[K\rremote: Counting objects: 
+                             49% (581/1185)\u001b[K\rremote: Counting objects: 
+                             50% (593/1185)\u001b[K\rremote: Counting objects: 
+                             51% (605/1185)\u001b[K\rremote: Counting objects: 
+                             52% (617/1185)\u001b[K\rremote: Counting objects: 
+                             53% (629/1185)\u001b[K\rremote: Counting objects: 
+                             54% (640/1185)\u001b[K\rremote: Counting objects: 
+                             55% (652/1185)\u001b[K\rremote: Counting objects: 
+                             56% (664/1185)\u001b[K\rremote: Counting objects: 
+                             57% (676/1185)\u001b[K\rremote: Counting objects: 
+                             58% (688/1185)\u001b[K\rremote: Counting objects: 
+                             59% (700/1185)\u001b[K\rremote: Counting objects: 
+                             60% (711/1185)\u001b[K\rremote: Counting objects: 
+                             61% (723/1185)\u001b[K\rremote: Counting objects: 
+                             62% (735/1185)\u001b[K\rremote: Counting objects: 
+                             63% (747/1185)\u001b[K\rremote: Counting objects: 
+                             64% (759/1185)\u001b[K\rremote: Counting objects: 
+                             65% (771/1185)\u001b[K\rremote: Counting objects: 
+                             66% (783/1185)\u001b[K\rremote: Counting objects: 
+                             67% (794/1185)\u001b[K\rremote: Counting objects: 
+                             68% (806/1185)\u001b[K\rremote: Counting objects: 
+                             69% (818/1185)\u001b[K\rremote: Counting objects: 
+                             70% (830/1185)\u001b[K\rremote: Counting objects: 
+                             71% (842/1185)\u001b[K\rremote: Counting objects: 
+                             72% (854/1185)\u001b[K\rremote: Counting objects: 
+                             73% (866/1185)\u001b[K\rremote: Counting objects: 
+                             74% (877/1185)\u001b[K\rremote: Counting objects: 
+                             75% (889/1185)\u001b[K\rremote: Counting objects: 
+                             76% (901/1185)\u001b[K\rremote: Counting objects: 
+                             77% (913/1185)\u001b[K\rremote: Counting objects: 
+                             78% (925/1185)\u001b[K\rremote: Counting objects: 
+                             79% (937/1185)\u001b[K\rremote: Counting objects: 
+                             80% (948/1185)\u001b[K\rremote: Counting objects: 
+                             81% (960/1185)\u001b[K\rremote: Counting objects: 
+                             82% (972/1185)\u001b[K\rremote: Counting objects: 
+                             83% (984/1185)\u001b[K\rremote: Counting objects: 
+                             84% (996/1185)\u001b[K\rremote: Counting objects: 
+                             85% (1008/1185)\u001b[K\rremote: Counting objects:
+                             86% (1020/1185)\u001b[K\rremote: Counting objects:
+                             87% (1031/1185)\u001b[K\rremote: Counting objects:
+                             88% (1043/1185)\u001b[K\rremote: Counting objects:
+                             89% (1055/1185)\u001b[K\rremote: Counting objects:
+                             90% (1067/1185)\u001b[K\rremote: Counting objects:
+                             91% (1079/1185)\u001b[K\rremote: Counting objects:
+                             92% (1091/1185)\u001b[K\rremote: Counting objects:
+                             93% (1103/1185)\u001b[K\rremote: Counting objects:
+                             94% (1114/1185)\u001b[K\rremote: Counting objects:
+                             95% (1126/1185)\u001b[K\rremote: Counting objects:
+                             96% (1138/1185)\u001b[K\rremote: Counting objects:
+                             97% (1150/1185)\u001b[K\rremote: Counting objects:
+                             98% (1162/1185)\u001b[K\rremote: Counting objects:
+                             99% (1174/1185)\u001b[K\rremote: Counting objects:
+                             100% (1185/1185)\u001b[K\rremote: Counting        
+                             objects: 100% (1185/1185),                        
+                             done.\u001b[K\r\nremote: Compressing objects:   0%
+                             (1/119)\u001b[K\rremote: Compressing objects:   1%
+                             (2/119)\u001b[K\rremote: Compressing objects:   2%
+                             (3/119)\u001b[K\rremote: Compressing objects:   3%
+                             (4/119)\u001b[K\rremot"                           
+                                   }                                           
+                                 },                                            
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Tests passed: 17/17 (100.0%)",  
+                                   "details": {                                
+                                     "total": 17,                              
+                                     "passed": 17,                             
+                                     "failed": 0,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [],                 
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 1.0,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_similarity_search_patter
+                             ns.py -v --tb=short -rs",                         
+                                     "duration": 0.2840394973754883            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 03:21:01] INFO     Container stopped: 8b1de383ab74                   
+[12/18/26 03:21:02] INFO     Container removed: 8b1de383ab74                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\simil
+                             arity-search-patterns__batch6\unnatural\rep2\eval\
+                             eval_report_similarity-search-patterns_use-agent-t
+                             rue_use-skill-one_20261218_032035.json            
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: similarity-search-patterns
+Container: benchmark_claude_batch6_similarity-search-patterns_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 50.00%
+  ✗ L1 build_check: 0.00%
+  ✓ L2 unit_test: 100.00%
+============================================================

@@ -1,0 +1,1 @@
+c:\Python313\python.exe main.py run -s python-configuration --config e:\MC-2027\analyze_data\out\eval_skills_runs\python-configuration__batch5\natural\rep3\config.yaml --skill-mode one -o e:\MC-2027\analyze_data\out\eval_skills_runs\python-configuration__batch5\natural\rep3\interact

@@ -1,0 +1,160 @@
+[12/18/26 08:03:25] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\fasta
+                             pi-patterns__batch10\no_skill\rep3\eval\eval_fasta
+                             pi-patterns_use-skill-false_use-agent-true_2026121
+                             8_080325.log                                      
+                    INFO     Starting evaluation for skill: fastapi-patterns   
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\fasta
+                             pi-patterns__batch10\no_skill\rep3\config.yaml    
+                    INFO     Active batch: batch10                             
+                    INFO     Skill configuration loaded: Fastapi Patterns      
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch10_fastapi-patterns_use-skil
+                             l-false_use-agent-true_claude-haiku-5-5           
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch10_fastapi-patterns_use-skil
+                             l-false_use-agent-true_claude-haiku-5-5           
+                    INFO     Found container:                                  
+                             benchmark_claude_batch10_fastapi-patterns_use-skil
+                             l-false_use-agent-true_claude-haiku-5-5 (status:  
+                             exited)                                           
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch10_fastapi-patterns_use-skil
+                             l-false_use-agent-true_claude-haiku-5-5           
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+                    INFO     Container restarted: 4e962fe86464                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory:                             
+                             /workspace/full-stack-fastapi-template            
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch10        
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_fastapi_patterns.py -v      
+                             --tb=short':                                      
+                             /workspace/tests/test_fastapi_patterns.py         
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch10\test_fas
+                             tapi_patterns.py (exists: True)                   
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch10\test_fas
+                             tapi_patterns.py ->                               
+                             /tmp/benchmark_tests/test_fastapi_patterns.py     
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 20625 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_fastapi_patterns.py     
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_fastapi_patterns.py                          
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch10\_depende
+                             ncy_utils.py ->                                   
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_fastapi_patterns.py -v  
+                             --tb=short                                        
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir:                      
+                             /workspace/full-stack-fastapi-template            
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_fastapi_patterns.py -v  
+                             --tb=short                                        
+                    INFO     Working directory:                                
+                             /workspace/full-stack-fastapi-template            
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_fastapi_patterns.py     
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             20625 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_fastapi_patterns.py     
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/full-stack-fastapi-templat
+                             e python -m pytest                                
+                             /tmp/benchmark_tests/test_fastapi_patterns.py -v  
+                             --tb=short -rs                                    
+[12/18/26 08:03:30] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmp03to9w_j_test_output.txt        
+                    INFO     Evaluation result: failed (score: 0.13)           
+                    INFO     Evaluation completed: failed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "failed",                     
+                               "overall_score": 0.133,                         
+                               "total_evaluations": 1,                         
+                               "passed": 0,                                    
+                               "failed": 1,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 0.133,                     
+                                   "pass_rate": 0.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "failed",                         
+                                   "score": 0.13333333333333333,               
+                                   "message": "Tests failed: 2/15 (13.3%),     
+                             required 100.0%",                                 
+                                   "details": {                                
+                                     "total": 15,                              
+                                     "passed": 2,                              
+                                     "failed": 13,                             
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [                   
+                                       "driver did not produce a result.",     
+                                       "No module named 'jwt'",                
+                                       "No module named"                       
+                                     ],                                        
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 0.133,                
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_fastapi_patterns.py -v  
+                             --tb=short -rs",                                  
+                                     "duration": 4.848994016647339             
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 08:03:40] INFO     Container stopped: 4e962fe86464                   
+                    INFO     Container removed: 4e962fe86464                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\fasta
+                             pi-patterns__batch10\no_skill\rep3\eval\eval_repor
+                             t_fastapi-patterns_use-agent-true_use-skill-false_
+                             20261218_080325.json                              
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: fastapi-patterns
+Container: benchmark_claude_batch10_fastapi-patterns_use-skill-false_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 13.30%
+  ✗ L2 unit_test: 13.33%
+============================================================

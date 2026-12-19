@@ -1,0 +1,153 @@
+[12/18/26 00:46:21] INFO     Logger initialized with level: INFO               
+                    INFO     Log file:                                         
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\pydic
+                             om-dicom-parsing__batch10\unnatural\rep2\eval\eval
+                             _pydicom-dicom-parsing_use-skill-one_use-agent-tru
+                             e_20261218_004621.log                             
+                    INFO     Starting evaluation for skill:                    
+                             pydicom-dicom-parsing                             
+                    INFO     Loaded configuration from:                        
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\pydic
+                             om-dicom-parsing__batch10\unnatural\rep2\config.ya
+                             ml                                                
+                    INFO     Active batch: batch10                             
+                    INFO     Skill configuration loaded: Pydicom Dicom Parsing 
+                    INFO     Looking for container:                            
+                             benchmark_claude_batch10_pydicom-dicom-parsing_use
+                             -skill-one_use-agent-true_claude-haiku-5-5        
+                    INFO     Docker client initialized successfully            
+                    INFO     =================== Container Connection          
+                             ===================                               
+                    INFO     Connecting to container:                          
+                             benchmark_claude_batch10_pydicom-dicom-parsing_use
+                             -skill-one_use-agent-true_claude-haiku-5-5        
+                    INFO     Found container:                                  
+                             benchmark_claude_batch10_pydicom-dicom-parsing_use
+                             -skill-one_use-agent-true_claude-haiku-5-5        
+                             (status: exited)                                  
+                    INFO     Attached to container:                            
+                             benchmark_claude_batch10_pydicom-dicom-parsing_use
+                             -skill-one_use-agent-true_claude-haiku-5-5        
+                    INFO     Container status: exited                          
+                    INFO     Container is not running, restarting...           
+[12/18/26 00:46:22] INFO     Container restarted: bdd0e1cd8d0d                 
+                    INFO     Container restarted successfully                  
+                    INFO     Using repo directory: /workspace/pydicom          
+                    INFO     _copy_local_test_files: Found 1 evaluation configs
+                    INFO     Using local tests directory: tests\batch10        
+                    INFO     Regex match for test file in 'python -m pytest    
+                             /workspace/tests/test_pydicom_dicom_parsing.py -v 
+                             --tb=short':                                      
+                             /workspace/tests/test_pydicom_dicom_parsing.py    
+                    INFO     Checking local test file:                         
+                             E:\MC-2027\swe-skills-bench\tests\batch10\test_pyd
+                             icom_dicom_parsing.py (exists: True)              
+                    INFO     Copying test file to container:                   
+                             E:\MC-2027\swe-skills-bench\tests\batch10\test_pyd
+                             icom_dicom_parsing.py ->                          
+                             /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
+                    INFO     mkdir result: exit_code=0                         
+                    INFO     Verify copy: -rw-rw-rw- 1 root root 14909 Nov 27  
+                             15:19                                             
+                             /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
+                                                                               
+                    INFO     Test file copied successfully:                    
+                             test_pydicom_dicom_parsing.py                     
+                    INFO     Dependency utils copied:                          
+                             E:\MC-2027\swe-skills-bench\tests\batch10\_depende
+                             ncy_utils.py ->                                   
+                             /tmp/benchmark_tests/_dependency_utils.py         
+                    INFO     Updated test command: python -m pytest            
+                             /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
+                             -v --tb=short                                     
+                    INFO     Checking/installing pytest...                     
+                    INFO     pytest already installed: pytest 9.0.2            
+                    INFO     ======================== Evaluation               
+                             ========================                          
+                    INFO     Starting evaluation...                            
+                    INFO     Evaluating with working_dir: /workspace/pydicom   
+                    INFO     Starting evaluation                               
+                    INFO     Loaded evaluation configs from: environment       
+                             (count=1)                                         
+                    INFO     Running evaluation: L2 - unit_test                
+                    INFO     Running unit tests                                
+                    INFO     Test command: python -m pytest                    
+                             /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
+                             -v --tb=short                                     
+                    INFO     Working directory: /workspace/pydicom             
+                    INFO     Test file check:                                  
+                             /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
+                    INFO     Check result (exit=0): -rw-rw-rw- 1 root root     
+                             14909 Nov 27 15:19                                
+                             /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
+                                                                               
+                    INFO     Executing test command: cd /tmp/benchmark_tests &&
+                             unset PYTHONPATH &&                               
+                             SWE_REPO_DIR=/workspace/pydicom python -m pytest  
+                             /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
+                             -v --tb=short -rs                                 
+[12/18/26 00:46:24] INFO     Raw test output saved to:                         
+                             e:\MC-2027\tmp\tmp4d7jj_cy_test_output.txt        
+                    INFO     Evaluation result: passed (score: 1.00)           
+                    INFO     Evaluation completed: passed                      
+                    INFO     Evaluation completed: {                           
+                               "overall_status": "passed",                     
+                               "overall_score": 1.0,                           
+                               "total_evaluations": 1,                         
+                               "passed": 1,                                    
+                               "failed": 0,                                    
+                               "level_scores": {                               
+                                 "L2": {                                       
+                                   "average_score": 1.0,                       
+                                   "pass_rate": 1.0                            
+                                 }                                             
+                               },                                              
+                               "details": [                                    
+                                 {                                             
+                                   "level": "L2",                              
+                                   "method": "unit_test",                      
+                                   "status": "passed",                         
+                                   "score": 1.0,                               
+                                   "message": "Tests passed: 15/15 (100.0%)",  
+                                   "details": {                                
+                                     "total": 15,                              
+                                     "passed": 15,                             
+                                     "failed": 0,                              
+                                     "skipped": 0,                             
+                                     "errors": 0,                              
+                                     "failed_tests": [],                       
+                                     "skip_error_reasons": [],                 
+                                     "min_pass_rate": 1.0,                     
+                                     "actual_pass_rate": 1.0,                  
+                                     "test_command": "python -m pytest         
+                             /tmp/benchmark_tests/test_pydicom_dicom_parsing.py
+                             -v --tb=short -rs",                               
+                                     "duration": 2.5055346488952637            
+                                   }                                           
+                                 }                                             
+                               ]                                               
+                             }                                                 
+                    INFO     ========================= Cleanup                 
+                             =========================                         
+                    INFO     Cleaning up Docker resources...                   
+[12/18/26 00:46:34] INFO     Container stopped: bdd0e1cd8d0d                   
+[12/18/26 00:46:35] INFO     Container removed: bdd0e1cd8d0d                   
+                    INFO     Cleanup completed                                 
+                    INFO     Cleanup completed (container removed)             
+                    INFO     Evaluation report saved to:                       
+                             e:\MC-2027\analyze_data\out\eval_skills_runs\pydic
+                             om-dicom-parsing__batch10\unnatural\rep2\eval\eval
+                             _report_pydicom-dicom-parsing_use-agent-true_use-s
+                             kill-one_20261218_004621.json                     
+
+============================================================
+EVALUATION RESULT SUMMARY
+============================================================
+Skill: pydicom-dicom-parsing
+Container: benchmark_claude_batch10_pydicom-dicom-parsing_use-skill-one_use-agent-true_claude-haiku-5-5
+Success: ✓
+
+Evaluation Scores:
+  Overall Score: 100.00%
+  ✓ L2 unit_test: 100.00%
+============================================================
