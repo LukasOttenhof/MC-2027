@@ -1,0 +1,195 @@
+diff --git a/docker/bazel/Dockerfile b/docker/bazel/Dockerfile
+index 20852bf..36500be 100644
+--- a/docker/bazel/Dockerfile
++++ b/docker/bazel/Dockerfile
+@@ -4,3 +4,9 @@
+ FROM zhangyiiiiii/swe-skills-bench-bazel:latest
+ USER root
+ RUN npm install -g @anthropic-ai/claude-code@2.1.168 && claude --version
++
++# run as dev like the upstream base (root here made the repo read-only for the agent and hid ~/.claude/skills)
++USER dev
++# plain shell as the main process: the base CMD runs "sudo claude update" and then exits, which stops the container
++# mid-run (exit 137) and would upgrade the pinned claude 2.1.168
++CMD ["/bin/bash"]
+diff --git a/docker/clojure/Dockerfile b/docker/clojure/Dockerfile
+index 2a782d2..0866df2 100644
+--- a/docker/clojure/Dockerfile
++++ b/docker/clojure/Dockerfile
+@@ -4,3 +4,9 @@
+ FROM zhangyiiiiii/swe-skills-bench-clojure:latest
+ USER root
+ RUN npm install -g @anthropic-ai/claude-code@2.1.168 && claude --version
++
++# run as dev like the upstream base (root here made the repo read-only for the agent and hid ~/.claude/skills)
++USER dev
++# plain shell as the main process: the base CMD runs "sudo claude update" and then exits, which stops the container
++# mid-run (exit 137) and would upgrade the pinned claude 2.1.168
++CMD ["/bin/bash"]
+diff --git a/docker/golang/Dockerfile b/docker/golang/Dockerfile
+index 44c8725..0dd6b93 100644
+--- a/docker/golang/Dockerfile
++++ b/docker/golang/Dockerfile
+@@ -4,3 +4,9 @@
+ FROM zhangyiiiiii/swe-skills-bench-golang:latest
+ USER root
+ RUN npm install -g @anthropic-ai/claude-code@2.1.168 && claude --version
++
++# run as dev like the upstream base (root here made the repo read-only for the agent and hid ~/.claude/skills)
++USER dev
++# plain shell as the main process: the base CMD runs "sudo claude update" and then exits, which stops the container
++# mid-run (exit 137) and would upgrade the pinned claude 2.1.168
++CMD ["/bin/bash"]
+diff --git a/docker/jvm/Dockerfile b/docker/jvm/Dockerfile
+index bbcb05d..c5cba65 100644
+--- a/docker/jvm/Dockerfile
++++ b/docker/jvm/Dockerfile
+@@ -4,3 +4,9 @@
+ FROM zhangyiiiiii/swe-skills-bench-jvm:latest
+ USER root
+ RUN npm install -g @anthropic-ai/claude-code@2.1.168 && claude --version
++
++# run as dev like the upstream base (root here made the repo read-only for the agent and hid ~/.claude/skills)
++USER dev
++# plain shell as the main process: the base CMD runs "sudo claude update" and then exits, which stops the container
++# mid-run (exit 137) and would upgrade the pinned claude 2.1.168
++CMD ["/bin/bash"]
+diff --git a/docker/node-ext/Dockerfile b/docker/node-ext/Dockerfile
+index 147b537..36caddd 100644
+--- a/docker/node-ext/Dockerfile
++++ b/docker/node-ext/Dockerfile
+@@ -23,6 +23,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
+     unzip jq openssh-client \
+     && rm -rf /var/lib/apt/lists/*
+ 
++# `python` -> python3: eval.py runs `python -m pytest`, and ubuntu 24.04 only ships python3 (RQ2 patch)
++RUN ln -sf /usr/bin/python3 /usr/local/bin/python
++
+ # ---- Node.js 20 LTS ----
+ RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
+     && apt-get install -y nodejs \
+@@ -31,6 +34,10 @@ RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
+ # ---- Yarn (needed for some monorepos like facebook/react) ----
+ RUN npm install -g yarn
+ 
++# ---- pnpm: hidden tests of trpc/kysely/typeorm/vitest/xstate/zustand run `pnpm build`; same version as the
++#      published swe-skills-bench-python image (RQ2 patch) ----
++RUN npm install -g pnpm@10.30.2
++
+ # ---- Python testing essentials ----
+ RUN pip install --break-system-packages --no-cache-dir \
+     pytest pytest-timeout
+@@ -47,3 +54,6 @@ RUN useradd -m -u 1001 -s /bin/bash dev \
+ WORKDIR /workspace
+ 
+ CMD ["/bin/bash"]
++
++# run as dev like the upstream base (root here made the repo read-only for the agent and hid ~/.claude/skills)
++USER dev
+diff --git a/docker/python/Dockerfile b/docker/python/Dockerfile
+index 94d5e2e..7fd8805 100644
+--- a/docker/python/Dockerfile
++++ b/docker/python/Dockerfile
+@@ -4,3 +4,9 @@
+ FROM zhangyiiiiii/swe-skills-bench-python:latest
+ USER root
+ RUN npm install -g @anthropic-ai/claude-code@2.1.168 && claude --version
++
++# run as dev like the upstream base (root here made the repo read-only for the agent and hid ~/.claude/skills)
++USER dev
++# plain shell as the main process: the base CMD runs "sudo claude update" and then exits, which stops the container
++# mid-run (exit 137) and would upgrade the pinned claude 2.1.168
++CMD ["/bin/bash"]
+diff --git a/docker/pytorch/Dockerfile b/docker/pytorch/Dockerfile
+index 6b5add9..7892603 100644
+--- a/docker/pytorch/Dockerfile
++++ b/docker/pytorch/Dockerfile
+@@ -4,3 +4,12 @@
+ FROM zhangyiiiiii/swe-skills-bench-pytorch:latest
+ USER root
+ RUN npm install -g @anthropic-ai/claude-code@2.1.168 && claude --version
++
++# run as dev like the upstream base (root here made the repo read-only for the agent and hid ~/.claude/skills)
++USER dev
++# plain shell as the main process: the base CMD runs "sudo claude update" and then exits, which stops the container
++# mid-run (exit 137) and would upgrade the pinned claude 2.1.168
++# This base also sets ENTRYPOINT ["/bin/bash"]: with CMD ["/bin/bash"] the container ran "/bin/bash /bin/bash",
++# which exits at once ("cannot execute binary file"), so the harness found no running container ("claude CLI not found").
++ENTRYPOINT []
++CMD ["/bin/bash"]
+diff --git a/docker/ruby/Dockerfile b/docker/ruby/Dockerfile
+index 810df7d..ad4133c 100644
+--- a/docker/ruby/Dockerfile
++++ b/docker/ruby/Dockerfile
+@@ -4,3 +4,9 @@
+ FROM zhangyiiiiii/swe-skills-bench-ruby:latest
+ USER root
+ RUN npm install -g @anthropic-ai/claude-code@2.1.168 && claude --version
++
++# run as dev like the upstream base (root here made the repo read-only for the agent and hid ~/.claude/skills)
++USER dev
++# plain shell as the main process: the base CMD runs "sudo claude update" and then exits, which stops the container
++# mid-run (exit 137) and would upgrade the pinned claude 2.1.168
++CMD ["/bin/bash"]
+diff --git a/docker/rust/Dockerfile b/docker/rust/Dockerfile
+index fd1c435..210c25b 100644
+--- a/docker/rust/Dockerfile
++++ b/docker/rust/Dockerfile
+@@ -4,3 +4,9 @@
+ FROM zhangyiiiiii/swe-skills-bench-rust:latest
+ USER root
+ RUN npm install -g @anthropic-ai/claude-code@2.1.168 && claude --version
++
++# run as dev like the upstream base (root here made the repo read-only for the agent and hid ~/.claude/skills)
++USER dev
++# plain shell as the main process: the base CMD runs "sudo claude update" and then exits, which stops the container
++# mid-run (exit 137) and would upgrade the pinned claude 2.1.168
++CMD ["/bin/bash"]
+diff --git a/src/orchestrator/docker_manager.py b/src/orchestrator/docker_manager.py
+index fa9e339..843f4f9 100644
+--- a/src/orchestrator/docker_manager.py
++++ b/src/orchestrator/docker_manager.py
+@@ -452,7 +452,7 @@ class DockerManager:
+             # Create tar archive
+             tar_stream = io.BytesIO()
+             with tarfile.open(fileobj=tar_stream, mode="w") as tar:
+-                tar.add(src_path, arcname=os.path.basename(src_path))
++                tar.add(src_path, arcname=os.path.basename(dst_path))  # RQ2 patch: name it after the destination (aliased SKILL.md came from a tmp*.md file)
+             tar_stream.seek(0)
+ 
+             # Copy to container
+diff --git a/src/orchestrator/lifecycle.py b/src/orchestrator/lifecycle.py
+index 828b6e4..4d6df77 100644
+--- a/src/orchestrator/lifecycle.py
++++ b/src/orchestrator/lifecycle.py
+@@ -524,7 +524,7 @@ To fix this issue:
+             else:
+                 local_skills_root = os.path.join(os.getcwd(), "skills")
+                 if mode == "one":
+-                    local_skills_dir = os.path.join(local_skills_root, self.skill_id)
++                    local_skills_dir = os.environ.get("SWE_SKILL_DIR") or os.path.join(local_skills_root, self.skill_id)  # RQ2 patch: substituted skill folder
+                     # Reserved-name skills (e.g. security-review collides with the
+                     # built-in /security-review) are installed under an alias so the
+                     # slash invocation resolves to OUR skill. Host side unchanged.
+@@ -629,7 +629,7 @@ To fix this issue:
+ 
+                     # Set ownership to dev:dev
+                     chown_skills = self.docker_manager.execute_command(
+-                        "chown -R dev:dev /home/dev/.claude/skills || true",
++                        "chown -R dev:dev /home/dev/.claude && chmod -R a+rX /home/dev/.claude/skills || true",  # RQ2 patch: mkdir above ran as root, so ~/.claude itself was root-owned
+                         timeout=30,
+                         user="root",
+                     )
+diff --git a/src/utils/helpers.py b/src/utils/helpers.py
+index 3d1ace0..c1ba0e7 100644
+--- a/src/utils/helpers.py
++++ b/src/utils/helpers.py
+@@ -113,6 +113,8 @@ def get_container_skill_name(skill_id: str) -> str:
+     Returns ``skill-<id>`` for ids in RESERVED_SKILL_NAMES (claude agent only),
+     otherwise the id unchanged.
+     """
++    if os.environ.get("SWE_SKILL_INVOKE_NAME"):  # RQ2 patch: name of a substituted skill (folder + slash command)
++        return os.environ["SWE_SKILL_INVOKE_NAME"]
+     if get_agent_name() != "codex" and skill_id in RESERVED_SKILL_NAMES:
+         return f"{SKILL_ALIAS_PREFIX}{skill_id}"
+     return skill_id
