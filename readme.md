@@ -1,6 +1,6 @@
 # Does Naturalness Matter for Agent Skills?
 
-This directory contains the code and data needed to reproduce the results of "Does Naturalness Matter for Agent Skills?".
+This directory contains the code and data needed to reproduce the results of "Do Natural Agent Skills Spread or Perform Better?".
 
 The results in the paper can be checked from the saved notebook outputs and the files in `analyze_data/out/`, without re-running anything. Each notebook is run from the `analyze_data/` folder, and the files below should be run in the listed order.
 
@@ -48,7 +48,7 @@ Selects a natural and an unnatural skill for each SWE-Skills-Bench task (embeddi
 Outputs in `out/`:
 - `eval_skills_pool.parquet`, `eval_skills_emb.npz`, `eval_skills_judge.jsonl`: the skill pool, its embeddings and the cached usefulness ratings.
 - `eval_skills_picks.csv`: the two skills picked for each of the 53 tasks.
-- `eval_skills_runs/results.csv`: one row per run (53 tasks x 3 conditions x 5 runs = 795 runs, plus 3 failed runs that were re-run).
+- `eval_skills_runs/results.csv`: one row per run (53 tasks x 3 conditions x 5 runs = 795 runs).
 - `eval_skills_runs/<task>/<condition>/rep0` to `rep4`: logs, test reports and Claude Code session transcripts for each run.
 - `eval_skills_stats.csv`: the paired tests.
 
