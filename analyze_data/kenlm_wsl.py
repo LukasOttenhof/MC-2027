@@ -1,6 +1,6 @@
 """Train one KenLM model and score held-out documents. Runs inside WSL; called by naturalness.ipynb.
 
-Same model and scoring as the old naturalness.py: lmplz modified Kneser-Ney (--discount_fallback),
+Model and scoring: lmplz modified Kneser-Ney (--discount_fallback),
 each line is a sentence scored with <s> as context and without </s>; cross-entropy = bits per token.
 
 Usage (WSL env with kenlm):  python kenlm_wsl.py ORDER  < input  > ce.csv

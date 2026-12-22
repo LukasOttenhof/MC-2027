@@ -6,7 +6,7 @@ can quit (q) and run the script again to continue. At the end it prints the accu
 
 Run from analyze_data/:  python manual_verification_taxonomy.py
 
-In our analusis we use the first 100 skills from the sample.
+The paper uses the first 100 skills of the sample; the script only shows those.
 """
 import sys
 from pathlib import Path

@@ -916,6 +916,7 @@
     "tengu_foamy_blossom": [],
     "tengu_foamy_cosmos": false,
     "tengu_foamy_dove": true,
+    "tengu_foamy_lantern": false,
     "tengu_foamy_mango": 0,
     "tengu_foamy_newell": false,
     "tengu_foamy_orbit": false,
@@ -2622,8 +2623,8 @@
       "value": false
     }
   },
-  "cachedFeatureFlagsAt": 1797700132583,
-  "cachedFeatureFlagsWithoutPlanAt": 1797700132583,
+  "cachedFeatureFlagsAt": 1797704637792,
+  "cachedFeatureFlagsWithoutPlanAt": 1797704637792,
   "cachedGrowthBookFeatures": {
     "bot_protected_tengu_compressed_zephyr": false,
     "bot_protected_tengu_concurrent_pinwheel": false,
@@ -3541,6 +3542,7 @@
     "tengu_foamy_blossom": [],
     "tengu_foamy_cosmos": false,
     "tengu_foamy_dove": true,
+    "tengu_foamy_lantern": false,
     "tengu_foamy_mango": 0,
     "tengu_foamy_newell": false,
     "tengu_foamy_orbit": false,
@@ -5223,7 +5225,7 @@
     "tengu_zippy_sparrow": false,
     "tengu_zippy_spindle": true
   },
-  "cachedGrowthBookFeaturesAt": 1797700132583,
+  "cachedGrowthBookFeaturesAt": 1797704637792,
   "pluginUsage": {
     "cc-plugin-agents-md@builtin": {
       "usageCount": 0,
